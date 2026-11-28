@@ -35,7 +35,7 @@
 <div class="wrap">
   <a class="brand" href="./"><img src="lb-logo.svg" alt="">LB TAB Layers</a>
   <h1 data-t="title">使ってくださって、ありがとうございました</h1>
-  <p class="lead" data-t="lead">よろしければ、消した理由を1つだけ教えてください。次の改善に使わせていただきます。</p>
+  <p class="lead" data-t="lead">よろしければ、消した理由を教えてください（あてはまるものを、いくつでも）。次の改善に使わせていただきます。</p>
 
   <div class="card" id="card">
     <form class="form" id="f">
@@ -61,16 +61,23 @@
   var ENTRY = { reason: 'entry.743191626', comment: 'entry.542787670', version: 'entry.1437644192' };
 
   // 選択肢の値は、Google フォームの選択肢と一字一句同じにする（表示の言語に関係なく日本語で送る）
+  // 2026-11-29：複数選べるようにした（Google フォームの質問は「チェックボックス」）。「自分の言語では…」は、日本語以外の画面にだけ出す
   var REASONS = [
-    { v: '何のツールか分からなかった', en: "I didn't understand what it does" },
-    { v: '重い・邪魔だった', en: 'It was slow or got in the way' },
+    { v: '何のツールか分からなかった', en: "I didn't understand what it is for" },
+    { v: '使い方が分からなかった', en: "I couldn't figure out how to use it" },
+    { v: '思っていたものと違った', en: "It wasn't what I expected" },
+    { v: '試しに入れただけ', en: 'I was just trying it out' },
+    { v: '有料だと思った・値段が合わなかった', en: 'I thought it was paid, or the price was not right' },
+    { v: '自分の言語では分かりにくかった', en: 'It was hard to understand in my language', intl: true },
+    { v: '操作が重い', en: 'It was slow' },
+    { v: '邪魔に感じた', en: 'It got in the way' },
     { v: '欲しい機能がなかった', en: "It didn't have a feature I needed" },
     { v: '他のツールで足りた', en: 'Another tool was enough' },
     { v: 'その他', en: 'Other' }
   ];
   var EN = {
     title: 'Thank you for trying LB TAB Layers',
-    lead: 'If you have a moment, tell us the one main reason you removed it. It helps us improve.',
+    lead: 'If you have a moment, tell us why you removed it (choose as many as apply). It helps us improve.',
     q1: 'Why did you uninstall it?', q2: 'Anything you would like to add?', opt: '(optional)',
     send: 'Send', note: "We don't ask for your name or email. We only receive your answer, your comment, the extension version and how many days you used it.",
     thanks1: 'Thank you.', thanks2: 'We read every response.'
@@ -87,9 +94,10 @@
 
   var box = document.getElementById('opts');
   REASONS.forEach(function (r) {
+    if (r.intl && isJa) return;
     var l = document.createElement('label'); l.className = 'opt';
-    var i = document.createElement('input'); i.type = 'radio'; i.name = 'reason'; i.value = r.v;
-    i.addEventListener('change', function () { document.getElementById('send').disabled = false; });
+    var i = document.createElement('input'); i.type = 'checkbox'; i.name = 'reason'; i.value = r.v;
+    i.addEventListener('change', function () { document.getElementById('send').disabled = !document.querySelector('input[name=reason]:checked'); });
     l.appendChild(i); l.appendChild(document.createTextNode(isJa ? r.v : r.en));
     box.appendChild(l);
   });
@@ -100,14 +108,16 @@
 
   document.getElementById('f').addEventListener('submit', function (e) {
     e.preventDefault();
-    var picked = document.querySelector('input[name=reason]:checked');
-    if (!picked) return;
+    var picked = document.querySelectorAll('input[name=reason]:checked');
+    if (!picked.length) return;
     document.getElementById('send').disabled = true;
     var done = function () { document.getElementById('card').className = 'card done'; };
     if (!FORM_ACTION || !ENTRY.reason) { done(); return; }
     var body = new URLSearchParams();
-    body.append(ENTRY.reason, picked.value);
-    if (ENTRY.comment) body.append(ENTRY.comment, document.getElementById('comment').value.slice(0, 1000));
+    // 「その他」は、フォームの選択肢に無い（無い言葉を送ると、回答がまるごと捨てられる）。理由の欄には送らず、書いた文の頭に印を付ける
+    var other = false;
+    [].forEach.call(picked, function (x) { if (x.value === 'その他') other = true; else body.append(ENTRY.reason, x.value); });
+    if (ENTRY.comment) body.append(ENTRY.comment, ((other ? '（その他）' : '') + document.getElementById('comment').value).slice(0, 1000));
     if (ENTRY.version) body.append(ENTRY.version, meta);
     // Google フォームは別のサイトなので、答えは読めない（no-cors）。送ったらお礼を出す。
     fetch(FORM_ACTION, { method: 'POST', mode: 'no-cors', body: body }).then(done, done);
