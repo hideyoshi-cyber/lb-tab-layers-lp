@@ -36,6 +36,8 @@
     <p><strong>タブを開かなくても未読がわかれば、作業の流れを止めずに済む</strong>のに——。</p>
     <p>LB TAB Layers の<strong>通知バッジ機能</strong>は、まさにこの問題を解決します。</p>
 
+    <div class="blog-callout blog-early-cta" data-cta="auto"><p>💡 <strong>タブとブックマークを、仕事ごとの棚に。</strong> LB TAB Layers は、開いているタブとブックマークを、仕事（案件）ごとにサイドパネルへ並べる拡張機能です。▶ でまとめて開いて、■ でまとめてしまえます。 <span style="display:block;margin-top:.35rem;font-size:.9em;">30 日間はすべての機能が無料・カードの登録は要りません。</span><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=notification-badge-guide&amp;utm_content=answer" style="display:inline-block;margin-top:.6rem;padding:.45rem 1rem;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;">LB TAB Layers を Chrome に無料で追加 →</a></p></div>
+
     <h2>🔔 通知バッジとは？</h2>
     <p>通知バッジは、Gmail や Slack などの連絡系サービスをフォルダに入れておくだけで、<strong>未読メッセージ数をサイドパネル上にリアルタイムで赤バッジ表示</strong>する機能です。</p>
     <p>スマートフォンのアプリアイコンに表示される赤い数字バッジと同じ感覚で、ブラウザのサイドパネルから未読状況をひと目で把握できます。</p>
@@ -158,5 +160,6 @@
 
   <footer id="site-footer"><div class="container"><p>© 2026 Liquid Block Inc. — <a href="../privacy-policy.html">Privacy Policy</a></p></div></footer>
   <script src="blog-ui.js" defer></script>
+<!-- store-cta:sticky --><div id="lbt-sticky-cta" style="display:none;position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:60;align-items:center;gap:14px;background:#2b2f36;color:#fff;border-radius:999px;padding:10px 12px 10px 22px;box-shadow:0 10px 30px rgba(0,0,0,.22);font-size:.95rem;max-width:calc(100% - 32px);"><span style="font-weight:700;white-space:nowrap;">タブとブックマークを、仕事ごとの棚に。30 日間すべて無料。</span><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=notification-badge-guide&amp;utm_content=sticky" style="background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:.45rem 1rem;white-space:nowrap;">Chrome に無料で追加</a><button type="button" aria-label="閉じる" style="background:none;border:none;color:#fff;opacity:.7;font-size:1.2rem;cursor:pointer;padding:0 6px;">✕</button></div><script>(function(){var b=document.getElementById('lbt-sticky-cta');if(!b)return;var k='lbtStickyCtaClosed';try{if(sessionStorage.getItem(k))return;}catch(e){}if(!matchMedia('(min-width: 900px)').matches)return;var shown=false;function f(){var h=document.documentElement.scrollHeight-innerHeight;if(!shown&&h>0&&scrollY/h>0.33){shown=true;b.style.display="flex";removeEventListener('scroll',f);}}addEventListener('scroll',f,{passive:true});f();b.querySelector('button').addEventListener('click',function(){b.style.display='none';try{sessionStorage.setItem(k,'1');}catch(e){}});})();</script><!-- /store-cta:sticky -->
 </body>
 </html>
