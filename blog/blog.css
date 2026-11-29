@@ -98,7 +98,7 @@
   font-weight: 600;
   color: var(--text);
   font-size: 0.8rem;
-  text-transform: uppercase;
+  /* 大文字にしない（Chrome・OneTab などの名前が CHROME・ONETAB になるため・2026-11-29 本人の指摘） */
   letter-spacing: 0.05em;
 }
 .blog-table td { color: var(--text-secondary); }
