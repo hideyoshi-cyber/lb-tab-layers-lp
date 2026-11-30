@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>NotebookLM（Gemini Notebook）の使い方 — 名前の変更・できること・上限 | LB TAB Layers Blog</title>
+  <meta name="description" content="NotebookLM は 2026 年 7 月に Gemini Notebook へ名前が変わりました。変わったこと、できること（チャット・音声解説・マインドマップなど）、無料の上限（1 ノートブック 50 ソース）と、仕事での流れ「集める → 絞る → 入れる → 読む・聴く → 残す」をまとめた特集です。">
+  <meta name="keywords" content="NotebookLM 使い方,Gemini Notebook とは,NotebookLM 名前 変わった,NotebookLM できること,NotebookLM 無料 上限,NotebookLM ソース 追加">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/blog/notebooklm-gemini-notebook-guide.html">
+  <meta property="og:title" content="NotebookLM（Gemini Notebook）の使い方ガイド"><meta property="og:description" content="名前の変更・できること・無料の上限と、仕事での流れ「集める → 絞る → 入れる → 読む・聴く → 残す」。"><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/blog/notebooklm-gemini-notebook-guide.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-notebooklm-gemini-notebook-guide.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="ja_JP">
+  <meta property="article:published_time" content="2026-12-01T00:00:00+09:00"><meta property="article:author" content="蔡本 英賛">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="NotebookLM（Gemini Notebook）の使い方ガイド"><meta name="twitter:description" content="名前の変更・できること・無料の上限と、仕事での流れ「集める → 絞る → 入れる → 読む・聴く → 残す」。"><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-notebooklm-gemini-notebook-guide.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tablayers.liquid-block.com/blog/"},{"@type":"ListItem","position":3,"name":"NotebookLM（Gemini Notebook）の使い方ガイド","item":"https://tablayers.liquid-block.com/blog/notebooklm-gemini-notebook-guide.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"NotebookLM（現 Gemini Notebook）の使い方ガイド — 名前の変更で変わったこと・できること・上限・仕事での流れ","author":{"@type":"Person","name":"蔡本 英賛","alternateName":"Hideyoshi Saimoto","jobTitle":"株式会社リキッドブロック 代表","worksFor":{"@type":"Organization","name":"Liquid Block Inc.","alternateName":"株式会社リキッドブロック","url":"https://www.liquid-block.com"},"url":"https://tablayers.liquid-block.com/about.html","description":"映像制作に携わって24年。2012年に神戸で株式会社リキッドブロックを設立し、CM や企業の映像、展示会・ミュージアム、大阪・関西万博の展示映像、プロジェクションマッピングなどの CG・VFX・モーショングラフィックスを手がけています（パナソニック、小林製薬、大和ハウス工業など）。バンタンゲームアカデミー（以前）と神戸・甲陽デザイン&テクノロジー専門学校（神戸テック・現在）で After Effects のコンポジットと映像概論を教えています。カンヌ国際映画祭のショートフィルムコーナーと提携する国際短編映画コンペ The 48 Hour Film Project（大阪大会）でビジュアルエフェクト部門を2回受賞、兵庫県展グラフィック部門で三席・入賞。","knowsAbout":["映像制作","CG","VFX","モーショングラフィックス","After Effects","コンポジット"]},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-01","image":"https://tablayers.liquid-block.com/blog/hero-notebooklm-gemini-notebook-guide.webp","speakable":{"@type":"SpeakableSpecification","cssSelector":["article h1","article h2",".ai-answer"]},"mainEntityOfPage":"https://tablayers.liquid-block.com/blog/notebooklm-gemini-notebook-guide.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+JP:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../favicon.png"><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&amp;display=swap"></noscript><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="blog.css">
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"NotebookLM と Gemini Notebook は、別のものですか？","acceptedAnswer":{"@type":"Answer","text":"同じ製品です。Google が 2026 年 7 月 16 日に、NotebookLM の名前を Gemini Notebook に変えました。これまでのノートブックやソースは、そのまま使えます。"}},{"@type":"Question","name":"名前が変わって、何ができるようになりましたか？","acceptedAnswer":{"@type":"Answer","text":"Gemini アプリの中からもノートブックを作って開けるようになり、両方で同期されます。また、AI がコードを書いて実行し、入れた資料をもとにデータを分析する機能が、AI Ultra から順に広がると発表されています。"}},{"@type":"Question","name":"NotebookLM は無料で使えますか？","acceptedAnswer":{"@type":"Answer","text":"使えます。無料（プランなし）では、ノートブックは 100 件、1 つのノートブックに入れられるソースは 50 件までです。AI の使用量には上限があり、5 時間ごとにリセットされます。"}},{"@type":"Question","name":"NotebookLM に入れられるものは？","acceptedAnswer":{"@type":"Answer","text":"Web ページの URL、公開されている YouTube の動画、PDF・Word・PowerPoint などのファイル、Google ドキュメント・スライド・スプレッドシート、音声ファイル、画像、貼り付けたテキストなどです。1 つのソースは 50 万語まで、ファイルは 200 MB までです。"}},{"@type":"Question","name":"開いているタブを、まとめて NotebookLM に入れられますか？","acceptedAnswer":{"@type":"Answer","text":"NotebookLM の標準の画面でも、複数の URL をスペースか改行で区切って一度に貼れます。LB TAB Layers を使うと、選んだタブやグループの URL をまとめて送れます（PRO の機能・お試しの 30 日間は使えます）。"}}]}
+  </script>
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"HowTo","name":"NotebookLM を仕事で使う 5 つの段","step":[{"@type":"HowToStep","position":1,"name":"集める","text":"気になったページや動画を、良し悪しを決めずに集めます。"},{"@type":"HowToStep","position":2,"name":"絞る","text":"集めたものを見直し、入れるものを決めます。テーマが混ざっていたらノートブックを分けます。"},{"@type":"HowToStep","position":3,"name":"入れる","text":"絞ったものを、まとめて NotebookLM に入れます。"},{"@type":"HowToStep","position":4,"name":"読む・聴く","text":"チャット、音声解説、マインドマップなど、目的に合う形で使います。"},{"@type":"HowToStep","position":5,"name":"残す","text":"入れた元のページと、得られた答えやメモを、あとで戻れる場所に残します。"}]}
+  </script>
+</head>
+<body>
+  <header id="site-header"><nav class="nav-container"><a href="https://tablayers.liquid-block.com/" class="logo" aria-label="LB TAB Layers Home"><img src="../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a><div class="nav-links"><a href="../features.html">機能紹介</a><a href="../blog/quick-start.html">はじめかた</a><a href="../blog/">Blog</a></div><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=nav" class="nav-cta">無料で始める</a></nav></header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">AI活用</span><h1>NotebookLM（Gemini Notebook）の<br>使い方ガイド</h1><p class="blog-meta"><time datetime="2026-12-01">2026.12.01</time> · <span class="blog-author">執筆：<a href="../about.html">蔡本 英賛</a>（株式会社リキッドブロック 代表）</span> · 読了 9分</p></div></section>
+
+  <article class="blog-content">
+    <img src="hero-notebooklm-gemini-notebook-guide.webp" alt="NotebookLM（Gemini Notebook）特集。集める・絞る・入れる・読む聴く・残すの 5 つの流れ" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+    <div class="blog-share blog-share-top" role="group" aria-label="この記事をシェア"><div class="blog-share-buttons"><a class="bshare-btn bshare-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fnotebooklm-gemini-notebook-guide.html&amp;text=NotebookLM%EF%BC%88%E7%8F%BE%20Gemini%20Notebook%EF%BC%89%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%82%AC%E3%82%A4%E3%83%89%20%E2%80%94%20%E5%90%8D%E5%89%8D%E3%81%AE%E5%A4%89%E6%9B%B4%E3%81%A7%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%9F%E3%81%93%E3%81%A8%E3%83%BB%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%93%E3%81%A8%E3%83%BB%E4%B8%8A%E9%99%90%E3%83%BB%E4%BB%95%E4%BA%8B%E3%81%A7%E3%81%AE%E6%B5%81%E3%82%8C" target="_blank" rel="noopener" aria-label="Xでシェア"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span class="bshare-label">ポスト</span></a><a class="bshare-btn bshare-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fnotebooklm-gemini-notebook-guide.html" target="_blank" rel="noopener" aria-label="Facebookでシェア"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg><span class="bshare-label">シェア</span></a><a class="bshare-btn bshare-line" href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fnotebooklm-gemini-notebook-guide.html" target="_blank" rel="noopener" aria-label="LINEで送る"><span class="bshare-mark">LINE</span><span class="bshare-label">送る</span></a><a class="bshare-btn bshare-hatena" href="https://b.hatena.ne.jp/add?mode=confirm&amp;url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fnotebooklm-gemini-notebook-guide.html&amp;title=NotebookLM%EF%BC%88%E7%8F%BE%20Gemini%20Notebook%EF%BC%89%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%82%AC%E3%82%A4%E3%83%89%20%E2%80%94%20%E5%90%8D%E5%89%8D%E3%81%AE%E5%A4%89%E6%9B%B4%E3%81%A7%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%9F%E3%81%93%E3%81%A8%E3%83%BB%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%93%E3%81%A8%E3%83%BB%E4%B8%8A%E9%99%90%E3%83%BB%E4%BB%95%E4%BA%8B%E3%81%A7%E3%81%AE%E6%B5%81%E3%82%8C" target="_blank" rel="noopener" aria-label="はてなブックマークに追加"><span class="bshare-mark">B!</span><span class="bshare-label">ブックマーク</span></a><button type="button" class="bshare-btn bshare-copy" data-url="https://tablayers.liquid-block.com/blog/notebooklm-gemini-notebook-guide.html" aria-label="リンクをコピー"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="bshare-label">リンクをコピー</span></button><button type="button" class="bshare-btn bshare-native" data-url="https://tablayers.liquid-block.com/blog/notebooklm-gemini-notebook-guide.html" data-title="NotebookLM（現 Gemini Notebook）の使い方ガイド — 名前の変更で変わったこと・できること・上限・仕事での流れ" aria-label="その他のアプリで共有" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="bshare-label">共有</span></button></div></div>
+
+    <p class="ai-answer"><strong>NotebookLM は、2026 年 7 月 16 日に「Gemini Notebook」へ名前が変わりました。同じ製品で、これまでのノートブックもそのまま使えます。</strong>自分で入れた資料（ソース）をもとに AI が答えるリサーチの道具で、チャットのほか、音声解説・動画解説・マインドマップなどを作れます。無料でも 1 つのノートブックに 50 件までソースを入れられます。うまく使うコツは、「集める → 絞る → 入れる → 読む・聴く → 残す」の順を決めておくことです。</p>
+    <div class="blog-callout blog-early-cta" data-cta="auto"><p>💡 <strong>集めて、絞って、まとめて NotebookLM へ。</strong> 調べもののタブをテーマごとの棚にしまい、選んだものをまとめて NotebookLM に送れます。入れた元のページは、Chrome のブックマークとして手元に残ります。 <span style="display:block;margin-top:.35rem;font-size:.9em;">30 日間はすべての機能が無料・カードの登録は要りません。</span><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=notebooklm-gemini-notebook-guide&amp;utm_content=answer" style="display:inline-block;margin-top:.6rem;padding:.45rem 1rem;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;">LB TAB Layers を Chrome に無料で追加 →</a></p></div>
+
+    <p>調べものの資料を読み込ませて、要約させたり、質問に答えさせたり、ラジオのような音声にしたり。NotebookLM は、仕事の調べものを大きく楽にしてくれる道具です。2026 年 7 月には、名前が「Gemini Notebook」に変わりました。</p>
+    <p>この特集では、名前の変更で何が変わったのか、何ができるのか、どのくらい使えるのかを、Google の公式の情報で確かめてまとめます（2026 年 11 月時点）。そのうえで、仕事で使うときの流れと、その中で私たちの LB TAB Layers が役に立つところを書きます。</p>
+    <div class="blog-callout"><p>📌 この記事では、探している人の多い「NotebookLM」の名前で書きます。LB TAB Layers の画面でも、いまは「NotebookLM」の名前で出ます。</p></div>
+
+    <h2>名前が変わった：何が変わって、何が変わらないか</h2>
+    <p>Google は 2026 年 7 月 16 日、NotebookLM の名前を Gemini Notebook に変えると発表しました。</p>
+    <div class="blog-table-wrap"><table class="blog-table"><thead><tr><th></th><th>内容</th></tr></thead><tbody>
+    <tr><td><strong>変わらないこと</strong></td><td>単独の製品のまま。これまでのノートブックとソースは、そのまま使える</td></tr>
+    <tr><td><strong>名前とアドレス</strong></td><td>名前は Gemini Notebook に。アドレスは notebook.google.com、ヘルプも Gemini Notebook の名前に</td></tr>
+    <tr><td><strong>Gemini アプリとのつながり</strong></td><td>Gemini アプリの中からも、ノートブックを作って開ける。両方で同期される</td></tr>
+    <tr><td><strong>新しい力</strong></td><td>ノートブックごとの安全なクラウドのコンピューターで、AI がコードを書いて実行し、入れた資料をもとにデータを分析できる（AI Ultra から始まり、AI Pro へ順に広がると発表）</td></tr>
+    </tbody></table></div>
+    <p>使う側が何かを移す作業は要りません。「NotebookLM を開いたら名前が違う」と驚いた人は、同じものだと思って大丈夫です。</p>
+
+    <aside class="blog-mid-cta has-video" aria-label="LB TAB Layers の紹介">
+      <video class="blog-mid-cta-video" muted loop playsinline preload="none" data-poster="../img/hero-demo-m.webp" width="720" height="720" aria-label="実際の画面。■ で今やらない案件のタブをしまい、▶ で次の案件のタブをまとめて開く"><source src="../img/hero-demo-m.mp4" type="video/mp4"></video>
+      <div class="blog-mid-cta-body">
+        <p class="blog-mid-cta-lead">タブを仕事ごとにまとめて、<strong>▶ で開いて ■ で閉じる</strong>。</p>
+        <p class="blog-mid-cta-text">LB TAB Layers は、開いているタブを仕事ごとに Chrome のブックマークへ保存し、▶ ひとつで同じ名前・色のタブグループとして開き直せる、サイドパネルの拡張機能です。閉じても消えません。</p>
+        <div class="blog-mid-cta-actions"><a class="blog-mid-cta-btn" href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=notebooklm-gemini-notebook-guide&amp;utm_content=mid">Chrome に無料で追加</a><a class="blog-mid-cta-link" href="operation-guide.html">動く画面で見る →</a></div>
+      </div>
+    </aside>
+    <script>(function(){var v=document.querySelector('.blog-mid-cta-video');if(!v||!('IntersectionObserver' in window)){if(v){v.poster=v.getAttribute('data-poster');v.controls=true;}return;}var calm=matchMedia('(prefers-reduced-motion: reduce)').matches,save=!!(navigator.connection&&navigator.connection.saveData);new IntersectionObserver(function(es,o){if(es[0].isIntersecting){v.poster=v.getAttribute('data-poster');o.disconnect();}},{rootMargin:'900px'}).observe(v);if(calm||save){v.controls=true;v.loop=false;return;}new IntersectionObserver(function(es){if(es[0].isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){v.controls=true;});}else v.pause();},{threshold:.45}).observe(v);})();</script>
+
+    <h2>できること</h2>
+    <p>NotebookLM は、<strong>自分で入れた資料（ソース）をもとに答える</strong>のが特長です。ネット全体から答えを作るのではなく、入れた資料の中から、引用つきで答えます。</p>
+    <ul>
+      <li><strong>ソースを入れる</strong> — Web ページの URL、YouTube の動画、PDF、Word、PowerPoint、Google ドキュメント・スライド・スプレッドシート、音声ファイル、画像、貼り付けたテキストなど</li>
+      <li><strong>チャットで聞く</strong> — 入れた資料について質問すると、どの資料のどこに書いてあるかを示しながら答えます。特定のソースを選んで、その中から聞くこともできます</li>
+      <li><strong>Studio で形を変える</strong> — 音声解説（2 人の AI が掛け合いで説明する音声。80 以上の言語）、動画解説、マインドマップ、レポート、フラッシュカード、インフォグラフィック、スライド資料</li>
+      <li><strong>資料を探してもらう</strong> — 調べたいことを入れると、Web や Google ドライブからソースの候補を出します（Fast Research）。多くのサイトを調べてレポートにする Deep Research も使えます</li>
+    </ul>
+
+    <h2>どのくらい使える？（無料の上限）</h2>
+    <div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>プラン</th><th>ノートブックの数</th><th>1 つのノートブックのソースの数</th><th>AI の使用量</th></tr></thead><tbody>
+    <tr><td>プランなし（無料）</td><td>100</td><td>50</td><td>標準</td></tr>
+    <tr><td>Google AI Plus</td><td>200</td><td>100</td><td>標準の 2 倍</td></tr>
+    <tr><td>Google AI Pro</td><td>500</td><td>300</td><td>標準の 4 倍</td></tr>
+    <tr><td>Google AI Ultra</td><td>500</td><td>500 または 600</td><td>AI Pro の 5 倍または 20 倍</td></tr>
+    </tbody></table></div>
+    <p>ソースの数は、メモを除いた数です。1 つのソースに入るのは 50 万語まで、アップロードできるファイルは 200 MB までです。AI の使用量の上限は 5 時間ごとにリセットされ、週の上限もあります。公式ヘルプには、上限は変わることがある、と書かれています。</p>
+    <p>無料のままでも、1 つのノートブックに 50 件。足りそうに見えますが、開いているタブを次々に入れていくと、思ったより早く埋まります。くわしくは<a href="notebooklm-source-limit.html">NotebookLM のソースが上限に達したら</a>にまとめました。</p>
+
+    <h2>仕事で使うときの流れ：5 つの段</h2>
+    <p>NotebookLM は、入れたものの質で、答えの質が決まります。何でも入れると、何のノートブックなのかが分からなくなります。そこで、流れを 5 つの段に分けて考えます。</p>
+    <div class="blog-step"><span class="blog-num">1</span><div class="blog-step-body"><h3>集める</h3><p>調べながら、気になったページや動画を集めます。この段では、良し悪しを決めません。</p></div></div>
+    <div class="blog-step"><span class="blog-num">2</span><div class="blog-step-body"><h3>絞る</h3><p>集めたものを見直して、「入れる・入れない」を決めます。テーマが 2 つ混ざっていたら、ノートブックを分けます。</p></div></div>
+    <div class="blog-step"><span class="blog-num">3</span><div class="blog-step-body"><h3>入れる</h3><p>絞ったものを、まとめて NotebookLM に入れます。複数の URL は、スペースか改行で区切って一度に貼れます。</p></div></div>
+    <div class="blog-step"><span class="blog-num">4</span><div class="blog-step-body"><h3>読む・聴く</h3><p>チャットで聞く、音声解説で聴く、マインドマップで全体を見る。目的に合う形を選びます。</p></div></div>
+    <div class="blog-step"><span class="blog-num">5</span><div class="blog-step-body"><h3>残す</h3><p>入れた元のページと、得られた答えやメモを、あとで戻れる場所に残します。</p></div></div>
+    <p>時間がかかるのは、じつは 1・2・3 と 5 です。NotebookLM が助けてくれるのは 4 の部分。その前後の「集めて、絞って、入れて、残す」は、ブラウザの中での手作業として残ります。</p>
+
+    <h2>この流れの中で、LB TAB Layers が活躍するところ</h2>
+    <p>ここからは、私たちが作っている Chrome 拡張機能「LB TAB Layers」の話です。LB TAB Layers は、タブとブックマークを、サイドパネルで仕事ごとの棚にしまう道具です。NotebookLM 専用の拡張機能ではありません。上の 5 つの段のうち、NotebookLM の外にある作業を楽にします。</p>
+    <div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>段</th><th>困りごと</th><th>LB TAB Layers でできること</th></tr></thead><tbody>
+    <tr><td>1 集める</td><td>タブが 20 個、30 個と開いて、どれが何だか分からなくなる</td><td>調べもののタブを、テーマごとのグループにしまっておける。■ で閉じても、ブックマークに残る</td></tr>
+    <tr><td>2 絞る</td><td>全部入れてしまって、ソースの上限が埋まる</td><td>グループの中で、入れるものにチェックを付けて選べる。同じ URL は 1 つにまとめて送る</td></tr>
+    <tr><td>3 入れる</td><td>URL を 1 つずつコピーして貼るのが手間</td><td>選んだタブを、下のバーの「NotebookLM」でまとめて送る。グループまるごとなら、右クリック →「NotebookLM に送る」</td></tr>
+    <tr><td>3 入れる（動画）</td><td>YouTube の再生リストの動画を、1 本ずつ開いて URL をコピーしている</td><td>YouTube のページを右クリック →「このページの動画の URL をまとめてコピー（NotebookLM へ）」</td></tr>
+    <tr><td>3 入れる（メモ）</td><td>自分の気づきやメモも、資料と一緒に読ませたい</td><td>メモの「送る」→「NotebookLM に送る」。一覧のメモを、まとめて送ることもできる</td></tr>
+    <tr><td>5 残す</td><td>NotebookLM に入れた元のページへ、あとで戻れない</td><td>グループにしまったタブは Chrome のブックマークとして残る。▶ で、元のページをまとめて開ける</td></tr>
+    </tbody></table></div>
+    <figure style="margin:1.4rem auto;max-width:320px;text-align:center;"><img src="feat-nlm-select.webp" alt="タブを4つ選んだ所。下のバーに「NotebookLM」のボタンがある" loading="lazy" width="360" height="720" style="width:100%;height:auto;border-radius:14px;box-shadow:0 8px 28px rgba(33,37,41,.14);"><figcaption style="font-size:.85rem;color:#6c757d;margin-top:.5rem;">タブを選ぶと、下のバーに「NotebookLM」のボタンが出る</figcaption></figure>
+    <p>送り方は 2 つから選べます。送り先のノートブックを選んで<strong>直接追加する</strong>方法（試験的な機能で、はじめの説明に同意したときに動きます）と、<strong>URL をコピーして NotebookLM を開く</strong>方法です。直接追加は NotebookLM の公開されていない仕組みを使うため、Google の変更で動かなくなることがあります。そのときは、コピーして開く方法に切り替えられます。送り先は Google の NotebookLM で、当社のサーバーは通りません。</p>
+    <p>NotebookLM に送る機能は PRO の機能です。入れてから 30 日間のお試しでは、すべての機能を使えます。カードの登録は要りません。</p>
+    <p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=notebooklm-gemini-notebook-guide">Chrome ウェブストアの LB TAB Layers のページ</a>から入れられます。手順は<a href="send-tabs-to-notebooklm.html">【機能ガイド】開いているタブを NotebookLM にまとめて追加する</a>に、画面つきでまとめています。</p>
+
+    <h2>特集の記事</h2>
+    <ul>
+      <li><a href="notebooklm-source-limit.html">NotebookLM のソースが上限（50 件）に達したら — 入れる前に絞る・1 つにまとめる・ノートブックを分ける</a></li>
+      <li><a href="notebooklm-youtube-multiple-videos.html">NotebookLM に YouTube の動画をまとめて入れる方法 — 入る動画の条件と、入らないときの理由</a></li>
+      <li><a href="notebooklm-chrome-extension.html">NotebookLM の拡張機能でできること — Web ページ・YouTube・タブを入れる</a></li>
+      <li><a href="send-tabs-to-notebooklm.html">【機能ガイド】開いているタブを NotebookLM にまとめて追加する</a></li>
+      <li><a href="notebooklm-news-radio.html">「あとで読む」が積読になる人へ — RSS のニュースを NotebookLM で通勤ラジオにする</a></li>
+    </ul>
+    <p>集め方の考え方は<a href="research-tired-collect-then-sort.html">情報収集で頭が疲れる本当の理由</a>、Gemini のチャットの整理は<a href="gemini-thread-organize.html">Gemini のスレッドをフォルダ整理できない問題</a>にも書いています。</p>
+
+    <h2>まとめ</h2>
+    <ul>
+      <li>NotebookLM は 2026 年 7 月 16 日に Gemini Notebook へ名前が変わった。同じ製品で、ノートブックはそのまま使える</li>
+      <li>入れた資料をもとに、引用つきで答える。音声解説・動画解説・マインドマップなども作れる</li>
+      <li>無料でも、ノートブック 100 件・1 つのノートブックにソース 50 件まで</li>
+      <li>仕事では「集める → 絞る → 入れる → 読む・聴く → 残す」の 5 つの段で考える</li>
+      <li>NotebookLM の外にある「集める・絞る・入れる・残す」は、ブラウザの棚で楽にできる</li>
+    </ul>
+
+
+    <h2>よくある質問</h2>
+
+    <h3>Q. NotebookLM と Gemini Notebook は、別のものですか？</h3>
+    <p>同じ製品です。Google が 2026 年 7 月 16 日に、NotebookLM の名前を Gemini Notebook に変えました。これまでのノートブックやソースは、そのまま使えます。</p>
+
+    <h3>Q. 名前が変わって、何ができるようになりましたか？</h3>
+    <p>Gemini アプリの中からもノートブックを作って開けるようになり、両方で同期されます。また、AI がコードを書いて実行し、入れた資料をもとにデータを分析する機能が、AI Ultra から順に広がると発表されています。</p>
+
+    <h3>Q. NotebookLM は無料で使えますか？</h3>
+    <p>使えます。無料（プランなし）では、ノートブックは 100 件、1 つのノートブックに入れられるソースは 50 件までです。AI の使用量には上限があり、5 時間ごとにリセットされます。</p>
+
+    <h3>Q. NotebookLM に入れられるものは？</h3>
+    <p>Web ページの URL、公開されている YouTube の動画、PDF・Word・PowerPoint などのファイル、Google ドキュメント・スライド・スプレッドシート、音声ファイル、画像、貼り付けたテキストなどです。1 つのソースは 50 万語まで、ファイルは 200 MB までです。</p>
+
+    <h3>Q. 開いているタブを、まとめて NotebookLM に入れられますか？</h3>
+    <p>NotebookLM の標準の画面でも、複数の URL をスペースか改行で区切って一度に貼れます。LB TAB Layers を使うと、選んだタブやグループの URL をまとめて送れます（PRO の機能・お試しの 30 日間は使えます）。</p>
+
+    <div class="blog-share blog-share-bottom" role="group" aria-label="この記事をシェア"><p class="blog-share-title">この記事が役に立ったらシェアしてください</p><div class="blog-share-buttons"><a class="bshare-btn bshare-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fnotebooklm-gemini-notebook-guide.html&amp;text=NotebookLM%EF%BC%88%E7%8F%BE%20Gemini%20Notebook%EF%BC%89%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%82%AC%E3%82%A4%E3%83%89%20%E2%80%94%20%E5%90%8D%E5%89%8D%E3%81%AE%E5%A4%89%E6%9B%B4%E3%81%A7%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%9F%E3%81%93%E3%81%A8%E3%83%BB%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%93%E3%81%A8%E3%83%BB%E4%B8%8A%E9%99%90%E3%83%BB%E4%BB%95%E4%BA%8B%E3%81%A7%E3%81%AE%E6%B5%81%E3%82%8C" target="_blank" rel="noopener" aria-label="Xでシェア"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span class="bshare-label">ポスト</span></a><a class="bshare-btn bshare-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fnotebooklm-gemini-notebook-guide.html" target="_blank" rel="noopener" aria-label="Facebookでシェア"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg><span class="bshare-label">シェア</span></a><a class="bshare-btn bshare-line" href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fnotebooklm-gemini-notebook-guide.html" target="_blank" rel="noopener" aria-label="LINEで送る"><span class="bshare-mark">LINE</span><span class="bshare-label">送る</span></a><a class="bshare-btn bshare-hatena" href="https://b.hatena.ne.jp/add?mode=confirm&amp;url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fnotebooklm-gemini-notebook-guide.html&amp;title=NotebookLM%EF%BC%88%E7%8F%BE%20Gemini%20Notebook%EF%BC%89%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%82%AC%E3%82%A4%E3%83%89%20%E2%80%94%20%E5%90%8D%E5%89%8D%E3%81%AE%E5%A4%89%E6%9B%B4%E3%81%A7%E5%A4%89%E3%82%8F%E3%81%A3%E3%81%9F%E3%81%93%E3%81%A8%E3%83%BB%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%93%E3%81%A8%E3%83%BB%E4%B8%8A%E9%99%90%E3%83%BB%E4%BB%95%E4%BA%8B%E3%81%A7%E3%81%AE%E6%B5%81%E3%82%8C" target="_blank" rel="noopener" aria-label="はてなブックマークに追加"><span class="bshare-mark">B!</span><span class="bshare-label">ブックマーク</span></a><button type="button" class="bshare-btn bshare-copy" data-url="https://tablayers.liquid-block.com/blog/notebooklm-gemini-notebook-guide.html" aria-label="リンクをコピー"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="bshare-label">リンクをコピー</span></button><button type="button" class="bshare-btn bshare-native" data-url="https://tablayers.liquid-block.com/blog/notebooklm-gemini-notebook-guide.html" data-title="NotebookLM（現 Gemini Notebook）の使い方ガイド — 名前の変更で変わったこと・できること・上限・仕事での流れ" aria-label="その他のアプリで共有" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="bshare-label">共有</span></button></div></div>
+    <div class="blog-video"><p class="blog-video-title">▶ 実際の操作を動画で見る</p><button type="button" class="blog-video-play" data-yt="YeEdM_l6fMk" aria-label="操作イメージの動画を再生"><img src="https://i.ytimg.com/vi/YeEdM_l6fMk/hqdefault.jpg" alt="LB TAB Layers 操作イメージ映像" loading="lazy" width="480" height="360"><span class="blog-video-btn" aria-hidden="true"></span></button><p class="blog-video-note">サイドバーで、ブックマークとタブをいっしょに管理する様子です。</p></div>
+    <div class="blog-cta-box"><h3>集めて、絞って、まとめて入れる。</h3><p>調べもののタブをテーマごとの棚に · 選んで NotebookLM へ · 元のページはブックマークに残る · 30 日間はすべての機能を無料で</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=notebooklm-gemini-notebook-guide" class="btn">Chrome に無料で追加 →</a></div>
+    <div class="blog-callout blog-author-box"><p><strong>この記事を書いた人：蔡本 英賛</strong>（株式会社リキッドブロック 代表取締役）</p><p>映像制作に携わって24年。2012年に神戸で株式会社リキッドブロックを設立し、CM や企業の映像、展示会・ミュージアム、大阪・関西万博の展示映像、プロジェクションマッピングなどの CG・VFX・モーショングラフィックスを手がけています（パナソニック、小林製薬、大和ハウス工業など）。バンタンゲームアカデミー（以前）と神戸・甲陽デザイン&amp;テクノロジー専門学校（神戸テック・現在）で After Effects のコンポジットと映像概論を教えています。カンヌ国際映画祭のショートフィルムコーナーと提携する国際短編映画コンペ The 48 Hour Film Project（大阪大会）でビジュアルエフェクト部門を2回受賞、兵庫県展グラフィック部門で三席・入賞。このブログは、毎日の仕事で実際にしているやり方をもとに書いています。</p><p><a href="../about.html#author">運営者情報</a> ・ <a href="https://www.liquid-block.com/works?utm_source=tablayers&amp;utm_medium=referral&amp;utm_campaign=author_box" target="_blank" rel="noopener">映像の制作実績（リキッドブロック）</a></p></div>
+
+    <div class="blog-related"><h3>関連記事</h3><a href="notebooklm-source-limit.html">NotebookLM のソースが上限（50 件）に達したら <span>→</span></a><a href="notebooklm-youtube-multiple-videos.html">NotebookLM に YouTube の動画をまとめて入れる方法 <span>→</span></a><a href="notebooklm-chrome-extension.html">NotebookLM の拡張機能でできること <span>→</span></a><a href="send-tabs-to-notebooklm.html">【機能ガイド】開いているタブを NotebookLM にまとめて追加する <span>→</span></a><a href="ai-kabeuchi-thinking.html">生成AIを「調べ物の延長」で使っていませんか — 壁打ちの始め方 <span>→</span></a></div>
+
+    <div class="blog-related">
+      <h3>🔗  参考リンク</h3>
+      <a href="https://blog.google/innovation-and-ai/products/gemini-notebook/notebooklm-gemini-notebook/" target="_blank" rel="noopener">NotebookLM is now Gemini Notebook — Google（2026-07-16）</a>
+      <a href="https://support.google.com/gemininotebook/answer/16215270?hl=ja" target="_blank" rel="noopener">ノートブックの新しいソースを追加または検索する — Gemini Notebook ヘルプ</a>
+      <a href="https://support.google.com/gemininotebook/answer/16213268?hl=ja" target="_blank" rel="noopener">Gemini Notebook のプランに関する詳細 — Gemini Notebook ヘルプ</a>
+      <a href="https://support.google.com/gemininotebook/answer/17670842?hl=ja" target="_blank" rel="noopener">Gemini Notebook の使用量上限を管理する — Gemini Notebook ヘルプ</a>
+    </div>
+    <form class="blog-search-mini" action="./" method="get" role="search"><label for="blog-search-mini-q" class="blog-search-mini-label">🔍 ブログ内を検索</label><div class="blog-search-mini-row"><input id="blog-search-mini-q" type="search" name="q" placeholder="例：スクショ、ブックマーク 重複、RSS" autocomplete="off"><button type="submit">検索</button></div></form>
+  </article>
+
+  <footer id="site-footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><img src="../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>映像・モーショングラフィックス制作<br>神戸を拠点に全国対応</p></div><div class="footer-links"><h4>Products</h4><a href="https://www.liquid-block.com/video-pool">Video Pool</a><a href="https://tablayers.liquid-block.com/">LB TAB Layers</a><a href="https://gijimemorec.liquid-block.com/">議事メモレック</a><a href="https://aipromptbar.liquid-block.com/">LB AI Prompt side bar</a></div><div class="footer-links"><h4>Company</h4><a href="https://tablayers.liquid-block.com/about.html">会社概要</a><a href="../privacy-policy.html">プライバシーポリシー</a><a href="../terms.html">利用規約</a><a href="../tokushoho.html">特定商取引法に基づく表記</a><a href="mailto:info@liquid-block.com">お問い合わせ</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X（@LBTabLayers）</a></div></div><div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div></div></footer>
+  <script src="../script.js"></script>
+  <script src="blog-ui.js" defer></script>
+<!-- store-cta:sticky --><div id="lbt-sticky-cta" style="display:none;position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:60;align-items:center;gap:14px;background:#2b2f36;color:#fff;border-radius:999px;padding:10px 12px 10px 22px;box-shadow:0 10px 30px rgba(0,0,0,.22);font-size:.95rem;max-width:calc(100% - 32px);"><span style="font-weight:700;white-space:nowrap;">タブとブックマークを、仕事ごとの棚に。30 日間すべて無料。</span><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=notebooklm-gemini-notebook-guide&amp;utm_content=sticky" style="background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:.45rem 1rem;white-space:nowrap;">Chrome に無料で追加</a><button type="button" aria-label="閉じる" style="background:none;border:none;color:#fff;opacity:.7;font-size:1.2rem;cursor:pointer;padding:0 6px;">✕</button></div><script>(function(){var b=document.getElementById('lbt-sticky-cta');if(!b)return;var k='lbtStickyCtaClosed';try{if(sessionStorage.getItem(k))return;}catch(e){}if(!matchMedia('(min-width: 900px)').matches)return;var shown=false;function f(){var h=document.documentElement.scrollHeight-innerHeight;if(!shown&&h>0&&scrollY/h>0.33){shown=true;b.style.display="flex";removeEventListener('scroll',f);}}addEventListener('scroll',f,{passive:true});f();b.querySelector('button').addEventListener('click',function(){b.style.display='none';try{sessionStorage.setItem(k,'1');}catch(e){}});})();</script><!-- /store-cta:sticky -->
+</body>
+</html>
