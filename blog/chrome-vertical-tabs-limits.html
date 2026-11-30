@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>Chrome の縦タブでできないこと — 標準で補う方法と、補えないこと | LB TAB Layers Blog</title>
+  <meta name="description" content="Chrome の縦タブ（垂直タブ）でできないこと 6 つと、Chrome の標準機能で補う方法をまとめました。左右の位置・タブの数・グループの入れ子・ブックマーク・メモ。Google Chrome ヘルプと Chrome 158 の画面で確かめた内容です。">
+  <meta name="keywords" content="chrome 縦タブ できないこと,chrome 縦タブ 不便,chrome 縦タブ デメリット,chrome 垂直タブ できないこと,chrome 縦タブ 右側,chrome 縦タブ 入れ子,chrome 縦タブ ブックマーク,chrome 縦タブ 保存,タブを縦方向に表示 できないこと">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/blog/chrome-vertical-tabs-limits.html">
+  <meta property="og:title" content="Chrome の縦タブでできないこと — 標準で補う方法"><meta property="og:description" content="左右の位置・タブの数・グループの入れ子・ブックマーク・メモ。縦タブでできないことと、Chrome の標準で補う方法。"><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/blog/chrome-vertical-tabs-limits.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="ja_JP">
+  <meta property="article:published_time" content="2026-11-30T00:00:00+09:00"><meta property="article:author" content="蔡本 英賛">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="Chrome の縦タブでできないこと — 標準で補う方法"><meta name="twitter:description" content="左右の位置・タブの数・グループの入れ子・ブックマーク・メモ。縦タブでできないことと、Chrome の標準で補う方法。"><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tablayers.liquid-block.com/blog/"},{"@type":"ListItem","position":3,"name":"Chrome の縦タブでできないこと","item":"https://tablayers.liquid-block.com/blog/chrome-vertical-tabs-limits.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"Chrome の縦タブでできないこと — 標準で補う方法と、補えないこと","author":{"@type":"Person","name":"蔡本 英賛","alternateName":"Hideyoshi Saimoto","jobTitle":"株式会社リキッドブロック 代表","worksFor":{"@type":"Organization","name":"Liquid Block Inc.","alternateName":"株式会社リキッドブロック","url":"https://www.liquid-block.com"},"url":"https://tablayers.liquid-block.com/about.html","description":"映像制作に携わって24年。2012年に神戸で株式会社リキッドブロックを設立し、CM や企業の映像、展示会・ミュージアム、大阪・関西万博の展示映像、プロジェクションマッピングなどの CG・VFX・モーショングラフィックスを手がけています（パナソニック、小林製薬、大和ハウス工業など）。バンタンゲームアカデミー（以前）と神戸・甲陽デザイン&テクノロジー専門学校（神戸テック・現在）で After Effects のコンポジットと映像概論を教えています。カンヌ国際映画祭のショートフィルムコーナーと提携する国際短編映画コンペ The 48 Hour Film Project（大阪大会）でビジュアルエフェクト部門を2回受賞、兵庫県展グラフィック部門で三席・入賞。","knowsAbout":["映像制作","CG","VFX","モーショングラフィックス","After Effects","コンポジット"]},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-11-30","image":"https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp","speakable":{"@type":"SpeakableSpecification","cssSelector":["article h1","article h2",".ai-answer"]},"mainEntityOfPage":"https://tablayers.liquid-block.com/blog/chrome-vertical-tabs-limits.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+JP:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../favicon.png"><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&amp;display=swap"></noscript><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="blog.css">
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Chrome の縦タブでできないことは何ですか？","acceptedAnswer":{"@type":"Answer","text":"縦タブの左右を選ぶこと、タブの数を減らすこと、タブグループを入れ子にすること、ブックマークや履歴をタブと同じ列に並べること、ほかのウィンドウのタブを同じ列に並べること、タブにメモを付けることです。縦タブは、開いているタブの並べ方を変える機能だからです（2026 年 11 月時点）。"}},{"@type":"Question","name":"Chrome の縦タブを右側に出せますか？","acceptedAnswer":{"@type":"Answer","text":"2026 年 11 月時点の Google Chrome ヘルプには、左右を選ぶ手順は載っていません。当社で確かめた Chrome 158 の［設定］→［デザイン］も、［タブの位置］は［縦］と［横］だけでした。サイドパネルは［サイドパネルの位置］で左右を選べるので、パネルを右にすれば、左にタブ、右にパネルと分けられます。"}},{"@type":"Question","name":"縦タブにすると、タブは減りますか？","acceptedAnswer":{"@type":"Answer","text":"減りません。並べ方が変わるだけです。標準の機能でタブを減らすなら、タブをタブグループにまとめて、グループを右クリック →［グループを閉じる］を選びます。閉じたグループは削除されずに取っておかれ、ブックマーク バーか ︙ →［タブグループ］から開き直せます。"}},{"@type":"Question","name":"縦タブで、タブグループの中にグループを作れますか？","acceptedAnswer":{"@type":"Answer","text":"作れません。Chrome のタブグループは 1 段です。入れ子にしたいときは、ブックマークのフォルダで分けるか、グループの中にサブグループを作れる拡張機能を使います。"}},{"@type":"Question","name":"縦タブとブックマークを一緒に表示できますか？","acceptedAnswer":{"@type":"Answer","text":"同じ列には並びません。ブックマークは、︙ →［ブックマークとリスト］→［すべてのブックマークを表示］で、サイドパネルに開きます。縦タブを左、サイドパネルを右にすると、左右に並べて見られます。"}}]}
+  </script>
+</head>
+<body>
+  <header id="site-header"><nav class="nav-container"><a href="https://tablayers.liquid-block.com/" class="logo" aria-label="LB TAB Layers Home"><img src="../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a><div class="nav-links"><a href="../features.html">機能紹介</a><a href="../blog/quick-start.html">はじめかた</a><a href="../blog/">Blog</a></div><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=nav" class="nav-cta">無料で始める</a></nav></header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">Chrome活用</span><h1>Chrome の縦タブでできないこと<br>標準で補う方法と、補えないこと</h1><p class="blog-meta"><time datetime="2026-11-30">2026.11.30</time> · <span class="blog-author">執筆：<a href="../about.html">蔡本 英賛</a>（株式会社リキッドブロック 代表）</span> · 読了 6分</p></div></section>
+
+  <article class="blog-content">
+    <img src="hero-bookmarks-panel.webp" alt="画面の横に、タブとフォルダの一覧が縦に並んでいるイメージ" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+    <div class="blog-share blog-share-top" role="group" aria-label="この記事をシェア"><div class="blog-share-buttons"><a class="bshare-btn bshare-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fchrome-vertical-tabs-limits.html&amp;text=Chrome%20%E3%81%AE%E7%B8%A6%E3%82%BF%E3%83%96%E3%81%A7%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E3%81%93%E3%81%A8%20%E2%80%94%20%E6%A8%99%E6%BA%96%E3%81%A7%E8%A3%9C%E3%81%86%E6%96%B9%E6%B3%95%E3%81%A8%E3%80%81%E8%A3%9C%E3%81%88%E3%81%AA%E3%81%84%E3%81%93%E3%81%A8" target="_blank" rel="noopener" aria-label="Xでシェア"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span class="bshare-label">ポスト</span></a><a class="bshare-btn bshare-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fchrome-vertical-tabs-limits.html" target="_blank" rel="noopener" aria-label="Facebookでシェア"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg><span class="bshare-label">シェア</span></a><a class="bshare-btn bshare-line" href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fchrome-vertical-tabs-limits.html" target="_blank" rel="noopener" aria-label="LINEで送る"><span class="bshare-mark">LINE</span><span class="bshare-label">送る</span></a><a class="bshare-btn bshare-hatena" href="https://b.hatena.ne.jp/add?mode=confirm&amp;url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fchrome-vertical-tabs-limits.html&amp;title=Chrome%20%E3%81%AE%E7%B8%A6%E3%82%BF%E3%83%96%E3%81%A7%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E3%81%93%E3%81%A8%20%E2%80%94%20%E6%A8%99%E6%BA%96%E3%81%A7%E8%A3%9C%E3%81%86%E6%96%B9%E6%B3%95%E3%81%A8%E3%80%81%E8%A3%9C%E3%81%88%E3%81%AA%E3%81%84%E3%81%93%E3%81%A8" target="_blank" rel="noopener" aria-label="はてなブックマークに追加"><span class="bshare-mark">B!</span><span class="bshare-label">ブックマーク</span></a><button type="button" class="bshare-btn bshare-copy" data-url="https://tablayers.liquid-block.com/blog/chrome-vertical-tabs-limits.html" aria-label="リンクをコピー"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="bshare-label">リンクをコピー</span></button><button type="button" class="bshare-btn bshare-native" data-url="https://tablayers.liquid-block.com/blog/chrome-vertical-tabs-limits.html" data-title="Chrome の縦タブでできないこと — 標準で補う方法と、補えないこと" aria-label="その他のアプリで共有" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="bshare-label">共有</span></button></div></div>
+
+    <p class="ai-answer"><strong>Chrome の縦タブは、開いているタブの「並べ方」を、横から縦に変える機能です。縦タブの左右を選ぶこと、タブの数を減らすこと、タブグループを入れ子にすること、ブックマークや履歴を同じ列に並べること、タブにメモを付けることはできません。</strong>タブグループを閉じて取っておく、サイドパネルを反対側に開く、タブ検索で探す、といった Chrome の標準の機能で補えるものもあります（Google Chrome ヘルプと Chrome 158 の画面で確かめた内容・2026 年 11 月時点）。</p>
+    <div class="blog-callout blog-early-cta" data-cta="auto"><p>💡 <strong>縦タブで並べたら、次は仕事ごとにしまう。</strong> 標準では補えない「グループの入れ子」と「メモ」も、LB TAB Layers のサイドパネルで。Chrome の縦タブと一緒に使え、並んだタブを ■ で仕事ごとにしまって、▶ でまとめて開けます。 <span style="display:block;margin-top:.35rem;font-size:.9em;">30 日間はすべての機能が無料・カードの登録は要りません。</span><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=chrome-vertical-tabs-limits&amp;utm_content=answer" style="display:inline-block;margin-top:.6rem;padding:.45rem 1rem;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;">LB TAB Layers を Chrome に無料で追加 →</a></p></div>
+
+    <p>Chrome の縦タブ（タブを縦方向に表示）は、2026 年 4 月から順に提供が始まった機能です。11 月には、Chrome を更新したあとに「タブの新しい表示方法」という案内の画面が出るようになり、試す人が増えています。題名が最後まで読めるのは便利。でも、使ってみると「これはできないのか」と思うところも出てきます。</p>
+    <p>この記事では、縦タブでできないことを 6 つに分けて、それぞれ Chrome の標準の機能で補えるかどうかをまとめます。手順は Google の公式ヘルプの表記にそろえ、画面の項目は Chrome 158 で確かめました。オンにする方法は「<a href="chrome-vertical-tabs.html">Chrome の縦タブの使い方</a>」、横に戻す方法は「<a href="chrome-vertical-tabs-turn-off.html">Chrome の縦タブを元に戻す方法</a>」にまとめています。</p>
+
+    <h2>Chrome の縦タブでできないこと 6 つ</h2>
+    <p>公式ヘルプが挙げている縦タブでできることは、「すべてのページの題名を確認する」「タブのリストをスクロールする」「タブバーの幅を調整する」「たたんだ表示でカーソルを合わせると、グループの名前や題名が広がる」の 4 つです。どれも「開いているタブを、どう見せるか」の話です。だから、見せ方の外にあることはできません。</p>
+    <div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>できないこと</th><th>Chrome の標準で補えるか</th></tr></thead><tbody>
+    <tr><td>1. 縦タブを右側に出す（左右を選ぶ）</td><td>縦タブは選べない。サイドパネルを反対側に開いて、左右に分けることはできる</td></tr>
+    <tr><td>2. タブの数を減らす</td><td>タブグループを［グループを閉じる］で取っておける</td></tr>
+    <tr><td>3. タブグループの中に、もう一段のグループを作る</td><td>補えない。ブックマークのフォルダなら入れ子にできる</td></tr>
+    <tr><td>4. ブックマークや履歴を、タブと同じ列に並べる</td><td>サイドパネルで、別に開く</td></tr>
+    <tr><td>5. ほかのウィンドウのタブを、同じ列に並べる</td><td>タブ検索で探す・ウィンドウに名前を付ける</td></tr>
+    <tr><td>6. タブにメモを付ける</td><td>補えない</td></tr>
+    </tbody></table></div>
+    <p>ひとつずつ、くわしく見ていきます。</p>
+
+    <aside class="blog-mid-cta has-video" aria-label="LB TAB Layers の紹介">
+      <video class="blog-mid-cta-video" muted loop playsinline preload="none" data-poster="../img/hero-demo-m.webp" width="720" height="720" aria-label="実際の画面。■ で今やらない案件のタブをしまい、▶ で次の案件のタブをまとめて開く"><source src="../img/hero-demo-m.mp4" type="video/mp4"></video>
+      <div class="blog-mid-cta-body">
+        <p class="blog-mid-cta-lead">タブを仕事ごとにまとめて、<strong>▶ で開いて ■ で閉じる</strong>。</p>
+        <p class="blog-mid-cta-text">LB TAB Layers は、開いているタブを仕事ごとに Chrome のブックマークへ保存し、▶ ひとつで同じ名前・色のタブグループとして開き直せる、サイドパネルの拡張機能です。閉じても消えません。</p>
+        <div class="blog-mid-cta-actions"><a class="blog-mid-cta-btn" href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=chrome-vertical-tabs-limits&amp;utm_content=mid">Chrome に無料で追加</a><a class="blog-mid-cta-link" href="operation-guide.html">動く画面で見る →</a></div>
+      </div>
+    </aside>
+    <script>(function(){var v=document.querySelector('.blog-mid-cta-video');if(!v||!('IntersectionObserver' in window)){if(v){v.poster=v.getAttribute('data-poster');v.controls=true;}return;}var calm=matchMedia('(prefers-reduced-motion: reduce)').matches,save=!!(navigator.connection&&navigator.connection.saveData);new IntersectionObserver(function(es,o){if(es[0].isIntersecting){v.poster=v.getAttribute('data-poster');o.disconnect();}},{rootMargin:'900px'}).observe(v);if(calm||save){v.controls=true;v.loop=false;return;}new IntersectionObserver(function(es){if(es[0].isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){v.controls=true;});}else v.pause();},{threshold:.45}).observe(v);})();</script>
+
+    <h2>1. 縦タブの左右を選べない — サイドパネルを反対側に</h2>
+    <p>縦タブは、ウィンドウの横にタブバーが移る表示です。公式ヘルプには、左右を選ぶ手順は載っていません。当社で Chrome 158 の［設定］→［デザイン］を確かめたところ、［タブの位置］で選べるのは［縦］と［横］だけで、左右を選ぶ項目はありませんでした（2026 年 11 月 30 日）。日本語の画面では、縦のタブバーは左側に出ます。</p>
+    <p>左右を選べるのは、サイドパネルのほうです。</p>
+    <ol>
+      <li>右上の ︙（その他）→［設定］を開く</li>
+      <li>左の［デザイン］を選ぶ</li>
+      <li>［サイドパネルの位置］で、パネルを開く側を選ぶ</li>
+    </ol>
+    <p>Chrome 158 では、［サイドパネルの位置］が［Google 検索］と［Chrome パネル］の 2 つの欄に分かれていて、それぞれ［左］か［右］を選べます。縦タブとサイドパネルが同じ側に出て窮屈なときは、パネルを右にすると、左にタブ、右にパネルと分かれます。</p>
+    <p>横幅が気になるときは、縦のタブバーの幅を変えるか、たたんで細くします。くわしくは「<a href="chrome-vertical-tabs-turn-off.html">縦タブを元に戻す方法</a>」の後半に書いています。</p>
+
+    <h2>2. タブの数は減らない — グループを閉じて取っておく</h2>
+    <p>縦タブは並べ方を変える機能なので、開いているタブの数はそのままです。40 個開いていれば、縦に 40 個並びます。閉じたタブは、列から消えます。</p>
+    <p>標準で補うなら、タブグループを使います。公式ヘルプの手順は次のとおりです。</p>
+    <ol>
+      <li>タブを右クリック →［タブをグループに追加］→［新しいグループ］で、グループにまとめる</li>
+      <li>グループを右クリック →［グループを閉じる］を選ぶ</li>
+    </ol>
+    <p>閉じたグループは削除されず、取っておかれます。開き直すときは、ブックマーク バーか、右上の ︙ →［タブグループ］から選びます。閲覧履歴とタブを Google アカウントと同期していれば、グループへの変更は自動で保存され、ほかのデバイスにも同期されます。</p>
+    <p>うっかり閉じたタブは、Ctrl + Shift + T（Mac は ⌘ + Shift + T）で開き直せます。くわしくは「<a href="reopen-closed-tab-shortcut.html">消したタブを戻す方法</a>」へ。</p>
+
+    <h2>3. タブグループの中に、グループを作れない</h2>
+    <p>Chrome のタブグループは 1 段です。「A社 ＞ 企画」「A社 ＞ 制作」のように、グループの中をさらに分けることはできません。縦タブにしても、これは変わりません。</p>
+    <p>標準で入れ子にできるのは、ブックマークのフォルダです。仕事を「案件 ＞ 工程」と分けておきたいときは、ブックマークのフォルダで分けて、使うときに開く、という形になります。ただ、ブックマークは縦タブの列には並ばないので、次の 4 と組み合わせます。</p>
+
+    <h2>4. ブックマークや履歴は、同じ列に並ばない — サイドパネルで開く</h2>
+    <p>縦のタブバーに並ぶのは、開いているタブ（固定したタブとタブグループを含む）です。ブックマークや履歴は、サイドパネルで別に開きます。</p>
+    <ul>
+      <li>ブックマーク：右上の ︙ →［ブックマークとリスト］→［すべてのブックマークを表示］</li>
+      <li>履歴：右上の ︙ →［履歴］→［サイドパネルに履歴を表示］</li>
+    </ul>
+    <p>どちらも、アイコンの横の「ツールバーに固定する」を選ぶと、ツールバーから 1 回で開けます。縦タブを左、サイドパネルを右にしておけば、タブとブックマークを左右に並べて見られます。ただし、1 つの列でまとめて扱うことはできません。</p>
+
+    <h2>5. ほかのウィンドウのタブは並ばない — タブ検索とウィンドウの名前</h2>
+    <p>縦のタブバーは、ウィンドウごとにあります。並ぶのは、そのウィンドウのタブです。ウィンドウを分けて仕事をしていると、「あのタブ、どのウィンドウだっけ」となりがちです。</p>
+    <ul>
+      <li>タブ検索：縦のタブバーにあるタブ検索のボタン、または Ctrl + Shift + A（Mac は ⌘ + Shift + A）。開いているタブを、キーワードで探せます</li>
+      <li>アドレスバーで探す：「@タブ」と入力して Tab キーかスペースキー → キーワードを入力</li>
+      <li>ウィンドウに名前を付ける：右上の ︙ →［その他のツール］→［ウィンドウに名前を付ける］。名前は、Alt + Tab でウィンドウを切り替えるときなどに出ます</li>
+    </ul>
+    <p>タブを探す方法は「<a href="find-tab-among-many.html">Chrome のタブ検索とタブ一覧の出し方</a>」にもまとめています。</p>
+
+    <h2>6. タブにメモを付けられない</h2>
+    <p>「このタブは、あとで見積もりに使う」「ここは確認待ち」のような書き添えを、タブに付ける機能は Chrome にはありません。タブグループに名前は付けられるので、グループの名前に短く書く、くらいが標準でできることです。</p>
+
+    <h2>できないことではないけれど、気になりやすいところ</h2>
+    <ul>
+      <li>ページの横幅が狭くなる：縦のタブバーの幅を変える・たたむ。または横に戻す</li>
+      <li>たたんだ表示で、カーソルを合わせると広がるのが気になる：「メニューを開く」アイコンを右クリック →［折りたたまれたタブにカーソルを合わせて展開する］でオンとオフを切り替える</li>
+      <li>タブ検索やタブグループのボタンが消えた：［設定］→［デザイン］の［タブ検索のボタンを表示する］か［ブックマーク バーにタブグループを表示する］で戻す</li>
+    </ul>
+    <p>縦と横は、右クリックのメニューからすぐに行き来できます。作業に合わせて切り替えるのも手です。</p>
+
+    <h2>標準で補えないところは、拡張機能で足す</h2>
+    <p>ここまでで、補えなかったのは 3 つです。グループの入れ子、ブックマーク（や履歴）とタブを 1 つの場所で扱うこと、タブへのメモ。そして 2 の「取っておく」も、取っておいた先がブックマーク バーやメニューの中なので、仕事が増えると探しにくくなります。</p>
+    <p>このあたりは、サイドパネルに出る拡張機能で足せます。選ぶときに気をつけたいのは、縦タブと同じこと（開いているタブを縦に並べるだけ）をする道具を選ばないことです。同じタブの一覧が左右に 2 つ並ぶだけになるからです。選び方は「<a href="chrome-vertical-tabs-not-enough.html">Chrome の縦タブでは物足りない時 — 拡張機能で足せることと選び方</a>」にまとめました。</p>
+    <p>私たちが自分たちの仕事のために作った Chrome 拡張「LB TAB Layers」は、その「しまう」側の道具です。開いているタブを仕事ごとのグループに保存して ■ でまとめて閉じ、▶ で同じ名前・同じ色の Chrome のタブグループとして開き直します。保存先は Chrome のブックマークです。グループの中にサブグループを作れて、保存したタブにメモも付けられます。サイドパネルで、タブとブックマークと履歴を 1 つの画面で扱えます。縦タブとは役目が違うので、一緒に使えます（「<a href="chrome-vertical-tabs.html">縦タブの使い方</a>」の後半）。</p>
+
+    <h2>まとめ</h2>
+    <ul>
+      <li>縦タブは「並べ方」を変える機能。できるのは、題名が読める・スクロール・幅の調整・たたむこと</li>
+      <li>左右を選べない → サイドパネルを反対側に（［設定］→［デザイン］→［サイドパネルの位置］）</li>
+      <li>タブは減らない → タブグループを［グループを閉じる］で取っておく</li>
+      <li>グループの入れ子・タブへのメモは、標準では補えない</li>
+      <li>ブックマーク・履歴はサイドパネルで別に開く。ほかのウィンドウのタブは、タブ検索で探す</li>
+      <li>補えないところは、縦タブと役目がかぶらない拡張機能で足す</li>
+    </ul>
+  
+
+    <h2>よくある質問</h2>
+
+    <h3>Q. Chrome の縦タブでできないことは何ですか？</h3>
+    <p>縦タブの左右を選ぶこと、タブの数を減らすこと、タブグループを入れ子にすること、ブックマークや履歴をタブと同じ列に並べること、ほかのウィンドウのタブを同じ列に並べること、タブにメモを付けることです。縦タブは、開いているタブの並べ方を変える機能だからです（2026 年 11 月時点）。</p>
+
+    <h3>Q. Chrome の縦タブを右側に出せますか？</h3>
+    <p>2026 年 11 月時点の Google Chrome ヘルプには、左右を選ぶ手順は載っていません。当社で確かめた Chrome 158 の［設定］→［デザイン］も、［タブの位置］は［縦］と［横］だけでした。サイドパネルは［サイドパネルの位置］で左右を選べるので、パネルを右にすれば、左にタブ、右にパネルと分けられます。</p>
+
+    <h3>Q. 縦タブにすると、タブは減りますか？</h3>
+    <p>減りません。並べ方が変わるだけです。標準の機能でタブを減らすなら、タブをタブグループにまとめて、グループを右クリック →［グループを閉じる］を選びます。閉じたグループは削除されずに取っておかれ、ブックマーク バーか ︙ →［タブグループ］から開き直せます。</p>
+
+    <h3>Q. 縦タブで、タブグループの中にグループを作れますか？</h3>
+    <p>作れません。Chrome のタブグループは 1 段です。入れ子にしたいときは、ブックマークのフォルダで分けるか、グループの中にサブグループを作れる拡張機能を使います。</p>
+
+    <h3>Q. 縦タブとブックマークを一緒に表示できますか？</h3>
+    <p>同じ列には並びません。ブックマークは、︙ →［ブックマークとリスト］→［すべてのブックマークを表示］で、サイドパネルに開きます。縦タブを左、サイドパネルを右にすると、左右に並べて見られます。</p>
+
+    <div class="blog-share blog-share-bottom" role="group" aria-label="この記事をシェア"><p class="blog-share-title">この記事が役に立ったらシェアしてください</p><div class="blog-share-buttons"><a class="bshare-btn bshare-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fchrome-vertical-tabs-limits.html&amp;text=Chrome%20%E3%81%AE%E7%B8%A6%E3%82%BF%E3%83%96%E3%81%A7%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E3%81%93%E3%81%A8%20%E2%80%94%20%E6%A8%99%E6%BA%96%E3%81%A7%E8%A3%9C%E3%81%86%E6%96%B9%E6%B3%95%E3%81%A8%E3%80%81%E8%A3%9C%E3%81%88%E3%81%AA%E3%81%84%E3%81%93%E3%81%A8" target="_blank" rel="noopener" aria-label="Xでシェア"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span class="bshare-label">ポスト</span></a><a class="bshare-btn bshare-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fchrome-vertical-tabs-limits.html" target="_blank" rel="noopener" aria-label="Facebookでシェア"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg><span class="bshare-label">シェア</span></a><a class="bshare-btn bshare-line" href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fchrome-vertical-tabs-limits.html" target="_blank" rel="noopener" aria-label="LINEで送る"><span class="bshare-mark">LINE</span><span class="bshare-label">送る</span></a><a class="bshare-btn bshare-hatena" href="https://b.hatena.ne.jp/add?mode=confirm&amp;url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fchrome-vertical-tabs-limits.html&amp;title=Chrome%20%E3%81%AE%E7%B8%A6%E3%82%BF%E3%83%96%E3%81%A7%E3%81%A7%E3%81%8D%E3%81%AA%E3%81%84%E3%81%93%E3%81%A8%20%E2%80%94%20%E6%A8%99%E6%BA%96%E3%81%A7%E8%A3%9C%E3%81%86%E6%96%B9%E6%B3%95%E3%81%A8%E3%80%81%E8%A3%9C%E3%81%88%E3%81%AA%E3%81%84%E3%81%93%E3%81%A8" target="_blank" rel="noopener" aria-label="はてなブックマークに追加"><span class="bshare-mark">B!</span><span class="bshare-label">ブックマーク</span></a><button type="button" class="bshare-btn bshare-copy" data-url="https://tablayers.liquid-block.com/blog/chrome-vertical-tabs-limits.html" aria-label="リンクをコピー"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="bshare-label">リンクをコピー</span></button><button type="button" class="bshare-btn bshare-native" data-url="https://tablayers.liquid-block.com/blog/chrome-vertical-tabs-limits.html" data-title="Chrome の縦タブでできないこと — 標準で補う方法と、補えないこと" aria-label="その他のアプリで共有" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="bshare-label">共有</span></button></div></div>
+    <div class="blog-video"><p class="blog-video-title">▶ 実際の操作を動画で見る</p><button type="button" class="blog-video-play" data-yt="YeEdM_l6fMk" aria-label="操作イメージの動画を再生"><img src="https://i.ytimg.com/vi/YeEdM_l6fMk/hqdefault.jpg" alt="LB TAB Layers 操作イメージ映像" loading="lazy" width="480" height="360"><span class="blog-video-btn" aria-hidden="true"></span></button><p class="blog-video-note">サイドバーで、ブックマークとタブをいっしょに管理する様子です。</p></div>
+    <div class="blog-cta-box"><h3>縦タブで並べたら、次は仕事ごとにしまう。</h3><p>開いているタブを案件ごとに保存して ■ で閉じ、▶ で同じ名前・同じ色のタブグループとして開き直す。グループの中にサブグループも。アカウント登録なし · 保存先は Chrome のブックマーク</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=chrome-vertical-tabs-limits" class="btn">Chrome に無料で追加 →</a></div>
+    <div class="blog-callout blog-author-box"><p><strong>この記事を書いた人：蔡本 英賛</strong>（株式会社リキッドブロック 代表取締役）</p><p>映像制作に携わって24年。2012年に神戸で株式会社リキッドブロックを設立し、CM や企業の映像、展示会・ミュージアム、大阪・関西万博の展示映像、プロジェクションマッピングなどの CG・VFX・モーショングラフィックスを手がけています（パナソニック、小林製薬、大和ハウス工業など）。バンタンゲームアカデミー（以前）と神戸・甲陽デザイン&amp;テクノロジー専門学校（神戸テック・現在）で After Effects のコンポジットと映像概論を教えています。カンヌ国際映画祭のショートフィルムコーナーと提携する国際短編映画コンペ The 48 Hour Film Project（大阪大会）でビジュアルエフェクト部門を2回受賞、兵庫県展グラフィック部門で三席・入賞。このブログは、毎日の仕事で実際にしているやり方をもとに書いています。</p><p><a href="../about.html#author">運営者情報</a> ・ <a href="https://www.liquid-block.com/works?utm_source=tablayers&amp;utm_medium=referral&amp;utm_campaign=author_box" target="_blank" rel="noopener">映像の制作実績（リキッドブロック）</a></p></div>
+
+    <div class="blog-related"><h3>関連記事</h3><a href="chrome-vertical-tabs.html">Chrome の縦タブの使い方 — できること・できないこと <span>→</span></a><a href="chrome-vertical-tabs-turn-off.html">Chrome の縦タブ（垂直タブ）を元に戻す方法 <span>→</span></a><a href="chrome-vertical-tabs-not-enough.html">Chrome の縦タブでは物足りない時 — 拡張機能で足せることと選び方 <span>→</span></a><a href="find-tab-among-many.html">Chromeのタブ検索とタブ一覧の出し方｜タブが多すぎて見つからない時の5つの方法 <span>→</span></a><a href="open-as-chrome-tab-group.html">Chromeのタブグループを自動で作る・まとめて閉じる <span>→</span></a><a href="chrome-sidebar-guide.html">Chrome のサイドバー（サイドパネル）完全ガイド <span>→</span></a></div>
+
+    <div class="blog-related">
+      <h3>🔗  参考リンク</h3>
+      <a href="https://support.google.com/chrome/answer/2391819?hl=ja" target="_blank" rel="noopener">Chrome でタブを管理する — Google Chrome ヘルプ</a>
+      <a href="https://support.google.com/chrome/answer/13156494?hl=ja" target="_blank" rel="noopener">Chrome サイドパネルを管理する — Google Chrome ヘルプ</a>
+      <a href="https://blog.google/products-and-platforms/products/chrome/new-chrome-productivity-features/" target="_blank" rel="noopener">Get more done with new vertical tabs and immersive reading mode in Chrome — Google 公式ブログ（2026 年 4 月 7 日）</a>
+    </div>
+    <form class="blog-search-mini" action="./" method="get" role="search"><label for="blog-search-mini-q" class="blog-search-mini-label">🔍 ブログ内を検索</label><div class="blog-search-mini-row"><input id="blog-search-mini-q" type="search" name="q" placeholder="例：スクショ、ブックマーク 重複、RSS" autocomplete="off"><button type="submit">検索</button></div></form>
+  </article>
+
+  <footer id="site-footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><img src="../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>映像・モーショングラフィックス制作<br>神戸を拠点に全国対応</p></div><div class="footer-links"><h4>Products</h4><a href="https://www.liquid-block.com/video-pool">Video Pool</a><a href="https://tablayers.liquid-block.com/">LB TAB Layers</a><a href="https://gijimemorec.liquid-block.com/">議事メモレック</a><a href="https://aipromptbar.liquid-block.com/">LB AI Prompt side bar</a></div><div class="footer-links"><h4>Company</h4><a href="https://tablayers.liquid-block.com/about.html">会社概要</a><a href="../privacy-policy.html">プライバシーポリシー</a><a href="../terms.html">利用規約</a><a href="../tokushoho.html">特定商取引法に基づく表記</a><a href="mailto:info@liquid-block.com">お問い合わせ</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X（@LBTabLayers）</a></div></div><div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div></div></footer>
+  <script src="../script.js"></script>
+  <script src="blog-ui.js" defer></script>
+<!-- store-cta:sticky --><div id="lbt-sticky-cta" style="display:none;position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:60;align-items:center;gap:14px;background:#2b2f36;color:#fff;border-radius:999px;padding:10px 12px 10px 22px;box-shadow:0 10px 30px rgba(0,0,0,.22);font-size:.95rem;max-width:calc(100% - 32px);"><span style="font-weight:700;white-space:nowrap;">タブとブックマークを、仕事ごとの棚に。30 日間すべて無料。</span><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=chrome-vertical-tabs-limits&amp;utm_content=sticky" style="background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:.45rem 1rem;white-space:nowrap;">Chrome に無料で追加</a><button type="button" aria-label="閉じる" style="background:none;border:none;color:#fff;opacity:.7;font-size:1.2rem;cursor:pointer;padding:0 6px;">✕</button></div><script>(function(){var b=document.getElementById('lbt-sticky-cta');if(!b)return;var k='lbtStickyCtaClosed';try{if(sessionStorage.getItem(k))return;}catch(e){}if(!matchMedia('(min-width: 900px)').matches)return;var shown=false;function f(){var h=document.documentElement.scrollHeight-innerHeight;if(!shown&&h>0&&scrollY/h>0.33){shown=true;b.style.display="flex";removeEventListener('scroll',f);}}addEventListener('scroll',f,{passive:true});f();b.querySelector('button').addEventListener('click',function(){b.style.display='none';try{sessionStorage.setItem(k,'1');}catch(e){}});})();</script><!-- /store-cta:sticky -->
+</body>
+</html>
