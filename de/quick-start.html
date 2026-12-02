@@ -36,9 +36,184 @@
   <link rel="icon" type="image/png" href="../favicon.png">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.x/dist/tabler-icons.min.css">
   <link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../blog/blog.css">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&family=LINE+Seed+JP:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{ /* サイト（lp/style.css）と同じ色 */
+  --bg:#F5F5F7; --white:#FFFFFF; --ink:#1D1D1F; --sub:#6E6E73; --accent:#4A60D1; --hot:#E5484D; --line:rgba(0,0,0,.08);
+  --dark:#000; --dark-ink:#F5F5F7; --dark-sub:#A1A1A6;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:Inter,"Noto Sans JP",system-ui,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+h1,h2,p,span{word-break:auto-phrase;line-break:strict}
+h1,h2{text-wrap:balance}
+
+/* ── はじめ ── */
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:80px 24px 40px}
+.done{font-size:17px;font-weight:600;color:#1E7A4C}
+.hero h1{white-space:nowrap;font-size:min(6.6vw,104px);font-weight:900;line-height:1.08;letter-spacing:-.01em;margin-top:18px}
+.grad{background:linear-gradient(90deg,#4A60D1,#8B5CF6 55%,#E5484D);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p{font-size:clamp(18px,1.7vw,26px);color:var(--sub);margin-top:26px;font-weight:500}
+.key{display:inline-block;font-family:Inter,sans-serif;font-weight:800;background:#fff;color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:1px 12px;box-shadow:0 2px 0 #C9CCD6;margin:0 3px}
+.nw{white-space:nowrap;display:inline-block}.small{font-size:.8em;margin-top:10px}
+.card b{white-space:nowrap}
+.hint{margin-top:56px;font-size:15px;color:var(--sub);animation:bob 1.8s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(8px)}}
+
+/* ── 場面 ── */
+.scene{padding:18vh 24px 10vh;text-align:center}
+.eyebrow{font-size:clamp(15px,1.3vw,19px);font-weight:700;color:var(--accent)}
+.scene h2{white-space:nowrap;font-size:min(5.6vw,80px);font-weight:900;line-height:1.12;letter-spacing:-.01em;margin-top:12px}
+.scene .lead{font-size:clamp(17px,1.6vw,24px);color:var(--sub);max-width:34em;margin:26px auto 0;line-height:1.65;font-weight:500}
+.try{display:inline-block;margin-top:22px;font-size:16px;font-weight:600;color:var(--accent)}
+.shot{margin:7vh auto 0;max-width:1240px;border-radius:22px;overflow:hidden;background:#fff;
+  box-shadow:0 40px 90px rgba(20,30,80,.14),0 0 0 1px var(--line);
+  transform:scale(.86) translateY(40px);opacity:.35;transition:transform 1s cubic-bezier(.16,1,.3,1),opacity 1s}
+.shot.in{transform:none;opacity:1}
+.shot video,.shot img{display:block;width:100%;height:auto}
+.todo{display:block;font-size:12px;color:#9a6a00;background:#FFF6DA;padding:6px 10px}
+
+/* 見せ場は黒（製品紹介の「プロ向け」の段のように） */
+.dark{background:var(--dark);color:var(--dark-ink)}
+.dark .eyebrow{color:#FF6B7A}
+.dark .lead{color:var(--dark-sub)}
+.dark .shot{box-shadow:0 40px 120px rgba(120,90,255,.25),0 0 0 1px rgba(255,255,255,.08)}
+.dark h2 .grad{background-image:linear-gradient(90deg,#8FA2FF,#C38BFF 50%,#FF7A8A)}
+
+/* ── 他にも ── */
+.more{padding:20vh 24px;text-align:center;background:var(--white)}
+.more h2{white-space:nowrap;font-size:min(6vw,64px);font-weight:900}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin:56px auto 0;max-width:1180px;text-align:left}
+.card{background:var(--bg);border-radius:20px;padding:30px 24px}
+.card b{display:block;font-size:22px;font-weight:800}
+.card span{display:block;font-size:16px;color:var(--sub);margin-top:10px;line-height:1.7}
+
+/* ── 最後 ── */
+.final{min-height:92vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 24px}
+.final h2{white-space:nowrap;font-size:min(6vw,84px);font-weight:900;line-height:1.12}
+.final p{font-size:clamp(17px,1.6vw,23px);color:var(--sub);margin-top:24px;font-weight:500}
+.final .free{margin-top:36px;font-size:15px}
+.final a{margin-top:28px;color:var(--accent);font-size:17px;font-weight:600;text-decoration:none}
+
+@media (max-width:900px){ .grid{grid-template-columns:1fr!important} .scene h2{font-size:6.4vw} .hero h1{font-size:7.4vw} .final h2{font-size:6.6vw} .grid{grid-template-columns:1fr 1fr} .scene{padding:12vh 18px 6vh} .shot{border-radius:14px} }
+@media (prefers-reduced-motion:reduce){ .shot{transform:none;opacity:1;transition:none} .nw{white-space:nowrap;display:inline-block}.small{font-size:.8em;margin-top:10px}
+.card b{white-space:nowrap}
+.hint{animation:none} }
+
+/* ── 動き（2026-12-01 夜 本人「タイポも動かしたい」） ── */
+/* 見出し：行ごとに下から現れる（覆いの中からせり上がる） */
+.ln{display:block;overflow:hidden;padding-bottom:.08em}
+.ln>i{display:inline-block;font-style:normal;transform:translateY(105%);transition:transform 1s cubic-bezier(.16,1,.3,1)}
+.in .ln>i{transform:none}
+.in .ln:nth-child(2)>i{transition-delay:.12s}
+.in .ln:nth-child(3)>i{transition-delay:.24s}
+/* はじめの見出しは 1 文字ずつ */
+.ch{display:inline-block;opacity:0;transform:translateY(.5em) scale(.96);filter:blur(6px);transition:opacity .7s,transform .9s cubic-bezier(.16,1,.3,1),filter .7s}
+.in .ch{opacity:1;transform:none;filter:none}
+/* 小見出し・説明・ボタンは、少し遅れて浮かぶ */
+.rise{opacity:0;transform:translateY(18px);transition:opacity .9s,transform .9s cubic-bezier(.16,1,.3,1)}
+.in .rise{opacity:1;transform:none}
+.in .rise.d1{transition-delay:.35s}.in .rise.d2{transition-delay:.55s}.in .rise.d3{transition-delay:.75s}
+/* 色のついた言葉は、光が流れ続ける */
+.grad{background-size:220% 100%;animation:shine 6s linear infinite}
+@keyframes shine{from{background-position:0% 0}to{background-position:-220% 0}}
+.grad{background-image:linear-gradient(90deg,#4A60D1,#8B5CF6,#E5484D,#8B5CF6,#4A60D1)}
+.dark h2 .grad{background-image:linear-gradient(90deg,#8FA2FF,#C38BFF,#FF7A8A,#C38BFF,#8FA2FF)}
+/* 画面はスクロールに合わせて大きくなる（JS が --p を 0〜1 で入れる） */
+.shot{transform:scale(calc(.82 + .18 * var(--p,0))) translateY(calc(60px * (1 - var(--p,0))));opacity:calc(.25 + .75 * var(--p,0));transition:none}
+.shot.in{transform:scale(calc(.82 + .18 * var(--p,0))) translateY(calc(60px * (1 - var(--p,0))))}
+/* カードは順番に */
+.card{opacity:0;transform:translateY(24px);transition:opacity .8s,transform .8s cubic-bezier(.16,1,.3,1)}
+.in .card{opacity:1;transform:none}
+.in .card:nth-child(2){transition-delay:.1s}.in .card:nth-child(3){transition-delay:.2s}.in .card:nth-child(4){transition-delay:.3s}
+/* キーは押されたように沈む */
+.in .key.tap{animation:tap 2.4s ease-in-out 1.2s infinite}
+@keyframes tap{0%,70%,100%{transform:none;box-shadow:0 2px 0 #C9CCD6}78%{transform:translateY(2px);box-shadow:0 0 0 #C9CCD6}}
+@media (prefers-reduced-motion:reduce){
+  .ln>i,.ch,.rise,.card{transform:none!important;opacity:1!important;filter:none!important;transition:none!important}
+  .grad,.key.tap{animation:none!important}
+  .shot{transform:none!important;opacity:1!important}
+}
+
+/* ── スクロールと動画の連動（2026-12-01 夜 本人） ──
+   場面は縦に長く（--len）、中身は画面に貼りつく。スクロールした分だけ動画が進む */
+.scene{padding:0;height:var(--len,260vh)}
+.scene.still{--len:140vh}
+.pin{position:sticky;top:0;height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:6vh 24px 4vh;overflow:hidden}
+.pin .shot{margin-top:3vh;width:min(1240px,calc(50vh * 16 / 9));flex:none}
+.bar{position:relative;height:3px;width:min(1240px,calc(50vh * 16 / 9));margin-top:14px;background:var(--line);border-radius:3px;overflow:hidden}
+.bar i{position:absolute;inset:0;transform-origin:left;transform:scaleX(var(--v,0));background:var(--accent)}
+.dark .bar{background:rgba(255,255,255,.12)}.dark .bar i{background:#C38BFF}
+@media (max-width:900px){ .pin .shot,.bar{width:100%} }
+
+/* ── 動画の終わり 1 秒：タイトル（見出し）だけがカメラに飛び込むように大きくなって見切れる（2026-12-02 本人） ── */
+.scene h2{position:relative;z-index:3;transform-origin:50% 50%;will-change:transform,opacity}
+@media (prefers-reduced-motion:reduce){ .scene h2{transform:none!important;opacity:1!important} }
+.lead .nw,.card .nw,.free .nw{display:inline}
+@media (min-width:901px){ .lead .nw,.card .nw,.free .nw{white-space:nowrap} }
+@media (max-width:900px){ .lead .nw,.card .nw,.free .nw{white-space:nowrap} .lead{font-size:min(17px,4.4vw)} }
+
+/* ── 色を足す（2026-12-02 本人「地味」）：場面ごとに色の光を背景に、はじめは動く色の雲 ── */
+.hero{position:relative;overflow:hidden}
+.hero::before,.hero::after{content:"";position:absolute;width:60vw;height:60vw;border-radius:50%;filter:blur(90px);opacity:.55;z-index:-1;animation:drift 16s ease-in-out infinite alternate}
+.hero::before{background:#8B9CFF;left:-15vw;top:-20vw}
+.hero::after{background:#FF9AB3;right:-18vw;bottom:-25vw;animation-delay:-6s}
+@keyframes drift{to{transform:translate(8vw,6vw) scale(1.15)}}
+.scene{position:relative}
+.scene .pin::before{content:"";position:absolute;left:50%;top:58%;width:min(1300px,90vw);height:70vh;transform:translate(-50%,-50%);border-radius:50%;filter:blur(80px);opacity:.5;z-index:-1;background:var(--glow,#c7d0ff)}
+.scene:nth-of-type(2){--glow:#b9c6ff;--eye:#4A60D1}
+.scene:nth-of-type(3){--glow:#ffd3a8;--eye:#E07A1F}
+.scene:nth-of-type(4){--glow:#b8f0d5;--eye:#1E9E63}
+.scene:nth-of-type(5){--glow:#ffc2cf;--eye:#E5484D}
+.scene:nth-of-type(6){--glow:#d7c2ff;--eye:#7C4DFF}
+.scene:nth-of-type(7){--glow:#a9e8ff;--eye:#0E8FC2}
+.scene:nth-of-type(8){--glow:#ffe59a;--eye:#C28A00}
+.scene:nth-of-type(9){--glow:#c4f1f9;--eye:#0B8A9E}
+.scene:nth-of-type(10){--glow:#ffd6e8;--eye:#C2185B}
+.scene:nth-of-type(11){--glow:#d4f5c4;--eye:#3B8F1E}
+.scene:nth-of-type(12){--glow:#ffe2c4;--eye:#D35400}
+.scene:nth-of-type(13){--glow:#fff0b3;--eye:#B7791F}
+.scene:not(.dark) .eyebrow{display:inline-block;color:#fff;background:var(--eye,#4A60D1);padding:5px 16px;border-radius:999px}
+.dark .pin::before{background:radial-gradient(circle,#6d4aff 0%,#ff4f8b 60%,transparent 70%);opacity:.35}
+.more{background:linear-gradient(180deg,#fff, #f1eefe)}
+.card:nth-child(1){background:#eef1ff}.card:nth-child(2){background:#eafaf2}.card:nth-child(3){background:#fff1ea}.card:nth-child(4){background:#fdf0f6}.card:nth-child(5){background:#f3eeff}.card:nth-child(6){background:#e9f7fb}.card:nth-child(7){background:#fff8e1}.card:nth-child(8){background:#eef7ea}.card:nth-child(n+5){transition-delay:.4s}
+.final{position:relative;overflow:hidden}
+.final::before{content:"";position:absolute;inset:auto -10vw -30vw -10vw;height:60vw;background:radial-gradient(circle at 50% 40%,#c7b8ff,transparent 60%),radial-gradient(circle at 20% 60%,#ffc6d6,transparent 55%),radial-gradient(circle at 80% 60%,#b8e6ff,transparent 55%);filter:blur(30px);z-index:-1}
+@media (prefers-reduced-motion:reduce){ .hero::before,.hero::after{animation:none} }
+.road{text-align:center;margin:72px auto 0;max-width:900px}.road p{margin:0;font-size:clamp(17px,1.6vw,22px);line-height:1.8;color:#6E6E73}.road .road-big{margin-top:18px;font-size:clamp(30px,4.2vw,58px);font-weight:900;line-height:1.25;color:#1d1d1f;letter-spacing:-.01em}
+/* 12/2 本人：見返しやすく。左の目次（場面ごとの薄い四角）と、動画だけを再生するボタン */
+.qnav{position:fixed;left:18px;top:50%;transform:translateY(-50%);z-index:50;display:flex;flex-direction:column;gap:7px;opacity:.55;transition:opacity .3s}
+.qnav:hover{opacity:1}
+.qnav a{--c:#4A60D1;position:relative;display:block;width:12px;height:12px;border-radius:3px;background:transparent;border:1.5px solid var(--c);opacity:.45;transition:background .25s,transform .25s,opacity .25s}.qnav a:hover{opacity:1;transform:scale(1.2)}
+.qnav a.on{background:var(--c);opacity:1;transform:scale(1.3)}
+.qnav a.done{background:var(--c);opacity:.4}
+.qnav a span{position:absolute;left:22px;top:50%;transform:translateY(-50%);white-space:nowrap;font-size:12px;font-weight:600;color:#1d1d1f;background:rgba(255,255,255,.92);padding:3px 9px;border-radius:999px;box-shadow:0 2px 8px rgba(0,0,0,.1);opacity:0;pointer-events:none;transition:opacity .2s}
+.qnav a:hover span{opacity:1}
+.qnav .cnt{font-size:11px;color:#6E6E73;text-align:center;margin-top:4px;font-variant-numeric:tabular-nums}
+body.dark-now .qnav .cnt{color:#aaa}
+.qplay{position:absolute;right:14px;bottom:14px;z-index:3;display:flex;align-items:center;gap:6px;border:0;cursor:pointer;font:600 13px/1 Inter,"Noto Sans JP",sans-serif;color:#fff;background:rgba(0,0,0,.55);backdrop-filter:blur(6px);padding:9px 14px 9px 12px;border-radius:999px;opacity:.85;transition:opacity .2s,transform .2s}
+.qplay:hover{opacity:1;transform:scale(1.04)}
+.qplay svg{width:14px;height:14px}
+.shot{position:relative}
+.qlb{position:fixed;inset:0;z-index:100;background:rgba(10,10,14,.86);display:none;align-items:center;justify-content:center;padding:4vh 4vw}
+.qlb.open{display:flex}
+.qlb video{max-width:min(1280px,92vw);max-height:84vh;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.5);background:#000}
+.qlb button{position:absolute;top:20px;right:24px;border:0;background:rgba(255,255,255,.14);color:#fff;font:600 14px Inter,"Noto Sans JP",sans-serif;padding:9px 16px;border-radius:999px;cursor:pointer}
+/* 12/2 本人「LP のフォントと違う」→ LP と同じ：見出しは日本語 LINE Seed JP 700、ほかの言語 Inter 700 */
+.hero h1,.scene h2,.more h2,.final h2,.road .road-big,.card b{font-weight:700}
+html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html[lang="ja"] .final h2,html[lang="ja"] .road .road-big,html[lang="ja"] .card b,html[lang="ja"] .eyebrow{font-family:'LINE Seed JP','Inter','Noto Sans JP',sans-serif}
+@media (max-width:600px){html:not([lang="ja"]) .lead .nw,html:not([lang="ja"]) .card .nw{white-space:normal}}
+</style>
+<style>
+#site-header{display:none!important}
+#qs-detail{background:#F5F5F7;border-top:1px solid rgba(0,0,0,.06)}
+#qs-detail .detail-lead{text-align:center;padding:72px 24px 8px;font-size:15px;color:#6E6E73}
+#qs-detail h1,#qs-detail h2,#qs-detail h3,#qs-detail p,#qs-detail span{word-break:normal;white-space:normal;text-wrap:wrap}
+#qs-detail h2{font-size:revert;line-height:revert}
+</style>
 </head>
 <body>
-  <header id="site-header">
+<header id="site-header">
     <nav class="nav-container">
       <a href="https://tablayers.liquid-block.com/de/" class="logo" aria-label="LB TAB Layers"><img src="../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a>
       <div class="nav-links">
@@ -51,6 +226,142 @@
       <a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=lp&amp;utm_campaign=de_nav" class="nav-cta">Zu Chrome hinzufügen</a>
     </nav>
   </header>
+<!-- 2026-12-02：上は新しいクイックチュートリアル（qs-tutorial から作る）。下は前のページ（くわしく） -->
+
+
+<template id="qs-ui"><span data-k="play">Video ansehen</span><span data-k="close">Schließen ✕</span><span data-k="top">Start</span><span data-k="more">Mehr Funktionen</span><span data-k="final">Jetzt speichern</span></template>
+<nav class="qnav" aria-label="sections"></nav><div class="qlb" role="dialog"><button type="button"></button><video controls playsinline></video></div>
+<section class="hero">
+  <div class="done rise">✓ Installiert</div>
+  <h1>Tabs und Lesezeichen.<br><span class="grad">Alles von hier.</span></h1>
+  <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span> öffnet es jederzeit.</span><br><span class="nw small">Auf dem Mac: <span class="key">Option</span>+<span class="key">T</span></span></p>
+  <div class="hint rise d3">Scrollen – dauert eine Minute ↓</div>
+</section>
+
+<section class="scene"><div class="pin">
+  <div class="eyebrow rise">Tabs</div>
+  <h2>Jeder offene Tab,<br>genau hier.</h2>
+  <p class="lead rise d1"><span class="nw">Viel leichter zu finden</span><br><span class="nw">als in der vollen Tableiste.</span><br><span class="nw">Klicken und hinspringen.</span></p>
+  <span class="try rise d2"><span class="nw">Jetzt Alt+T drücken – es öffnet sich →</span></span>
+  <div class="shot"><video src="qs-new/s01-tabs.mp4" poster="qs-new/s01-tabs.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section class="scene"><div class="pin">
+  <div class="eyebrow rise">Lesezeichen</div>
+  <h2>Deine Lesezeichen<br>kommen einfach mit.</h2>
+  <p class="lead rise d1"><span class="nw">Einfach auf</span><br><span class="nw">„Mit deinen Lesezeichen starten“.</span><br><span class="nw">Deine Original-Lesezeichen bleiben, wie sie sind.</span></p>
+  <div class="shot"><video src="qs-new/s02-import.mp4" poster="qs-new/s02-import.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section style="--len:340vh" class="scene"><div class="pin">
+  <div class="eyebrow rise">Die Idee</div>
+  <h2>Tabs sind „jetzt“.<br>Lesezeichen sind „später“.</h2>
+  <p class="lead rise d1"><span class="nw">Oben unlesbar? Hier nach Namen wählen.</span><br><span class="nw">Ein paar wählen, als Lesezeichen ablegen.</span><br><span class="nw">Schließen – und die Tableiste ist frei.</span></p>
+  <div class="shot"><video src="qs-new/s03-bookmarks.mp4" poster="qs-new/s03-bookmarks.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section class="scene"><div class="pin">
+  <div class="eyebrow rise">Speichern</div>
+  <h2>Mit einem Klick speichern.<br>Schon ein Lesezeichen.</h2>
+  <p class="lead rise d1"><span class="nw">In eine Gruppe pro Projekt.</span><br><span class="nw">Bleibt auch nach Schließen oder Neustart.</span></p>
+  <div class="shot"><video src="qs-new/s04-save.mp4" poster="qs-new/s04-save.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section class="scene"><div class="pin">
+  <div class="eyebrow rise">Öffnen & schließen</div>
+  <h2>▶ öffnet alle.<br>■ schließt alle.</h2>
+  <p class="lead rise d1"><span class="nw">Die 10 Morgen-Tabs, alle Projektunterlagen.</span><br><span class="nw">Geschlossen, aber gespeichert.</span></p>
+  <div class="shot"><video src="qs-new/s05-openclose.mp4" poster="qs-new/s05-openclose.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section class="scene" style="--len:320vh"><div class="pin">
+  <div class="eyebrow rise">Pin-Leiste</div>
+  <h2>Deine täglichen Seiten,<br>immer griffbereit.</h2>
+  <p class="lead rise d1"><span class="nw">Rechtsklick, ab in die Pin-Leiste.</span><br><span class="nw">Klick öffnet – oder springt zum offenen Tab.</span><br><span class="nw">Hier gibt's auch Uhr und Timer.</span></p>
+  <div class="shot"><video src="qs-new/s05b-pinbar.mp4" poster="qs-new/s05b-pinbar.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section class="scene"><div class="pin">
+  <div class="eyebrow rise">Ordnen</div>
+  <h2>Ordne, wie du willst.</h2>
+  <p class="lead rise d1"><span class="nw">Nach Projekt, Wochentag, Recherche.</span><br><span class="nw">Auch Ordner in Ordnern.</span></p>
+  <div class="shot"><video src="qs-new/s06-folders.mp4" poster="qs-new/s06-folders.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section style="--len:340vh" class="scene"><div class="pin">
+  <div class="eyebrow rise">Gesammelt</div>
+  <h2>Viele auswählen,<br>auf einmal aufräumen.</h2>
+  <p class="lead rise d1"><span class="nw">Alle zusammen verschieben.</span><br><span class="nw">Im Ordner neu sortieren.</span><br><span class="nw">Ganze Ordner verschachteln.</span></p>
+  <div class="shot"><video src="qs-new/s07-select.mp4" poster="qs-new/s07-select.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section class="scene" style="--len:300vh"><div class="pin">
+  <div class="eyebrow rise">Mit ☆ verwalten</div>
+  <h2>Wichtiges bekommt ☆.<br>Sofort griffbereit.</h2>
+  <p class="lead rise d1"><span class="nw">Tabs und Gruppen lassen sich markieren.</span><br><span class="nw">Filtern – nur Wichtiges bleibt.</span></p>
+  <div class="shot"><video src="qs-new/s07a-star.mp4" poster="qs-new/s07a-star.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section class="scene" style="--len:320vh"><div class="pin">
+  <div class="eyebrow rise">Schritt-Aufgaben</div>
+  <h2>Arbeit in Schritte teilen.<br>Direkt in den Kalender.</h2>
+  <p class="lead rise d1"><span class="nw">Vorlage wählen – die Schritte stehen.</span><br><span class="nw">Erledigtes abhaken.</span><br><span class="nw">Ein Klick zu Google Kalender.</span></p>
+  <div class="shot"><video src="../en/blog/qs-new/s07b-steps.mp4" poster="../en/blog/qs-new/s07b-steps.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section class="scene" style="--len:320vh"><div class="pin">
+  <div class="eyebrow rise">Notizen</div>
+  <h2>Deinen Prompt<br>an die KI daneben.</h2>
+  <p class="lead rise d1"><span class="nw">Notizen direkt neben der Seite.</span><br><span class="nw">„Übergeben“ klicken,</span><br><span class="nw">schon steht es im Gemini-Eingabefeld.</span></p>
+  <div class="shot"><video src="../en/blog/qs-new/s07c-memo.mp4" poster="../en/blog/qs-new/s07c-memo.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section class="scene" style="--len:320vh"><div class="pin">
+  <div class="eyebrow rise">NotebookLM</div>
+  <h2>Gefundene Seiten und Videos<br>gesammelt zu NotebookLM.</h2>
+  <p class="lead rise d1"><span class="nw">Websites und YouTube wählen,</span><br><span class="nw">an ein Notebook senden.</span></p>
+  <div class="shot"><video src="../en/blog/qs-new/s07d-nlm.mp4" poster="../en/blog/qs-new/s07d-nlm.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section class="scene dark"><div class="pin">
+  <div class="eyebrow rise">Und noch mehr</div>
+  <h2>Bilder einer Seite sammeln,<br><span class="grad">aufgereiht in PowerPoint.</span></h2>
+  <p class="lead rise d1"><span class="nw">Bilder von einer Seite sammeln</span><br><span class="nw">und direkt exportieren.</span><br><span class="nw">Präsentationsvorbereitung in Sekunden.</span></p>
+  <div class="shot"><video src="qs-new/s08-images-pptx.mp4" poster="qs-new/s08-images-pptx.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section class="scene dark" style="--len:380vh"><div class="pin">
+  <div class="eyebrow rise">Und noch mehr</div>
+  <h2>Pause, tippen, Enter.<br><span class="grad">Korrekturen sammeln sich.</span></h2>
+  <p class="lead rise d1"><span class="nw">Ein Kommentar zum Standbild.</span><br><span class="nw">Mit Nummern-Pins und Rahmen markieren.</span><br><span class="nw">Am Ende ein PowerPoint-Korrekturblatt.</span></p>
+  <div class="shot"><video src="qs-new/s09-review.mp4" poster="qs-new/s09-review.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  
+</div></section>
+
+<section class="more">
+  <h2>Dazu viele Wege zu verwalten,<br>die Chrome allein<br>nicht kann.</h2>
+  <div class="grid">
+    <div class="card"><b>Bilder gesammelt laden</b><span><span class="nw">Bilder einer Seite wählen,</span><br><span class="nw">alle speichern.</span></span></div>
+    <div class="card"><b>Lautstärke pro Tab</b><span><span class="nw">Lautstärke für jeden</span><br><span class="nw">spielenden Tab.</span></span></div>
+    <div class="card"><b>Tabs mit Ungelesenem</b><span><span class="nw">Ungelesene Chats und Mails</span><br><span class="nw">in einer Liste finden.</span></span></div>
+    <div class="card"><b>Shots</b><span><span class="nw">Seite aufnehmen</span><br><span class="nw">und direkt beschriften.</span></span></div>
+    <div class="card"><b>Live-Stift</b><span><span class="nw">Auf die Seite zeichnen,</span><br><span class="nw">direkt erklären.</span></span></div>
+    <div class="card"><b>Referenzen</b><span><span class="nw">Videoframes und Bilder sammeln,</span><br><span class="nw">auf einem Board ordnen.</span></span></div>
+    <div class="card"><b>Unscharfe Suche</b><span><span class="nw">Tippfehler, Spitznamen –</span><br><span class="nw">es findet trotzdem.</span></span></div>
+    <div class="card"><b>Dashboard</b><span><span class="nw">Auf großem Bildschirm</span><br><span class="nw">Tabs und Lesezeichen ordnen.</span></span></div>
+  </div>
+  <div class="road rise d1"><p><span class="nw">Gebaut als Chromes Begleiter –</span><br><span class="nw">die Entwicklung geht weiter.</span></p><p class="road-big"><span class="nw">Weniger Zeit mit Suchen,</span><br><span class="nw"><span class="grad">mehr Zeit zum Denken!</span></span></p></div>
+</section>
+
+<section class="final">
+  <h2>Jetzt speichere<br>deinen aktuellen Tab<br><span class="grad">als Lesezeichen.</span></h2>
+  <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span> →</span> <span class="nw">„Aktuellen Tab hinzufügen“ ganz unten</span></p>
+  <p class="free rise d3"><span class="nw">30 Tage nach der Installation</span><br><span class="nw">sind alle Funktionen gratis.</span><br><span class="nw">Keine Karte nötig.</span></p>
+  <a class="rise d3" href="#qs-detail">Ganze Anleitung lesen ›</a>
+</section>
+
+<div id="qs-detail"><p class="detail-lead">Unten: die ganze Anleitung als Text</p>
+
 
   <section class="blog-hero"><div class="container"><span class="blog-tag">Anleitung</span><h1>LB TAB Layers<br>Schnellstart</h1><p class="blog-meta"><time datetime="2026-11-05">5. November 2026 · Liquid Block Inc. · 4 Min.</time></p></div></section>
 
@@ -175,5 +486,93 @@
     </div>
   </footer>
   <script src="../script.js"></script>
+
+</div>
+<script>
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+// 見出しを <br> ごとの行に分ける（行ごとにせり上がる）
+document.querySelectorAll('.scene h2, .final h2, .more h2').forEach(h => {
+  h.innerHTML = h.innerHTML.split(/<br\s*\/?>/).map(x => '<span class="ln"><i>' + x + '</i></span>').join('');
+});
+// はじめの見出しは 1 文字ずつ（色のついた部分は、色を保ったまま 1 文字ずつ）
+(() => {
+  const h = document.querySelector('.hero h1'); let k = 0;
+  const wrap = n => { if (n.nodeType === 3) { const f = document.createDocumentFragment();
+      [...n.textContent].forEach(c => { if (c === ' ') { f.appendChild(document.createTextNode(' ')); return; } const s = document.createElement('span'); s.className = 'ch'; s.textContent = c; s.style.transitionDelay = (0.25 + k++ * 0.045) + 's'; f.appendChild(s); });
+      n.replaceWith(f); } else if (n.nodeName !== 'BR') [...n.childNodes].forEach(wrap); };
+  [...h.childNodes].forEach(wrap);
+  h.querySelectorAll('.grad .ch').forEach(c => c.classList.add('grad'));
+  h.querySelectorAll('.grad').forEach(g => { if (!g.classList.contains('ch')) g.classList.remove('grad'); });
+})();
+// 画面に入った段に .in（文字の動きが始まる）
+const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) e.target.classList.add('in'); }), { threshold: .25 });
+document.querySelectorAll('.hero,.scene,.more,.final').forEach(s => io.observe(s));
+requestAnimationFrame(() => document.querySelector('.hero').classList.add('in'));
+// 動画：場面の中をスクロールした分だけ進める（最初の 15% で画面がせり上がり、そのあと再生が進む）
+const scenes = [...document.querySelectorAll('.scene')].map(sc => ({ type: sc.querySelector('h2'), sc, shot: sc.querySelector('.shot'), v: sc.querySelector('video'), bar: sc.querySelector('.bar'), cur: 0 }));
+scenes.forEach(o => { if (o.v) { o.v.pause(); o.v.removeAttribute('loop'); o.v.addEventListener('loadedmetadata', tick); } });
+const clamp = x => Math.max(0, Math.min(1, x));
+function tick() {
+  const H = innerHeight;
+  scenes.forEach(o => {
+    const r = o.sc.getBoundingClientRect();
+    const prog = clamp(-r.top / Math.max(1, r.height - H));          // 貼りついている間の 0〜1
+    const enter = clamp((H - r.top) / H);                              // 下から入ってくるところ
+    const p = reduce ? 1 : clamp(enter * .7 + prog / .15 * .3);
+    if (o.shot) o.shot.style.setProperty('--p', p.toFixed(3));
+    if (o.v && o.v.duration) {
+      const t = clamp((prog - .12) / .83);
+      o.target = t * (o.v.duration - .05);
+      if (o.bar) o.bar.style.setProperty('--v', t.toFixed(3));
+    }
+    // 文字の飛び込み：動画の残りが 1 秒を切ったら、イーズアウトで大きくして見切れさせる（スクロールで戻せば戻る）
+    if (o.type && !reduce) {
+      let k = 0;
+      if (o.v && o.v.duration) k = clamp(1 - ((o.v.duration - .05) - o.target) / 1);   // 残り 1 秒（動画の秒）で 0→1
+      else k = clamp((prog - .82) / .18);   // 静止画の場面は、貼りつきの終わりで
+      const e = 1 - Math.pow(1 - k, 3);      // easeOutCubic
+      o.type.style.transform = k ? `scale(${(1 + e * 7).toFixed(3)})` : '';
+      o.type.style.opacity = k ? String(clamp(1 - Math.max(0, e - .55) / .45)) : '';
+    }
+  });
+}
+// 目標の位置へ少しずつ近づける（なめらかに見せる）
+function seek() {
+  scenes.forEach(o => {
+    if (!o.v || o.target == null) return;
+    o.cur += (o.target - o.cur) * .25;
+    if (Math.abs(o.v.currentTime - o.cur) > 1 / 30 && !o.v.seeking) o.v.currentTime = o.cur;
+  });
+  requestAnimationFrame(seek);
+}
+const unlock = () => { scenes.forEach(o => { if (o.v) { const p = o.v.play(); if (p) p.then(() => o.v.pause()).catch(() => {}); } }); removeEventListener('touchstart', unlock); };
+addEventListener('touchstart', unlock, { passive: true });
+addEventListener('scroll', tick, { passive: true });
+addEventListener('resize', tick); tick(); seek();
+
+// 12/2 本人：左の目次（場面ごとの薄い四角・押すとその場面へ・いま何番目か）と、動画だけを再生するボタン
+(() => {
+  const U = k => (document.querySelector('#qs-ui').content.querySelector('[data-k="' + k + '"]') || {}).textContent || '';
+  const secs = [...document.querySelectorAll('.hero, .scene, .more, .final')];
+  const nav = document.querySelector('.qnav');
+  const label = s => s.classList.contains('hero') ? U('top') : s.classList.contains('more') ? U('more') : s.classList.contains('final') ? U('final')
+    : ((s.querySelector('.eyebrow') || {}).textContent || '') + ' — ' + ((s.querySelector('h2') || {}).innerText || '').split(/\n/)[0];
+  const links = secs.map(s => { const a = document.createElement('a'); a.href = '#'; const c = getComputedStyle(s).getPropertyValue('--eye').trim(); if (c) a.style.setProperty('--c', c); const sp = document.createElement('span'); sp.textContent = label(s); a.appendChild(sp);
+    a.addEventListener('click', e => { e.preventDefault(); const top = s.getBoundingClientRect().top + scrollY + (s.classList.contains('scene') ? innerHeight * .2 : 0); scrollTo({ top, behavior: 'smooth' }); }); nav.appendChild(a); return a; });
+  const cnt = document.createElement('div'); cnt.className = 'cnt'; nav.appendChild(cnt);
+  const upd = () => { const y = scrollY + innerHeight * .5; let cur = 0; secs.forEach((s, i) => { if (s.getBoundingClientRect().top + scrollY <= y) cur = i; });
+    links.forEach((a, i) => { a.classList.toggle('on', i === cur); a.classList.toggle('done', i < cur); }); cnt.textContent = (cur + 1) + ' / ' + secs.length;
+    document.body.classList.toggle('dark-now', secs[cur].classList.contains('dark')); };
+  addEventListener('scroll', upd, { passive: true }); upd();
+  // 動画だけを再生（大きく・最初から・音なし・操作バーつき）
+  const lb = document.querySelector('.qlb'), lv = lb.querySelector('video'), lc = lb.querySelector('button'); lc.textContent = U('close');
+  const close = () => { lv.pause(); lb.classList.remove('open'); };
+  lc.addEventListener('click', close); lb.addEventListener('click', e => { if (e.target === lb) close(); }); addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
+  document.querySelectorAll('.shot').forEach(sh => { const v = sh.querySelector('video'); if (!v) return;
+    const b = document.createElement('button'); b.type = 'button'; b.className = 'qplay'; b.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>'; b.append(U('play'));
+    b.addEventListener('click', e => { e.stopPropagation(); lv.src = v.getAttribute('src'); lv.muted = true; lv.currentTime = 0; lb.classList.add('open'); lv.play().catch(() => {}); });
+    sh.appendChild(b); });
+})();
+</script>
 </body>
 </html>
