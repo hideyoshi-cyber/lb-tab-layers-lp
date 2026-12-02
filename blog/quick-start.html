@@ -40,7 +40,7 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"HowTo","name":"LB TAB Layers を5分で使い始める","step":[{"@type":"HowToStep","position":1,"name":"Alt+T で開く","text":"Alt+T（Macは Option+T）を押して、LB TAB Layers を開きます。"},{"@type":"HowToStep","position":2,"name":"グループを作る","text":"「ブックマーク」の画面で「＋ 新しいグループ」を押し、仕事ごとのグループを作ります。"},{"@type":"HowToStep","position":3,"name":"今のタブを保存する","text":"パネルの下の「現在のタブを追加」を押して、保存先のグループを選びます。"},{"@type":"HowToStep","position":4,"name":"▶ で開いて ■ で閉じる","text":"グループの ▶ でまとめて開き（Chrome のタブグループになります）、■ でまとめて閉じます。保存はそのまま残ります。"},{"@type":"HowToStep","position":5,"name":"よく使うサイトをピンバーへ","text":"タブやブックマークを右クリックして「ピンバーに追加」を選びます。"}]}
   </script>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Sans+JP:wght@400;500;700&family=LINE+Seed+JP:wght@400;700;800&display=swap" rel="stylesheet">
 <style>
 :root{ /* サイト（lp/style.css）と同じ色 */
   --bg:#F5F5F7; --white:#FFFFFF; --ink:#1D1D1F; --sub:#6E6E73; --accent:#4A60D1; --hot:#E5484D; --line:rgba(0,0,0,.08);
@@ -203,6 +203,9 @@ body.dark-now .qnav .cnt{color:#aaa}
 .qlb.open{display:flex}
 .qlb video{max-width:min(1280px,92vw);max-height:84vh;border-radius:12px;box-shadow:0 30px 80px rgba(0,0,0,.5);background:#000}
 .qlb button{position:absolute;top:20px;right:24px;border:0;background:rgba(255,255,255,.14);color:#fff;font:600 14px Inter,"Noto Sans JP",sans-serif;padding:9px 16px;border-radius:999px;cursor:pointer}
+/* 12/2 本人「LP のフォントと違う」→ LP と同じ：見出しは日本語 LINE Seed JP 700、ほかの言語 Inter 700 */
+.hero h1,.scene h2,.more h2,.final h2,.road .road-big,.card b{font-weight:700}
+html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html[lang="ja"] .final h2,html[lang="ja"] .road .road-big,html[lang="ja"] .card b,html[lang="ja"] .eyebrow{font-family:'LINE Seed JP','Inter','Noto Sans JP',sans-serif}
 </style>
 <style>
 /* 前の記事（くわしく）の部分は、サイトの記事の見た目に戻す */
