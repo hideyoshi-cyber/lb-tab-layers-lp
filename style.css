@@ -2265,3 +2265,6 @@ html[lang="vi"] h1, html[lang="vi"] h2, html[lang="vi"] h3 { line-height: 1.3; }
 #pricing .price-note { max-width: 760px; margin: 22px auto 0; font-size: 0.9rem; line-height: 1.8; color: var(--text-secondary); }
 #pricing .price-actions { justify-content: center; margin-top: 28px; }
 .more-features a { font-weight: 700; }
+
+/* トップの「さかのぼる」：縦長の画面写真は幅をおさえる（12/6） */
+.path-shot.tall img { max-width: 420px; margin: 0 auto; }
