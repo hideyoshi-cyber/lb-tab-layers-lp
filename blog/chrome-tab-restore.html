@@ -3,14 +3,14 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
-  <title>Chromeのタブが全部消えた時の復元方法｜Ctrl+Shift+T で戻らない時の手順と、なぜ消えるのか | LB TAB Layers Blog</title>
-  <meta name="description" content="Chrome のタブが全部消えた。Ctrl+Shift+T（Mac は ⌘+Shift+T）で戻らない時は、「最近閉じたタブ」「履歴」「起動時の設定」「プロフィール」の順に確かめます。再起動のあとに消える理由と、状況別の戻し方、次から消えないようにする方法も。">
+  <title>Chromeのタブが全部消えた！復元する方法と、なぜ消えるのか | LB TAB Layers</title>
+  <meta name="description" content="結論：まず Ctrl+Shift+T（Mac は ⌘+Shift+T）。戻らない時は「履歴」→「最近閉じたタブ」、それでもだめなら起動時の設定とプロフィールを確かめます。たくさん消えた時の戻し方と、次から消えない方法も。">
   <meta name="keywords" content="タブ 消えた,Chrome タブ 復元,PC 再起動 タブ,タブ 消えた 復元,Chrome クラッシュ タブ,タブ 復元 方法,Chrome 履歴 復元">
   <link rel="canonical" href="https://tablayers.liquid-block.com/blog/chrome-tab-restore.html">
   <link rel="alternate" hreflang="ja" href="https://tablayers.liquid-block.com/blog/chrome-tab-restore.html">
   <link rel="alternate" hreflang="en" href="https://tablayers.liquid-block.com/en/blog/reopen-closed-tabs-chrome.html">
-  <meta property="og:title" content="Chromeのタブが全部消えた！復元する5つの方法｜Ctrl+Shift+Tで戻らない時も">
-  <meta property="og:description" content="再起動でChromeのタブが全部消えた時、Ctrl+Shift+Tで戻らなくても試せる5つの復元手順と、次に備える方法。">
+  <meta property="og:title" content="Chromeのタブが全部消えた！復元する方法と、なぜ消えるのか">
+  <meta property="og:description" content="結論：まず Ctrl+Shift+T（Mac は ⌘+Shift+T）。戻らない時は「履歴」→「最近閉じたタブ」、それでもだめなら起動時の設定とプロフィールを確かめます。たくさん消えた時の戻し方と、次から消えない方法も。">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://tablayers.liquid-block.com/blog/chrome-tab-restore.html">
   <meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-memory-speedup.webp">
@@ -19,11 +19,11 @@
   <meta property="article:published_time" content="2026-07-07T00:00:00+09:00">
   <meta property="article:modified_time" content="2026-11-21T00:00:00+09:00">
   <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers">
-  <meta name="twitter:title" content="Chromeのタブが全部消えた！復元する5つの方法｜Ctrl+Shift+Tで戻らない時も">
-  <meta name="twitter:description" content="再起動でChromeのタブが全部消えた時、Ctrl+Shift+Tで戻らなくても試せる5つの復元手順と、次に備える方法。">
+  <meta name="twitter:title" content="Chromeのタブが全部消えた！復元する方法と、なぜ消えるのか">
+  <meta name="twitter:description" content="結論：まず Ctrl+Shift+T（Mac は ⌘+Shift+T）。戻らない時は「履歴」→「最近閉じたタブ」、それでもだめなら起動時の設定とプロフィールを確かめます。たくさん消えた時の戻し方と、次から消えない方法も。">
   <meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-memory-speedup.webp">
   <script type="application/ld+json">
-  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tablayers.liquid-block.com/blog/"},{"@type":"ListItem","position":3,"name":"タブが消えた！復元する方法","item":"https://tablayers.liquid-block.com/blog/chrome-tab-restore.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"Chromeのタブが全部消えた！復元する5つの方法｜Ctrl+Shift+Tで戻らない時も","description":"Chromeのタブが全部消えたら、まずCtrl+Shift+T。戻らない時は「最近閉じたタブ」から、閉じたウィンドウごと開き直せます。履歴・起動時の設定・Session Restoreまで、試す順に5つの手順で解説。次から消えないようにタブを残す方法も。","author":{"@type":"Person","name":"蔡本 英賛","alternateName":"Hideyoshi Saimoto","jobTitle":"株式会社リキッドブロック 代表","worksFor":{"@type":"Organization","name":"Liquid Block Inc.","alternateName":"株式会社リキッドブロック","url":"https://www.liquid-block.com"},"url":"https://tablayers.liquid-block.com/about.html"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-07-07","dateModified":"2026-11-21","speakable":{"@type":"SpeakableSpecification","cssSelector":["article h1","article h2",".ai-answer"]},"mainEntityOfPage":"https://tablayers.liquid-block.com/blog/chrome-tab-restore.html"}]
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tablayers.liquid-block.com/blog/"},{"@type":"ListItem","position":3,"name":"タブが消えた！復元する方法","item":"https://tablayers.liquid-block.com/blog/chrome-tab-restore.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"Chromeのタブが全部消えた！復元する方法と、なぜ消えるのか","description":"Chromeのタブが全部消えたら、まずCtrl+Shift+T。戻らない時は「最近閉じたタブ」から、閉じたウィンドウごと開き直せます。履歴・起動時の設定・Session Restoreまで、試す順に5つの手順で解説。次から消えないようにタブを残す方法も。","author":{"@type":"Person","name":"蔡本 英賛","alternateName":"Hideyoshi Saimoto","jobTitle":"株式会社リキッドブロック 代表","worksFor":{"@type":"Organization","name":"Liquid Block Inc.","alternateName":"株式会社リキッドブロック","url":"https://www.liquid-block.com"},"url":"https://tablayers.liquid-block.com/about.html"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-07-07","dateModified":"2026-12-07","speakable":{"@type":"SpeakableSpecification","cssSelector":["article h1","article h2",".ai-answer"]},"mainEntityOfPage":"https://tablayers.liquid-block.com/blog/chrome-tab-restore.html"}]
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
