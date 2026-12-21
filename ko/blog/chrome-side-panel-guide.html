@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>Chrome 측면 패널 가이드: 열기, 닫기, 왼쪽으로 옮기기, 북마크를 한 번의 클릭으로 열기 | LB TAB Layers 블로그</title>
+  <meta name="description" content="Chrome 측면 패널(사이드바)을 열고 닫는 방법, 왼쪽으로 옮기는 방법, 크기를 바꾸는 방법, 북마크나 기록을 툴바에 고정하는 방법을 Google 공식 도움말을 바탕으로 정리했습니다.">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="en" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="ja" href="https://tablayers.liquid-block.com/blog/chrome-sidebar-guide.html">
+  <link rel="alternate" hreflang="ko" href="https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tablayers.liquid-block.com/zh/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tablayers.liquid-block.com/zh-tw/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="de" href="https://tablayers.liquid-block.com/de/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="fr" href="https://tablayers.liquid-block.com/fr/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="es" href="https://tablayers.liquid-block.com/es/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="es-419" href="https://tablayers.liquid-block.com/es-419/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://tablayers.liquid-block.com/pt/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="pt-PT" href="https://tablayers.liquid-block.com/pt-pt/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="it" href="https://tablayers.liquid-block.com/it/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="nl" href="https://tablayers.liquid-block.com/nl/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="pl" href="https://tablayers.liquid-block.com/pl/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="x-default" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-guide.html">
+  <meta property="og:title" content="Chrome 측면 패널 가이드: 열기, 닫기, 왼쪽으로 옮기기"><meta property="og:description" content="열기, 닫기, 왼쪽·오른쪽, 크기 조절, 툴바에 고정까지 — Google 공식 단계 그대로."><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-guide.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="ko_KR">
+  <meta property="article:published_time" content="2026-12-19T00:00:00+09:00">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="Chrome 측면 패널 가이드: 열기, 닫기, 왼쪽으로 옮기기"><meta name="twitter:description" content="열기, 닫기, 왼쪽·오른쪽, 크기 조절, 툴바에 고정까지 — Google 공식 단계 그대로."><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/ko/"},{"@type":"ListItem","position":2,"name":"블로그","item":"https://tablayers.liquid-block.com/ko/blog/"},{"@type":"ListItem","position":3,"name":"Chrome 측면 패널 가이드","item":"https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-guide.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"Chrome 측면 패널 가이드: 열기, 닫기, 왼쪽으로 옮기기","inLanguage":"ko","author":{"@type":"Organization","name":"Liquid Block Inc.","url":"https://www.liquid-block.com"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-19","image":"https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp","mainEntityOfPage":"https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-guide.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../../favicon.png"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../blog/blog.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Chrome에서 사이드바는 어떻게 여나요?","acceptedAnswer":{"@type":"Answer","text":"더보기 ⋮ 메뉴를 쓰세요. 북마크는 북마크 및 목록 → 모든 북마크 표시, 기록은 기록 → 측면 패널에 기록 표시를 고릅니다."}},{"@type":"Question","name":"Chrome 측면 패널은 어떻게 닫나요?","acceptedAnswer":{"@type":"Answer","text":"패널 오른쪽 위의 닫기를 클릭합니다. 툴바에 고정한 아이콘은 마우스 오른쪽 버튼 → 고정 해제로 없앨 수 있습니다."}},{"@type":"Question","name":"Chrome 측면 패널을 왼쪽으로 옮길 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. 더보기 ⋮ → 설정 → 모양으로 가서 '측면 패널'에서 위치를 고르세요."}},{"@type":"Question","name":"북마크를 늘 한 번의 클릭으로 열려면 어떻게 하나요?","acceptedAnswer":{"@type":"Answer","text":"메뉴에서 북마크 측면 패널을 열고 이름 옆의 '툴바에 고정'을 선택하세요. 그러면 툴바 아이콘 한 번의 클릭으로 열립니다."}}]}
+  </script>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+</head>
+<body>
+  <header id="site-header"><nav class="nav-container"><a href="https://tablayers.liquid-block.com/ko/" class="logo" aria-label="LB TAB Layers"><img src="../../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a><div class="nav-links"><a href="../blog/" data-intl-blog>블로그</a><a href="../features.html">기능</a><a href="../features.html">테마</a><a href="../../en/#whats-new">새 기능</a><a href="../#faq">FAQ</a><a href="../../en/">🌐 EN</a></div><a href="../#cta-main" class="nav-cta">무료로 시작</a></nav></header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">사용 방법</span><h1>Chrome 측면 패널 가이드<br>열기, 닫기, 왼쪽으로 옮기기</h1><p class="blog-meta"><time datetime="2026-12-19">2026년 12월 19일</time> · Liquid Block Inc. · 6분 분량</p></div></section>
+
+  <article class="blog-content">
+    <img src="../../blog/hero-bookmarks-panel.webp" alt="페이지 옆 측면 패널에 북마크가 열려 있는 Chrome 창" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+
+    <p class="ai-answer"><strong>Chrome의 사이드바는 측면 패널이라고 부릅니다. 더보기 ⋮ 메뉴에서 열고(예: 북마크 및 목록 → 모든 북마크 표시), 패널 오른쪽 위의 닫기 버튼으로 닫습니다.</strong> 왼쪽에 두려면 더보기 ⋮ → 설정 → 모양으로 가서 '측면 패널'에서 위치를 고르세요. 가장자리를 드래그하면 크기를 바꿀 수 있고, 자주 쓰는 패널을 툴바에 고정하면 한 번의 클릭으로 열립니다.</p>
+
+    <p>'북마크를 옆에 띄우려면 어떻게 하죠?' '이 패널은 어떻게 없애죠?' '왼쪽으로 옮길 수 있나요?' 모두 Chrome의 <strong>측면 패널</strong>에 관한 질문입니다. Google 공식 도움말 페이지의 단계를 바탕으로 기본을 정리했습니다.</p>
+
+    <h2>Chrome 측면 패널이란</h2>
+    <p>보고 있는 페이지 옆에 열리는 좁은 패널로, 페이지를 떠나지 않고 다른 것을 쓸 수 있습니다. 다음을 표시할 수 있습니다.</p>
+    <ul><li>북마크</li><li>읽기 목록</li><li>기록</li><li>Google 렌즈</li><li>읽기 모드</li><li>측면 패널을 지원하는 확장 프로그램</li></ul>
+
+    <h2>조금 지난 이야기: Chrome은 사이드바를 뺀 브라우저였다</h2>
+    <p>측면 패널은 오래된 아이디어입니다. Internet Explorer는 즐겨찾기와 기록을 옆에 표시할 수 있었고, Firefox와 Opera도 사이드바에서 북마크와 기록을 열었습니다. 2008년에 Chrome이 나왔을 때는 탭과 주소창만 있었습니다. 설계 원칙 중 하나가 'Content, not Chrome'(화면은 브라우저의 틀이 아니라 페이지에 주자)이었고, 사이드바는 들어가지 못했습니다.</p>
+    <p>그로부터 약 15년 뒤, Chrome은 사이드바를 다시 들여왔습니다. Chrome 114(2023년)부터는 확장 프로그램도 측면 패널을 쓸 수 있습니다. 조사, AI 채팅, 메모, 참고 자료처럼 도구를 페이지 옆에 두는 것이 그냥 사람들이 일하는 방식이 되었기 때문에 돌아온 것이라고 저희는 생각합니다.</p>
+
+    <h2>측면 패널을 여는 방법</h2>
+    <div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>표시할 것</th><th>더보기 ⋮ 메뉴에서</th></tr></thead><tbody>
+    <tr><td>북마크</td><td>북마크 및 목록 → 모든 북마크 표시</td></tr>
+    <tr><td>읽기 목록</td><td>북마크 및 목록 → 읽기 목록 → 읽기 목록 표시</td></tr>
+    <tr><td>기록</td><td>기록 → 측면 패널에 기록 표시 (Show history in side panel)</td></tr>
+    <tr><td>읽기 모드</td><td>도구 더보기 → 읽기 모드</td></tr>
+    <tr><td>Google 렌즈</td><td>Google 렌즈로 검색</td></tr>
+    </tbody></table></div>
+    <p>북마크에 대해 더 보기: <a href="../../en/blog/show-all-bookmarks-in-chrome-side-panel.html">Chrome 측면 패널에 모든 북마크 표시하기</a>.</p>
+
+    <h2>측면 패널을 닫는(숨기는) 방법</h2>
+    <p>패널 오른쪽 위의 <strong>닫기</strong>를 클릭합니다. 툴바에 고정한 아이콘을 없애려면 아이콘을 마우스 오른쪽 버튼으로 클릭하고 <strong>고정 해제</strong>를 고르세요.</p>
+
+    <h2>측면 패널을 왼쪽으로 옮기는 방법</h2>
+    <ol>
+      <li>더보기 ⋮ → <strong>설정</strong>을 엽니다.</li>
+      <li><strong>모양</strong>을 고릅니다.</li>
+      <li><strong>측면 패널</strong>에서 패널이 열릴 쪽을 고릅니다.</li>
+    </ol>
+
+    <h2>크기를 바꾸는 방법</h2>
+    <p>패널과 페이지 사이의 가장자리를 드래그합니다. 작은 노트북 화면에서는 패널을 조금 좁히면 페이지를 읽기 편합니다.</p>
+
+    <h2>북마크를 한 번의 클릭으로: 툴바에 고정</h2>
+    <p>Google 렌즈, 읽기 목록, 북마크, 기록, 읽기 모드를 고정할 수 있습니다. 위와 같이 메뉴에서 패널을 연 다음, 이름 옆의 <strong>툴바에 고정</strong>을 선택하세요. 프로필 버튼 옆에 아이콘이 나타나고, 그다음부터는 한 번의 클릭으로 열립니다.</p>
+
+    <h2>기본 측면 패널로 할 수 없는 것</h2>
+    <p>북마크, 읽기 목록, 기록은 <strong>각각 따로인 패널</strong>입니다. 열린 탭과 저장한 북마크를 한곳에서 함께 볼 수는 없습니다. 그러려면 측면 패널에서 동작하는 확장 프로그램을 쓰세요. <a href="../../en/blog/chrome-side-panel-tab-manager.html">Chrome 측면 패널을 탭 관리자로 쓰기</a>를 참고하세요.</p>
+
+    <h2>측면 패널을 작업 책상으로: LB TAB Layers</h2>
+    <p>LB TAB Layers는 저희 스튜디오 작업을 위해 직접 만든 Chrome 확장 프로그램입니다. <strong>Alt+T</strong>를 누르면 측면 패널에 열리고, 열린 탭과 저장한 북마크가 나란히 놓입니다. 탭을 프로젝트 그룹으로 저장하고(Chrome 북마크로 저장되므로 닫아도 잃는 것이 없습니다), ▶로 프로젝트 전체를 다시 열고 ■로 닫고, 매일 쓰는 사이트는 고정 바에 두고, 페이지 옆에 메모를 남길 수 있습니다.</p>
+    <figure style="margin:1.2rem auto 1.8rem;text-align:center;"><img src="../../en/help/gif/A-01.gif" alt="Alt+T를 누르면 언제든 측면 패널에 LB TAB Layers가 열립니다. 한 번 더 누르면 닫힙니다." loading="lazy" width="960" height="540" style="width:100%;height:auto;border-radius:12px;box-shadow:0 8px 28px rgba(33,37,41,.14);"><figcaption style="font-size:.85rem;color:#6c757d;margin-top:.5rem;">Alt+T를 누르면 언제든 측면 패널에 LB TAB Layers가 열립니다. 한 번 더 누르면 닫힙니다.</figcaption></figure>
+
+    <h2>정리</h2>
+    <ul>
+      <li>열기: 더보기 ⋮ → 북마크, 기록 등을 선택</li>
+      <li>닫기: 패널 오른쪽 위의 닫기 버튼. 고정한 아이콘은 마우스 오른쪽 버튼 → 고정 해제</li>
+      <li>왼쪽에 두기: 설정 → 모양 → 측면 패널</li>
+      <li>크기 조절: 가장자리를 드래그</li>
+      <li>한 번의 클릭: 툴바에 고정</li>
+    </ul>
+
+
+    <h2>자주 묻는 질문</h2>
+
+    <h3>Chrome에서 사이드바는 어떻게 여나요?</h3>
+    <p>더보기 ⋮ 메뉴를 쓰세요. 북마크는 북마크 및 목록 → 모든 북마크 표시, 기록은 기록 → 측면 패널에 기록 표시를 고릅니다.</p>
+
+    <h3>Chrome 측면 패널은 어떻게 닫나요?</h3>
+    <p>패널 오른쪽 위의 닫기를 클릭합니다. 툴바에 고정한 아이콘은 마우스 오른쪽 버튼 → 고정 해제로 없앨 수 있습니다.</p>
+
+    <h3>Chrome 측면 패널을 왼쪽으로 옮길 수 있나요?</h3>
+    <p>네. 더보기 ⋮ → 설정 → 모양으로 가서 '측면 패널'에서 위치를 고르세요.</p>
+
+    <h3>북마크를 늘 한 번의 클릭으로 열려면 어떻게 하나요?</h3>
+    <p>메뉴에서 북마크 측면 패널을 열고 이름 옆의 '툴바에 고정'을 선택하세요. 그러면 툴바 아이콘 한 번의 클릭으로 열립니다.</p>
+
+    <div class="blog-cta-box"><h3>열린 탭과 북마크를 하나의 측면 패널에서.</h3><p>Alt+T로 엽니다. ▶로 프로젝트 전체를 다시 엽니다. 탭을 닫아도 잃는 것이 없습니다. 계정이 필요 없습니다.</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?hl=ko&amp;utm_source=blog&amp;utm_campaign=ko_chrome-side-panel-guide" class="btn">Chrome에 무료로 추가 →</a></div>
+
+    <p><a href="../../en/blog/chrome-side-panel-guide.html" lang="en" hreflang="en">English version →</a></p>
+  </article>
+
+  <footer id="site-footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><img src="../../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>영상 & 모션 그래픽스 제작<br>일본 고베 본사</p></div><div class="footer-links"><h3 class="footer-h">Products</h3><a href="https://www.liquid-block.com/video-pool">Video Pool</a><a href="../#">LB TAB Layers</a><a href="https://aipromptbar.liquid-block.com/ko/">LB AI Prompt side bar</a></div><div class="footer-links"><h3 class="footer-h">Company</h3><a href="https://www.liquid-block.com">회사 소개</a><a href="../../privacy-policy.html">개인정보처리방침</a><a href="mailto:info@liquid-block.com">문의하기</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X (@LBTabLayers)</a></div></div><div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div></div></footer>
+  <script src="../../script.js"></script>
+</body>
+</html>
