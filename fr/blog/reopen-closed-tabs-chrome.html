@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>Rouvrir des onglets fermés dans Chrome (et ne plus en avoir besoin) | LB TAB Layers Blog</title>
+  <meta name="description" content="Rouvrez des onglets fermés dans Chrome avec Ctrl+Maj+T, « Récemment fermés » ou l’historique, restaurez toute une fenêtre après un plantage et évitez de perdre les onglets importants.">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/fr/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="en" href="https://tablayers.liquid-block.com/en/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="ja" href="https://tablayers.liquid-block.com/blog/chrome-tab-restore.html">
+  <link rel="alternate" hreflang="ko" href="https://tablayers.liquid-block.com/ko/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tablayers.liquid-block.com/zh/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tablayers.liquid-block.com/zh-tw/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="de" href="https://tablayers.liquid-block.com/de/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="fr" href="https://tablayers.liquid-block.com/fr/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="es" href="https://tablayers.liquid-block.com/es/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="es-419" href="https://tablayers.liquid-block.com/es-419/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="x-default" href="https://tablayers.liquid-block.com/en/blog/reopen-closed-tabs-chrome.html">
+  <meta property="og:title" content="Rouvrir des onglets fermés dans Chrome"><meta property="og:description" content="Ctrl+Maj+T, Récemment fermés, Historique, restauration après un plantage — et un moyen de ne plus perdre d’onglets du tout."><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/fr/blog/reopen-closed-tabs-chrome.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-safety-update.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="fr_FR">
+  <meta property="article:published_time" content="2026-12-21T00:00:00+09:00">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="Rouvrir des onglets fermés dans Chrome"><meta name="twitter:description" content="Ctrl+Maj+T, Récemment fermés, Historique, restauration après un plantage — et un moyen de ne plus perdre d’onglets du tout."><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-safety-update.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/fr/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tablayers.liquid-block.com/fr/blog/"},{"@type":"ListItem","position":3,"name":"Rouvrir des onglets fermés","item":"https://tablayers.liquid-block.com/fr/blog/reopen-closed-tabs-chrome.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"Rouvrir des onglets fermés dans Chrome — toutes les méthodes, et comment ne plus en avoir besoin","inLanguage":"fr","author":{"@type":"Organization","name":"Liquid Block Inc.","url":"https://www.liquid-block.com"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-21","image":"https://tablayers.liquid-block.com/blog/hero-safety-update.webp","mainEntityOfPage":"https://tablayers.liquid-block.com/fr/blog/reopen-closed-tabs-chrome.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../../favicon.png"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../blog/blog.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Quel est le raccourci pour rouvrir un onglet fermé dans Chrome ?","acceptedAnswer":{"@type":"Answer","text":"Ctrl+Maj+T sous Windows, ⌘+Maj+T sur Mac. Appuyez plusieurs fois pour rouvrir les onglets dans l’ordre où vous les avez fermés."}},{"@type":"Question","name":"Comment rouvrir un onglet fermé il y a plusieurs jours ?","acceptedAnswer":{"@type":"Answer","text":"Recherchez dans votre historique avec Ctrl+H (⌘+Y sur Mac) à l’aide d’un mot du titre de la page ou du nom du site. Si votre historique a été effacé, seul un favori ou un groupe enregistré le fera revenir."}},{"@type":"Question","name":"Comment faire pour que Chrome rouvre mes onglets après un redémarrage ?","acceptedAnswer":{"@type":"Answer","text":"Allez dans Paramètres → Au démarrage et choisissez « Reprendre là où vous vous étiez arrêté » (Continue where you left off)."}}]}
+  </script>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+</head>
+<body>
+  <header id="site-header">
+    <nav class="nav-container">
+      <a href="https://tablayers.liquid-block.com/fr/" class="logo" aria-label="LB TAB Layers"><img src="../../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a>
+      <div class="nav-links"><a href="../blog/" data-intl-blog>Blog</a>
+        <a href="../quick-start.html">Comment ça marche</a>
+        <a href="../#privacy">Confidentialité</a>
+        <a href="../#faq">FAQ</a>
+        <a href="../quick-start.html">Démarrage rapide</a>
+        <a href="../../en/" title="English">🌐 EN</a>
+      </div>
+      <a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=lp&amp;utm_campaign=fr_nav" class="nav-cta">Ajouter à Chrome</a>
+    </nav>
+  </header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">Tutoriel</span><h1>Rouvrir des onglets fermés dans Chrome (et ne plus en avoir besoin)</h1><p class="blog-meta"><time datetime="2026-12-21">21 déc. 2026</time> · Liquid Block Inc. · 4 min de lecture</p></div></section>
+
+  <article class="blog-content">
+    <img src="../../blog/hero-safety-update.webp" alt="Récupérer des onglets de navigateur fermés" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+
+    <p class="ai-answer">Appuyez sur <strong>Ctrl+Maj+T</strong> (⌘+Maj+T sur Mac) pour rouvrir le dernier onglet que vous avez fermé dans Chrome ; appuyez de nouveau pour remonter plus loin. Pour des onglets plus anciens, ouvrez <strong>Historique → Récemment fermés</strong> ou recherchez dans tout votre historique avec <strong>Ctrl+H</strong>. Pour ne pas perdre un onglet important, enregistrez-le dans un groupe avant de le fermer.</p>
+
+    <h2>1. Ctrl+Maj+T : le dernier onglet fermé</h2>
+    <p>Appuyez sur <strong>Ctrl+Maj+T</strong> (⌘+Maj+T sur Mac). Chrome rouvre l’onglet que vous avez fermé le plus récemment, avec son historique de navigation. Appuyez de nouveau pour continuer à remonter. Si la dernière chose que vous avez fermée était une fenêtre entière, il rouvre la fenêtre avec tous ses onglets.</p>
+    <p>Vous pouvez faire la même chose à la souris : faites un clic droit sur un espace vide de la barre d’onglets et choisissez <strong>Rouvrir l’onglet fermé</strong>.</p>
+
+    <h2>2. Récemment fermés : choisissez celui que vous voulez</h2>
+    <p>Ouvrez le menu ⋮ → <strong>Historique</strong>. La liste <strong>Récemment fermés</strong> affiche les onglets et les fenêtres que vous avez fermés dernièrement ; cliquez sur l’un d’eux pour le récupérer. Pratique quand l’onglet que vous cherchez n’est pas le dernier.</p>
+
+    <h2>3. Historique : tout ce qui date des derniers jours</h2>
+    <p>Appuyez sur <strong>Ctrl+H</strong> (⌘+Y sur Mac) et recherchez un mot du titre de la page ou le nom du site. Cela fonctionne même pour des onglets fermés il y a plusieurs jours — tant que vous vous souvenez de quelque chose à leur sujet.</p>
+
+    <h2>4. Après un plantage ou un redémarrage</h2>
+    <ul>
+      <li>Si Chrome s’est fermé de façon inattendue, il propose généralement de <strong>Restaurer</strong> vos pages quand vous le rouvrez.</li>
+      <li>Pour toujours revenir là où vous en étiez, allez dans Paramètres → <strong>Au démarrage</strong> et choisissez <strong>Reprendre là où vous vous étiez arrêté</strong> (Continue where you left off).</li>
+    </ul>
+
+    <h2>Là où ces méthodes atteignent leurs limites</h2>
+    <table>
+      <thead><tr><th>Méthode</th><th>Utile pour</th><th>Limite</th></tr></thead>
+      <tbody>
+        <tr><td>Ctrl+Maj+T</td><td>L’onglet que vous venez de fermer</td><td>Remonte uniquement dans l’ordre</td></tr>
+        <tr><td>Récemment fermés</td><td>Un onglet ou une fenêtre récents</td><td>Une liste courte</td></tr>
+        <tr><td>Historique</td><td>Les pages plus anciennes</td><td>Il faut se souvenir de ce qu’il faut chercher ; l’historique peut être effacé</td></tr>
+        <tr><td>Reprendre là où vous vous étiez arrêté</td><td>Les redémarrages</td><td>Fait revenir tous les onglets, pas seulement ceux dont vous avez besoin</td></tr>
+      </tbody>
+    </table>
+    <p>Toutes ces méthodes servent à récupérer un onglet perdu. La meilleure habitude est de ne pas le perdre au départ.</p>
+
+    <h2>Ne plus avoir besoin de rouvrir des onglets</h2>
+    <p>Dans LB TAB Layers, les onglets que vous voulez garder vont dans un groupe du panneau latéral, et chacun est enregistré comme favori Chrome. Fermer devient alors sans risque :</p>
+    <ul>
+      <li><strong>■</strong> sur un groupe ferme ses onglets ; <strong>▶</strong> les rouvre tous — demain, la semaine prochaine ou le mois prochain.</li>
+      <li>Les onglets ouverts qui ne sont pas encore enregistrés sont listés sous <strong>Onglets seuls</strong> : vous voyez ainsi ce qui serait perdu avant de fermer la fenêtre.</li>
+      <li>Comme les groupes sont des favoris, effacer votre historique ne les touche pas.</li>
+    </ul>
+    <p>Pour en savoir plus sur cette routine, voir <a href="../../en/blog/bulk-close-bulk-open.html">tout fermer d’un coup, tout rouvrir d’un coup</a>, et sur les raccourcis, voir <a href="../../en/blog/extension-shortcut-keys.html">les raccourcis clavier des extensions Chrome</a>.</p>
+
+
+    <h2>Questions fréquentes</h2>
+
+    <h3>Quel est le raccourci pour rouvrir un onglet fermé dans Chrome ?</h3>
+    <p>Ctrl+Maj+T sous Windows, ⌘+Maj+T sur Mac. Appuyez plusieurs fois pour rouvrir les onglets dans l’ordre où vous les avez fermés.</p>
+
+    <h3>Comment rouvrir un onglet fermé il y a plusieurs jours ?</h3>
+    <p>Recherchez dans votre historique avec Ctrl+H (⌘+Y sur Mac) à l’aide d’un mot du titre de la page ou du nom du site. Si votre historique a été effacé, seul un favori ou un groupe enregistré le fera revenir.</p>
+
+    <h3>Comment faire pour que Chrome rouvre mes onglets après un redémarrage ?</h3>
+    <p>Allez dans Paramètres → Au démarrage et choisissez « Reprendre là où vous vous étiez arrêté » (Continue where you left off).</p>
+
+    <div class="blog-cta-box"><h3>Fermez des onglets sans le « où est-il passé ? »</h3><p>Enregistrez des onglets dans des groupes, fermez-les, récupérez-les à tout moment. Essayez toutes les fonctionnalités gratuitement pendant 30 jours.</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?hl=fr&amp;utm_source=blog&amp;utm_campaign=fr_reopen-closed-tabs-chrome" class="btn">Ajouter à Chrome gratuitement →</a></div>
+
+    <p><a href="../../en/blog/reopen-closed-tabs-chrome.html" lang="en" hreflang="en">English version →</a></p>
+  </article>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="../../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>Production vidéo et motion design<br>Kobe, Japon</p></div>
+        <div class="footer-links"><h3 class="footer-h">LB TAB Layers</h3><a href="../quick-start.html">Démarrage rapide</a><a href="../../en/blog/operation-guide.html">Guide (English)</a><a href="../../en/">English</a><a href="../../">日本語</a></div>
+        <div class="footer-links"><h3 class="footer-h">Liquid Block</h3><a href="https://www.liquid-block.com">liquid-block.com</a><a href="../../en/privacy-policy.html">Politique de confidentialité</a><a href="mailto:info@liquid-block.com">Contact</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X (@LBTabLayers)</a></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="../../script.js"></script>
+</body>
+</html>

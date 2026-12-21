@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>Geschlossene Tabs in Chrome wieder öffnen (und es nicht mehr brauchen) | LB TAB Layers Blog</title>
+  <meta name="description" content="Geschlossene Tabs in Chrome mit Strg+Umschalt+T, „Kürzlich geschlossen“ oder dem Verlauf wieder öffnen, nach einem Absturz ein ganzes Fenster wiederherstellen und wichtige Tabs nicht mehr verlieren.">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/de/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="en" href="https://tablayers.liquid-block.com/en/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="ja" href="https://tablayers.liquid-block.com/blog/chrome-tab-restore.html">
+  <link rel="alternate" hreflang="ko" href="https://tablayers.liquid-block.com/ko/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tablayers.liquid-block.com/zh/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tablayers.liquid-block.com/zh-tw/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="de" href="https://tablayers.liquid-block.com/de/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="fr" href="https://tablayers.liquid-block.com/fr/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="es" href="https://tablayers.liquid-block.com/es/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="es-419" href="https://tablayers.liquid-block.com/es-419/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="x-default" href="https://tablayers.liquid-block.com/en/blog/reopen-closed-tabs-chrome.html">
+  <meta property="og:title" content="Geschlossene Tabs in Chrome wieder öffnen"><meta property="og:description" content="Strg+Umschalt+T, „Kürzlich geschlossen“, Verlauf, Wiederherstellen nach einem Absturz – und ein Weg, Tabs gar nicht erst zu verlieren."><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/de/blog/reopen-closed-tabs-chrome.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-safety-update.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="de_DE">
+  <meta property="article:published_time" content="2026-12-21T00:00:00+09:00">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="Geschlossene Tabs in Chrome wieder öffnen"><meta name="twitter:description" content="Strg+Umschalt+T, „Kürzlich geschlossen“, Verlauf, Wiederherstellen nach einem Absturz – und ein Weg, Tabs gar nicht erst zu verlieren."><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-safety-update.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/de/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tablayers.liquid-block.com/de/blog/"},{"@type":"ListItem","position":3,"name":"Geschlossene Tabs wieder öffnen","item":"https://tablayers.liquid-block.com/de/blog/reopen-closed-tabs-chrome.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"Geschlossene Tabs in Chrome wieder öffnen – alle Methoden, und wie Sie sie nicht mehr brauchen","inLanguage":"de","author":{"@type":"Organization","name":"Liquid Block Inc.","url":"https://www.liquid-block.com"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-21","image":"https://tablayers.liquid-block.com/blog/hero-safety-update.webp","mainEntityOfPage":"https://tablayers.liquid-block.com/de/blog/reopen-closed-tabs-chrome.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../../favicon.png"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../blog/blog.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Mit welcher Tastenkombination öffne ich in Chrome einen geschlossenen Tab wieder?","acceptedAnswer":{"@type":"Answer","text":"Strg+Umschalt+T unter Windows, ⌘+Umschalt+T auf dem Mac. Drücken Sie die Tasten mehrmals, um Tabs in der Reihenfolge wieder zu öffnen, in der Sie sie geschlossen haben."}},{"@type":"Question","name":"Wie öffne ich einen Tab wieder, den ich vor Tagen geschlossen habe?","acceptedAnswer":{"@type":"Answer","text":"Durchsuchen Sie Ihren Verlauf mit Strg+H (⌘+Y auf dem Mac) nach einem Wort aus dem Seitentitel oder dem Namen der Website. Wurde Ihr Verlauf gelöscht, bringt ihn nur ein Lesezeichen oder eine gespeicherte Gruppe zurück."}},{"@type":"Question","name":"Wie bringe ich Chrome dazu, meine Tabs nach einem Neustart wieder zu öffnen?","acceptedAnswer":{"@type":"Answer","text":"Gehen Sie zu Einstellungen → Beim Start und wählen Sie „Zuletzt angesehene Seiten öffnen“ (Continue where you left off)."}}]}
+  </script>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+</head>
+<body>
+  <header id="site-header">
+    <nav class="nav-container">
+      <a href="https://tablayers.liquid-block.com/de/" class="logo" aria-label="LB TAB Layers"><img src="../../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a>
+      <div class="nav-links"><a href="../blog/" data-intl-blog>Blog</a>
+        <a href="../quick-start.html">So funktioniert’s</a>
+        <a href="../#privacy">Datenschutz</a>
+        <a href="../#faq">FAQ</a>
+        <a href="../quick-start.html">Schnellstart</a>
+        <a href="../../en/" title="English">🌐 EN</a>
+      </div>
+      <a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=lp&amp;utm_campaign=de_nav" class="nav-cta">Zu Chrome hinzufügen</a>
+    </nav>
+  </header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">Anleitung</span><h1>Geschlossene Tabs in Chrome wieder öffnen (und es nicht mehr brauchen)</h1><p class="blog-meta"><time datetime="2026-12-21">21. Dez. 2026</time> · Liquid Block Inc. · 4 Min. Lesezeit</p></div></section>
+
+  <article class="blog-content">
+    <img src="../../blog/hero-safety-update.webp" alt="Geschlossene Browser-Tabs zurückholen" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+
+    <p class="ai-answer">Drücken Sie <strong>Strg+Umschalt+T</strong> (⌘+Umschalt+T auf dem Mac), um den Tab wieder zu öffnen, den Sie in Chrome zuletzt geschlossen haben; drücken Sie die Tasten erneut, um weiter zurückzugehen. Für ältere Tabs öffnen Sie <strong>Verlauf → Kürzlich geschlossen</strong> oder durchsuchen Ihren gesamten Verlauf mit <strong>Strg+H</strong>. Damit ein wichtiger Tab nicht verloren geht, speichern Sie ihn in einer Gruppe, bevor Sie ihn schließen.</p>
+
+    <h2>1. Strg+Umschalt+T: der zuletzt geschlossene Tab</h2>
+    <p>Drücken Sie <strong>Strg+Umschalt+T</strong> (⌘+Umschalt+T auf dem Mac). Chrome öffnet den Tab, den Sie zuletzt geschlossen haben, samt seinem Zurück-Verlauf. Drücken Sie die Tasten erneut, um weiter zurückzugehen. War das Letzte, was Sie geschlossen haben, ein ganzes Fenster, wird das Fenster mit allen seinen Tabs wieder geöffnet.</p>
+    <p>Dasselbe geht mit der Maus: Klicken Sie mit der rechten Maustaste auf eine leere Stelle der Tableiste und wählen Sie <strong>Geschlossenen Tab wieder öffnen</strong>.</p>
+
+    <h2>2. Kürzlich geschlossen: den gewünschten Tab auswählen</h2>
+    <p>Öffnen Sie das Menü ⋮ → <strong>Verlauf</strong>. Die Liste <strong>Kürzlich geschlossen</strong> zeigt Tabs und Fenster, die Sie zuletzt geschlossen haben; klicken Sie auf einen Eintrag, um ihn zurückzuholen. Nützlich, wenn der gesuchte Tab nicht der letzte war.</p>
+
+    <h2>3. Verlauf: alles aus den vergangenen Tagen</h2>
+    <p>Drücken Sie <strong>Strg+H</strong> (⌘+Y auf dem Mac) und suchen Sie nach einem Wort aus dem Seitentitel oder dem Namen der Website. Das funktioniert auch für Tabs, die Sie vor Tagen geschlossen haben – solange Sie sich an irgendetwas davon erinnern.</p>
+
+    <h2>4. Nach einem Absturz oder Neustart</h2>
+    <ul>
+      <li>Wurde Chrome unerwartet beendet, bietet es beim nächsten Öffnen in der Regel an, Ihre Seiten <strong>wiederherzustellen</strong> (Restore).</li>
+      <li>Um immer dort weiterzumachen, wo Sie waren, gehen Sie zu Einstellungen → <strong>Beim Start</strong> und wählen Sie <strong>Zuletzt angesehene Seiten öffnen</strong> (Continue where you left off).</li>
+    </ul>
+
+    <h2>Wo diese Methoden an ihre Grenzen kommen</h2>
+    <table>
+      <thead><tr><th>Methode</th><th>Gut für</th><th>Grenze</th></tr></thead>
+      <tbody>
+        <tr><td>Strg+Umschalt+T</td><td>Den gerade geschlossenen Tab</td><td>Geht nur der Reihe nach zurück</td></tr>
+        <tr><td>Kürzlich geschlossen</td><td>Einen kürzlich geschlossenen Tab oder ein Fenster</td><td>Eine kurze Liste</td></tr>
+        <tr><td>Verlauf</td><td>Ältere Seiten</td><td>Sie müssen wissen, wonach Sie suchen; der Verlauf kann gelöscht werden</td></tr>
+        <tr><td>Zuletzt angesehene Seiten öffnen</td><td>Neustarts</td><td>Holt alle Tabs zurück, nicht nur die, die Sie brauchen</td></tr>
+      </tbody>
+    </table>
+    <p>All das sind Wege, einen verlorenen Tab zurückzuholen. Die bessere Gewohnheit ist, ihn gar nicht erst zu verlieren.</p>
+
+    <h2>Tabs nicht mehr wieder öffnen müssen</h2>
+    <p>In LB TAB Layers kommen Tabs, die Sie behalten möchten, in eine Gruppe in der Seitenleiste, und jeder wird als Chrome-Lesezeichen gespeichert. Dann ist das Schließen sicher:</p>
+    <ul>
+      <li><strong>■</strong> an einer Gruppe schließt ihre Tabs; <strong>▶</strong> öffnet sie alle wieder – morgen, nächste Woche oder nächsten Monat.</li>
+      <li>Offene Tabs, die noch nicht gespeichert sind, stehen unter <strong>Einzelne Tabs</strong>. So sehen Sie, was verloren ginge, bevor Sie das Fenster schließen.</li>
+      <li>Weil Gruppen Lesezeichen sind, bleiben sie unberührt, wenn Sie Ihren Verlauf löschen.</li>
+    </ul>
+    <p>Mehr zu dieser Routine unter <a href="../../en/blog/bulk-close-bulk-open.html">alles auf einmal schließen, alles auf einmal öffnen</a> und zu Tastenkombinationen unter <a href="extension-shortcut-keys.html">Tastenkombinationen für Chrome-Erweiterungen</a>.</p>
+
+
+    <h2>Häufige Fragen</h2>
+
+    <h3>Mit welcher Tastenkombination öffne ich in Chrome einen geschlossenen Tab wieder?</h3>
+    <p>Strg+Umschalt+T unter Windows, ⌘+Umschalt+T auf dem Mac. Drücken Sie die Tasten mehrmals, um Tabs in der Reihenfolge wieder zu öffnen, in der Sie sie geschlossen haben.</p>
+
+    <h3>Wie öffne ich einen Tab wieder, den ich vor Tagen geschlossen habe?</h3>
+    <p>Durchsuchen Sie Ihren Verlauf mit Strg+H (⌘+Y auf dem Mac) nach einem Wort aus dem Seitentitel oder dem Namen der Website. Wurde Ihr Verlauf gelöscht, bringt ihn nur ein Lesezeichen oder eine gespeicherte Gruppe zurück.</p>
+
+    <h3>Wie bringe ich Chrome dazu, meine Tabs nach einem Neustart wieder zu öffnen?</h3>
+    <p>Gehen Sie zu Einstellungen → Beim Start und wählen Sie „Zuletzt angesehene Seiten öffnen“ (Continue where you left off).</p>
+
+    <div class="blog-cta-box"><h3>Tabs schließen ohne „Wo ist der hin?“</h3><p>Tabs in Gruppen speichern, schließen und jederzeit zurückholen. Testen Sie alle Funktionen 30 Tage kostenlos.</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?hl=de&amp;utm_source=blog&amp;utm_campaign=de_reopen-closed-tabs-chrome" class="btn">Kostenlos zu Chrome hinzufügen →</a></div>
+
+    <div class="blog-related"><h3>Ähnliche Artikel</h3><a href="extension-shortcut-keys.html">Tastenkombinationen <span>→</span></a></div>
+    <p><a href="../../en/blog/reopen-closed-tabs-chrome.html" lang="en" hreflang="en">English version →</a></p>
+  </article>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="../../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>Video- & Motion-Graphics-Produktion<br>Kobe, Japan</p></div>
+        <div class="footer-links"><h3 class="footer-h">LB TAB Layers</h3><a href="../quick-start.html">Schnellstart</a><a href="../../en/blog/operation-guide.html">Guide (English)</a><a href="../../en/">English</a><a href="../../">日本語</a></div>
+        <div class="footer-links"><h3 class="footer-h">Liquid Block</h3><a href="https://www.liquid-block.com">liquid-block.com</a><a href="../../en/privacy-policy.html">Datenschutzerklärung</a><a href="mailto:info@liquid-block.com">Kontakt</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X (@LBTabLayers)</a></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="../../script.js"></script>
+</body>
+</html>

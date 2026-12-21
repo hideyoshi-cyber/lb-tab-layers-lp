@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>如何在 Chrome 重新開啟已關閉的分頁（以及如何不再需要這麼做） | LB TAB Layers 部落格</title>
+  <meta name="description" content="用 Ctrl+Shift+T、「最近關閉的分頁」或歷史記錄在 Chrome 重新開啟已關閉的分頁，在當機後還原整個視窗，並避免重要的分頁遺失。">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/zh-tw/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="en" href="https://tablayers.liquid-block.com/en/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="ja" href="https://tablayers.liquid-block.com/blog/chrome-tab-restore.html">
+  <link rel="alternate" hreflang="ko" href="https://tablayers.liquid-block.com/ko/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tablayers.liquid-block.com/zh/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tablayers.liquid-block.com/zh-tw/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="de" href="https://tablayers.liquid-block.com/de/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="fr" href="https://tablayers.liquid-block.com/fr/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="es" href="https://tablayers.liquid-block.com/es/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="es-419" href="https://tablayers.liquid-block.com/es-419/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="x-default" href="https://tablayers.liquid-block.com/en/blog/reopen-closed-tabs-chrome.html">
+  <meta property="og:title" content="如何在 Chrome 重新開啟已關閉的分頁"><meta property="og:description" content="Ctrl+Shift+T、最近關閉的分頁、歷史記錄、當機後還原 — 還有一種讓分頁不再遺失的方法。"><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/zh-tw/blog/reopen-closed-tabs-chrome.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-safety-update.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="zh_TW">
+  <meta property="article:published_time" content="2026-12-21T00:00:00+09:00">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="如何在 Chrome 重新開啟已關閉的分頁"><meta name="twitter:description" content="Ctrl+Shift+T、最近關閉的分頁、歷史記錄、當機後還原 — 還有一種讓分頁不再遺失的方法。"><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-safety-update.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/zh-tw/"},{"@type":"ListItem","position":2,"name":"部落格","item":"https://tablayers.liquid-block.com/zh-tw/blog/"},{"@type":"ListItem","position":3,"name":"重新開啟已關閉的分頁","item":"https://tablayers.liquid-block.com/zh-tw/blog/reopen-closed-tabs-chrome.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"如何在 Chrome 重新開啟已關閉的分頁 — 所有方法，以及如何不再需要它們","inLanguage":"zh-Hant","author":{"@type":"Organization","name":"Liquid Block Inc.","url":"https://www.liquid-block.com"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-21","image":"https://tablayers.liquid-block.com/blog/hero-safety-update.webp","mainEntityOfPage":"https://tablayers.liquid-block.com/zh-tw/blog/reopen-closed-tabs-chrome.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../../favicon.png"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../blog/blog.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"在 Chrome 重新開啟已關閉分頁的快速鍵是什麼？","acceptedAnswer":{"@type":"Answer","text":"Windows 是 Ctrl+Shift+T，Mac 是 ⌘+Shift+T。重複按下，可以依關閉的順序逐一重新開啟分頁。"}},{"@type":"Question","name":"如何重新開啟幾天前關閉的分頁？","acceptedAnswer":{"@type":"Answer","text":"按 Ctrl+H（Mac 為 ⌘+Y）搜尋歷史記錄，使用網頁標題或網站名稱中的某個字詞。如果歷史記錄已被清除，就只有書籤或儲存過的群組能把它找回來。"}},{"@type":"Question","name":"如何讓 Chrome 在重新啟動後重新開啟我的分頁？","acceptedAnswer":{"@type":"Answer","text":"前往 設定 → 起始畫面（On startup），然後選擇「繼續瀏覽上次開啟的網頁」（Continue where you left off）。"}}]}
+  </script>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+</head>
+<body>
+  <header id="site-header">
+    <nav class="nav-container">
+      <a href="https://tablayers.liquid-block.com/zh-tw/" class="logo" aria-label="LB TAB Layers"><img src="../../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a>
+      <div class="nav-links"><a href="../blog/" data-intl-blog>部落格</a>
+        <a href="../../zh/quick-start.html">使用方式</a>
+        <a href="../#privacy">隱私</a>
+        <a href="../#faq">FAQ</a>
+        <a href="../../zh/quick-start.html">快速入門</a>
+        <a href="../../en/" title="English">🌐 EN</a>
+      </div>
+      <a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=lp&amp;utm_campaign=zhtw_nav" class="nav-cta">加到 Chrome</a>
+    </nav>
+  </header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">操作說明</span><h1>如何在 Chrome 重新開啟已關閉的分頁（以及如何不再需要這麼做）</h1><p class="blog-meta"><time datetime="2026-12-21">2026年12月21日</time> · Liquid Block Inc. · 閱讀約 4 分鐘</p></div></section>
+
+  <article class="blog-content">
+    <img src="../../blog/hero-safety-update.webp" alt="找回已關閉的瀏覽器分頁" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+
+    <p class="ai-answer">按 <strong>Ctrl+Shift+T</strong>（Mac 為 ⌘+Shift+T）即可重新開啟你在 Chrome 最後關閉的分頁；再按一次可以繼續往前找。更早的分頁，請開啟<strong>歷史記錄 → 最近關閉的分頁</strong>，或用 <strong>Ctrl+H</strong> 搜尋完整的歷史記錄。想讓重要的分頁不遺失，請在關閉前把它儲存到群組裡。</p>
+
+    <h2>1. Ctrl+Shift+T：最後關閉的分頁</h2>
+    <p>按 <strong>Ctrl+Shift+T</strong>（Mac 為 ⌘+Shift+T）。Chrome 會重新開啟你最近關閉的那個分頁，並保留它的上一頁記錄。再按一次可以繼續往前找。如果你最後關閉的是整個視窗，它會連同其中所有分頁一起重新開啟這個視窗。</p>
+    <p>用滑鼠也可以做到：在分頁列的空白處按一下滑鼠右鍵，然後選擇<strong>重新開啟已關閉的分頁</strong>。</p>
+
+    <h2>2. 最近關閉的分頁：挑出你要的那個</h2>
+    <p>開啟 ⋮ 選單 → <strong>歷史記錄</strong>。<strong>最近關閉的分頁</strong>清單會顯示你近期關閉的分頁和視窗；按一下其中一項即可找回。當你要的分頁不是最後關閉的那個時，這很實用。</p>
+
+    <h2>3. 歷史記錄：過去幾天裡的任何網頁</h2>
+    <p>按 <strong>Ctrl+H</strong>（Mac 為 ⌘+Y），用網頁標題或網站名稱中的某個字詞來搜尋。即使是幾天前關閉的分頁也能這樣找到 — 只要你還記得一點關於它的資訊。</p>
+
+    <h2>4. 當機或重新啟動之後</h2>
+    <ul>
+      <li>如果 Chrome 意外關閉，再次開啟時它通常會提示你<strong>還原</strong>網頁。</li>
+      <li>想每次都回到上次離開的地方，請前往 設定 → <strong>起始畫面</strong>（On startup），然後選擇<strong>繼續瀏覽上次開啟的網頁</strong>（Continue where you left off）。</li>
+    </ul>
+
+    <h2>這些方法的極限</h2>
+    <table>
+      <thead><tr><th>方法</th><th>適合</th><th>限制</th></tr></thead>
+      <tbody>
+        <tr><td>Ctrl+Shift+T</td><td>剛剛關閉的分頁</td><td>只能依序往回找</td></tr>
+        <tr><td>最近關閉的分頁</td><td>近期的分頁或視窗</td><td>清單很短</td></tr>
+        <tr><td>歷史記錄</td><td>更早的網頁</td><td>你必須記得要搜尋什麼；歷史記錄可能被清除</td></tr>
+        <tr><td>繼續瀏覽上次開啟的網頁</td><td>重新啟動</td><td>會找回所有分頁，而不只是你需要的那些</td></tr>
+      </tbody>
+    </table>
+    <p>這些都是在弄丟分頁之後把它找回來的方法。更好的習慣是一開始就不弄丟。</p>
+
+    <h2>不再需要重新開啟分頁</h2>
+    <p>在 LB TAB Layers 中，你想保留的分頁會放進側邊面板裡的群組，每個分頁都會儲存為 Chrome 書籤。這樣關閉就是安全的：</p>
+    <ul>
+      <li>群組上的 <strong>■</strong> 會關閉其中的分頁；<strong>▶</strong> 會把它們全部重新開啟 — 明天、下週或下個月都可以。</li>
+      <li>尚未儲存的開啟中分頁會列在<strong>獨立分頁</strong>下，所以在關閉視窗之前，你能看到哪些會遺失。</li>
+      <li>因為群組就是書籤，清除歷史記錄不會影響它們。</li>
+    </ul>
+    <p>關於這套做法，詳見<a href="../../en/blog/bulk-close-bulk-open.html">一次全部關閉，一次全部開啟</a>；關於快速鍵，詳見<a href="../../en/blog/extension-shortcut-keys.html">Chrome 擴充功能鍵盤快速鍵</a>。</p>
+
+
+    <h2>常見問題</h2>
+
+    <h3>在 Chrome 重新開啟已關閉分頁的快速鍵是什麼？</h3>
+    <p>Windows 是 Ctrl+Shift+T，Mac 是 ⌘+Shift+T。重複按下，可以依關閉的順序逐一重新開啟分頁。</p>
+
+    <h3>如何重新開啟幾天前關閉的分頁？</h3>
+    <p>按 Ctrl+H（Mac 為 ⌘+Y）搜尋歷史記錄，使用網頁標題或網站名稱中的某個字詞。如果歷史記錄已被清除，就只有書籤或儲存過的群組能把它找回來。</p>
+
+    <h3>如何讓 Chrome 在重新啟動後重新開啟我的分頁？</h3>
+    <p>前往 設定 → 起始畫面（On startup），然後選擇「繼續瀏覽上次開啟的網頁」（Continue where you left off）。</p>
+
+    <div class="blog-cta-box"><h3>關閉分頁，不再問「它跑去哪了？」</h3><p>把分頁儲存到群組，關閉它們，隨時再找回來。免費試用所有功能 3 個月。</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?hl=zh-TW&amp;utm_source=blog&amp;utm_campaign=zh-tw_reopen-closed-tabs-chrome" class="btn">免費加到 Chrome →</a></div>
+
+    <p><a href="../../en/blog/reopen-closed-tabs-chrome.html" lang="en" hreflang="en">English version →</a></p>
+  </article>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="../../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>影片與動態圖像製作<br>日本神戶</p></div>
+        <div class="footer-links"><h3 class="footer-h">LB TAB Layers</h3><a href="../../zh/quick-start.html">快速入門</a><a href="../../en/blog/operation-guide.html">Guide (English)</a><a href="../../en/">English</a><a href="../../">日本語</a></div>
+        <div class="footer-links"><h3 class="footer-h">Liquid Block</h3><a href="https://www.liquid-block.com">liquid-block.com</a><a href="../../en/privacy-policy.html">隱私權政策</a><a href="mailto:info@liquid-block.com">聯絡我們</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X (@LBTabLayers)</a></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="../../script.js"></script>
+</body>
+</html>
