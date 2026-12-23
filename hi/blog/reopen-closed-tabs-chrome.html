@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>Chrome में बंद किए गए टैब फिर से कैसे खोलें (और इसकी ज़रूरत ही कैसे खत्म करें) | LB TAB Layers ब्लॉग</title>
+  <meta name="description" content="Chrome में बंद टैब को Ctrl+Shift+T, हाल में बंद किए गए या इतिहास से फिर से खोलें, क्रैश के बाद पूरी विंडो वापस लाएं और ज़रूरी टैब को खोने से बचाएं।">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/hi/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="en" href="https://tablayers.liquid-block.com/en/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="ja" href="https://tablayers.liquid-block.com/blog/chrome-tab-restore.html">
+  <link rel="alternate" hreflang="ko" href="https://tablayers.liquid-block.com/ko/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tablayers.liquid-block.com/zh/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tablayers.liquid-block.com/zh-tw/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="de" href="https://tablayers.liquid-block.com/de/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="fr" href="https://tablayers.liquid-block.com/fr/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="es" href="https://tablayers.liquid-block.com/es/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="es-419" href="https://tablayers.liquid-block.com/es-419/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://tablayers.liquid-block.com/pt/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="pt-PT" href="https://tablayers.liquid-block.com/pt-pt/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="it" href="https://tablayers.liquid-block.com/it/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="nl" href="https://tablayers.liquid-block.com/nl/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="pl" href="https://tablayers.liquid-block.com/pl/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="tr" href="https://tablayers.liquid-block.com/tr/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="ru" href="https://tablayers.liquid-block.com/ru/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="hi" href="https://tablayers.liquid-block.com/hi/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="id" href="https://tablayers.liquid-block.com/id/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="vi" href="https://tablayers.liquid-block.com/vi/blog/reopen-closed-tabs-chrome.html">
+  <link rel="alternate" hreflang="x-default" href="https://tablayers.liquid-block.com/en/blog/reopen-closed-tabs-chrome.html">
+  <meta property="og:title" content="Chrome में बंद किए गए टैब फिर से कैसे खोलें"><meta property="og:description" content="Ctrl+Shift+T, हाल में बंद किए गए, इतिहास, क्रैश के बाद वापस लाना — और टैब खोना ही बंद करने का एक तरीका।"><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/hi/blog/reopen-closed-tabs-chrome.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-safety-update.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="hi_IN">
+  <meta property="article:published_time" content="2026-12-23T00:00:00+09:00">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="Chrome में बंद किए गए टैब फिर से कैसे खोलें"><meta name="twitter:description" content="Ctrl+Shift+T, हाल में बंद किए गए, इतिहास, क्रैश के बाद वापस लाना — और टैब खोना ही बंद करने का एक तरीका।"><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-safety-update.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/hi/"},{"@type":"ListItem","position":2,"name":"ब्लॉग","item":"https://tablayers.liquid-block.com/hi/blog/"},{"@type":"ListItem","position":3,"name":"बंद टैब फिर से खोलें","item":"https://tablayers.liquid-block.com/hi/blog/reopen-closed-tabs-chrome.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"Chrome में बंद किए गए टैब फिर से कैसे खोलें — हर तरीका, और इनकी ज़रूरत कैसे खत्म करें","inLanguage":"hi","author":{"@type":"Organization","name":"Liquid Block Inc.","url":"https://www.liquid-block.com"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-23","image":"https://tablayers.liquid-block.com/blog/hero-safety-update.webp","mainEntityOfPage":"https://tablayers.liquid-block.com/hi/blog/reopen-closed-tabs-chrome.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../../favicon.png"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../blog/blog.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Chrome में बंद टैब फिर से खोलने का शॉर्टकट क्या है?","acceptedAnswer":{"@type":"Answer","text":"Windows पर Ctrl+Shift+T, Mac पर ⌘+Shift+T। टैब को उसी क्रम में फिर से खोलने के लिए जिसमें आपने उन्हें बंद किया था, इसे बार-बार दबाएं।"}},{"@type":"Question","name":"कई दिन पहले बंद किया गया टैब फिर से कैसे खोलूं?","acceptedAnswer":{"@type":"Answer","text":"Ctrl+H (Mac पर ⌘+Y) से अपने इतिहास में पेज के शीर्षक के किसी शब्द या साइट के नाम से खोजें। अगर आपका इतिहास मिटा दिया गया था, तो सिर्फ़ कोई बुकमार्क या सेव किया गया ग्रुप ही उसे वापस ला सकता है।"}},{"@type":"Question","name":"रीस्टार्ट के बाद Chrome से मेरे टैब फिर से कैसे खुलवाऊं?","acceptedAnswer":{"@type":"Answer","text":"सेटिंग्स → स्टार्टअप पर (On startup) में जाएं और जहां आपने छोड़ा था, वहीं से जारी रखें (Continue where you left off) चुनें।"}}]}
+  </script>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+</head>
+<body>
+  <header id="site-header">
+    <nav class="nav-container">
+      <a href="https://tablayers.liquid-block.com/hi/" class="logo" aria-label="LB TAB Layers"><img src="../../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a>
+      <div class="nav-links"><a href="../blog/" data-intl-blog>ब्लॉग</a>
+        <a href="../quick-start.html">इस्तेमाल का तरीका</a>
+        <a href="../#privacy">गोपनीयता</a>
+        <a href="../#faq">FAQ</a>
+        <a href="../quick-start.html">शुरुआती गाइड</a>
+        <a href="../../en/" title="English">🌐 EN</a>
+      </div>
+      <a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=lp&amp;utm_campaign=hi_nav" class="nav-cta">Chrome में जोड़ें</a>
+    </nav>
+  </header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">कैसे करें</span><h1>Chrome में बंद किए गए टैब फिर से कैसे खोलें (और इसकी ज़रूरत ही कैसे खत्म करें)</h1><p class="blog-meta"><time datetime="2026-12-23">23 दिस॰ 2026</time> · Liquid Block Inc. · 4 मिनट में पढ़ें</p></div></section>
+
+  <article class="blog-content">
+    <img src="../../blog/hero-safety-update.webp" alt="बंद किए गए ब्राउज़र टैब वापस लाना" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+
+    <p class="ai-answer">Chrome में आपने जो टैब सबसे आखिर में बंद किया था, उसे फिर से खोलने के लिए <strong>Ctrl+Shift+T</strong> (Mac पर ⌘+Shift+T) दबाएं; और पीछे जाने के लिए इसे दोबारा दबाएं। पुराने टैब के लिए <strong>इतिहास → हाल में बंद किए गए</strong> (Recently closed) खोलें या <strong>Ctrl+H</strong> से अपना पूरा इतिहास खोजें। कोई ज़रूरी टैब कभी न खोए, इसके लिए उसे बंद करने से पहले किसी ग्रुप में सेव कर लें।</p>
+
+    <h2>1. Ctrl+Shift+T: सबसे आखिर में बंद किया गया टैब</h2>
+    <p><strong>Ctrl+Shift+T</strong> (Mac पर ⌘+Shift+T) दबाएं। Chrome वह टैब फिर से खोल देता है जिसे आपने सबसे हाल में बंद किया था, उसके पीछे जाने वाले इतिहास के साथ। और पीछे जाते रहने के लिए इसे दोबारा दबाएं। अगर आपने आखिर में पूरी विंडो बंद की थी, तो वह विंडो अपने सभी टैब के साथ फिर से खुल जाती है।</p>
+    <p>यही काम माउस से भी हो सकता है: टैब बार की किसी खाली जगह पर राइट-क्लिक करें और <strong>बंद किया गया टैब फिर से खोलें</strong> (Reopen closed tab) चुनें।</p>
+
+    <h2>2. हाल में बंद किए गए: जो चाहिए वही चुनें</h2>
+    <p>⋮ मेन्यू → <strong>इतिहास</strong> खोलें। <strong>हाल में बंद किए गए</strong> सूची में वे टैब और विंडो दिखते हैं जिन्हें आपने हाल में बंद किया है; किसी एक पर क्लिक करके उसे वापस लाएं। यह तब काम आता है जब आपको जो टैब चाहिए वह आखिरी वाला नहीं है।</p>
+
+    <h2>3. इतिहास: पिछले दिनों की कोई भी चीज़</h2>
+    <p><strong>Ctrl+H</strong> (Mac पर ⌘+Y) दबाएं और पेज के शीर्षक के किसी शब्द या साइट के नाम से खोजें। यह उन टैब के लिए भी काम करता है जिन्हें आपने कई दिन पहले बंद किया था — बशर्ते आपको उनके बारे में कुछ याद हो।</p>
+
+    <h2>4. क्रैश या रीस्टार्ट के बाद</h2>
+    <ul>
+      <li>अगर Chrome अचानक बंद हो गया था, तो दोबारा खोलने पर वह आम तौर पर <strong>वापस लाएं</strong> (Restore) से आपके पेज वापस लाने का विकल्प देता है।</li>
+      <li>हमेशा वहीं लौटने के लिए जहां आप थे, सेटिंग्स → <strong>स्टार्टअप पर</strong> (On startup) में जाएं और <strong>जहां आपने छोड़ा था, वहीं से जारी रखें</strong> (Continue where you left off) चुनें।</li>
+    </ul>
+
+    <h2>ये तरीके कहां कम पड़ जाते हैं</h2>
+    <table>
+      <thead><tr><th>तरीका</th><th>किसके लिए अच्छा</th><th>सीमा</th></tr></thead>
+      <tbody>
+        <tr><td>Ctrl+Shift+T</td><td>वह टैब जो आपने अभी-अभी बंद किया</td><td>सिर्फ़ क्रम से पीछे जाता है</td></tr>
+        <tr><td>हाल में बंद किए गए</td><td>हाल का कोई टैब या विंडो</td><td>छोटी सूची</td></tr>
+        <tr><td>इतिहास</td><td>पुराने पेज</td><td>आपको याद रखना होगा कि क्या खोजना है; इतिहास मिटाया जा सकता है</td></tr>
+        <tr><td>जहां आपने छोड़ा था, वहीं से जारी रखें</td><td>रीस्टार्ट</td><td>हर टैब वापस लाता है, सिर्फ़ वे नहीं जिनकी आपको ज़रूरत है</td></tr>
+      </tbody>
+    </table>
+    <p>ये सभी, टैब खो जाने के बाद उसे वापस पाने के तरीके हैं। बेहतर आदत यह है कि उसे खोने ही न दिया जाए।</p>
+
+    <h2>टैब फिर से खोलने की ज़रूरत ही खत्म करें</h2>
+    <p>LB TAB Layers में, जो टैब आप रखना चाहते हैं वे साइड पैनल के किसी ग्रुप में जाते हैं, और हर टैब Chrome के बुकमार्क के रूप में सेव होता है। तब बंद करना सुरक्षित है:</p>
+    <ul>
+      <li>किसी ग्रुप पर <strong>■</strong> उसके टैब बंद करता है; <strong>▶</strong> उन सबको फिर से खोल देता है — कल, अगले हफ़्ते या अगले महीने।</li>
+      <li>जो खुले टैब अभी सेव नहीं हुए हैं, वे <strong>अकेले टैब</strong> के नीचे दिखते हैं, ताकि विंडो बंद करने से पहले आप देख सकें कि क्या खो जाएगा।</li>
+      <li>ग्रुप बुकमार्क होते हैं, इसलिए इतिहास मिटाने से उन पर कोई असर नहीं पड़ता।</li>
+    </ul>
+    <p>इस तरीके के बारे में और जानकारी <a href="../../en/blog/bulk-close-bulk-open.html">सब एक साथ बंद करें, सब एक साथ खोलें</a> में, और शॉर्टकट के बारे में <a href="../../en/blog/extension-shortcut-keys.html">Chrome एक्सटेंशन के कीबोर्ड शॉर्टकट</a> में मिलेगी।</p>
+
+
+    <h2>अक्सर पूछे जाने वाले सवाल</h2>
+
+    <h3>Chrome में बंद टैब फिर से खोलने का शॉर्टकट क्या है?</h3>
+    <p>Windows पर Ctrl+Shift+T, Mac पर ⌘+Shift+T। टैब को उसी क्रम में फिर से खोलने के लिए जिसमें आपने उन्हें बंद किया था, इसे बार-बार दबाएं।</p>
+
+    <h3>कई दिन पहले बंद किया गया टैब फिर से कैसे खोलूं?</h3>
+    <p>Ctrl+H (Mac पर ⌘+Y) से अपने इतिहास में पेज के शीर्षक के किसी शब्द या साइट के नाम से खोजें। अगर आपका इतिहास मिटा दिया गया था, तो सिर्फ़ कोई बुकमार्क या सेव किया गया ग्रुप ही उसे वापस ला सकता है।</p>
+
+    <h3>रीस्टार्ट के बाद Chrome से मेरे टैब फिर से कैसे खुलवाऊं?</h3>
+    <p>सेटिंग्स → स्टार्टअप पर (On startup) में जाएं और जहां आपने छोड़ा था, वहीं से जारी रखें (Continue where you left off) चुनें।</p>
+
+    <div class="blog-cta-box"><h3>“वह कहां गया?” की चिंता के बिना टैब बंद करें</h3><p>टैब को ग्रुप में सेव करें, बंद करें, और जब चाहें वापस लाएं। 3 महीने तक सभी सुविधाएं मुफ़्त आज़माएं।</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?hl=hi&amp;utm_source=blog&amp;utm_campaign=hi_reopen-closed-tabs-chrome" class="btn">Chrome में मुफ़्त जोड़ें →</a></div>
+
+    <p><a href="../../en/blog/reopen-closed-tabs-chrome.html" lang="en" hreflang="en">English version →</a></p>
+  </article>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="../../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>वीडियो प्रोडक्शन और मोशन ग्राफ़िक्स<br>कोबे, जापान</p></div>
+        <div class="footer-links"><h3 class="footer-h">LB TAB Layers</h3><a href="../quick-start.html">शुरुआती गाइड</a><a href="../../en/blog/operation-guide.html">Guide (English)</a><a href="../../en/">English</a><a href="../../">日本語</a></div>
+        <div class="footer-links"><h3 class="footer-h">Liquid Block</h3><a href="https://www.liquid-block.com">liquid-block.com</a><a href="../../en/privacy-policy.html">गोपनीयता नीति</a><a href="mailto:info@liquid-block.com">संपर्क करें</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X (@LBTabLayers)</a></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="../../script.js"></script>
+</body>
+</html>

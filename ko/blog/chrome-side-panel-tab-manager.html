@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>Chrome 측면 패널 탭 관리자: 탭을 페이지 바로 옆에 | LB TAB Layers 블로그</title>
+  <meta name="description" content="Chrome 측면 패널에는 확장 프로그램을 띄울 수 있습니다. 작동 방식, 열고 옮기는 방법, 그리고 LB TAB Layers 같은 측면 패널 탭 관리자가 그곳에서 하는 일을 정리했습니다.">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="en" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ja" href="https://tablayers.liquid-block.com/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="ko" href="https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tablayers.liquid-block.com/zh/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="x-default" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <meta property="og:title" content="Chrome 측면 패널 속 탭 관리자"><meta property="og:description" content="Chrome 측면 패널의 작동 방식, 열고 옮기는 방법, 그리고 탭 관리자가 팝업이나 별도 탭보다 측면 패널에 더 잘 맞는 이유."><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-tab-manager.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="ko_KR">
+  <meta property="article:published_time" content="2026-12-23T00:00:00+09:00">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="Chrome 측면 패널 속 탭 관리자"><meta name="twitter:description" content="Chrome 측면 패널의 작동 방식, 열고 옮기는 방법, 그리고 탭 관리자가 팝업이나 별도 탭보다 측면 패널에 더 잘 맞는 이유."><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/ko/"},{"@type":"ListItem","position":2,"name":"블로그","item":"https://tablayers.liquid-block.com/ko/blog/"},{"@type":"ListItem","position":3,"name":"측면 패널 탭 관리자","item":"https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-tab-manager.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"Chrome 측면 패널에서 탭 관리자 쓰기 — 측면 패널이란 무엇이고, 어떻게 열며, 왜 탭을 그곳에 두는지","inLanguage":"ko","author":{"@type":"Organization","name":"Liquid Block Inc.","url":"https://www.liquid-block.com"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-23","image":"https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp","mainEntityOfPage":"https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-tab-manager.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../../favicon.png"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../blog/blog.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"확장 프로그램이 Chrome 측면 패널을 쓸 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. Chrome 114부터 확장 프로그램은 측면 패널에 자기 패널을 띄울 수 있습니다. 패널 위쪽의 메뉴에서 고르거나 확장 프로그램 아이콘을 클릭하면 됩니다."}},{"@type":"Question","name":"LB TAB Layers를 측면 패널에 어떻게 여나요?","acceptedAnswer":{"@type":"Answer","text":"Alt+T(Mac은 Option+T)를 누르거나 툴바에서 확장 프로그램 아이콘을 클릭하세요. 단축키는 chrome://extensions/shortcuts에서 바꿀 수 있습니다."}},{"@type":"Question","name":"측면 패널을 왼쪽으로 옮길 수 있나요?","acceptedAnswer":{"@type":"Answer","text":"네. Chrome 설정의 모양에서 측면 패널을 왼쪽에 둘지 오른쪽에 둘지 고를 수 있습니다."}},{"@type":"Question","name":"측면 패널 탭 관리자 때문에 Chrome이 느려지나요?","acceptedAnswer":{"@type":"Answer","text":"패널 자체는 페이지 하나라서 탭 몇 개를 더 여는 것보다 훨씬 가볍습니다. 탭 관리자가 있으면 탭을 안심하고 닫을 수 있으므로, 대체로 전체 메모리 사용량은 줄어듭니다."}}]}
+  </script>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+</head>
+<body>
+  <header id="site-header"><nav class="nav-container"><a href="https://tablayers.liquid-block.com/ko/" class="logo" aria-label="LB TAB Layers"><img src="../../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a><div class="nav-links"><a href="../blog/" data-intl-blog>블로그</a><a href="../features.html">기능</a><a href="../features.html">테마</a><a href="../../en/#whats-new">새 기능</a><a href="../#faq">FAQ</a><a href="../../en/">🌐 EN</a></div><a href="../#cta-main" class="nav-cta">무료로 시작</a></nav></header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">가이드</span><h1>Chrome 측면 패널 탭 관리자: 탭을 페이지 바로 옆에</h1><p class="blog-meta"><time datetime="2026-12-23">2026년 12월 23일</time> · Liquid Block Inc. · 6분 분량</p></div></section>
+
+  <article class="blog-content">
+    <img src="../../blog/hero-bookmarks-panel.webp" alt="Chrome 측면 패널에 열린 탭 관리자" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+
+    <p class="ai-answer">Chrome의 <strong>측면 패널</strong>은 페이지 옆에 붙는 세로 영역으로, 북마크나 읽기 목록 같은 Chrome 자체 도구나 확장 프로그램의 패널을 보여 줍니다. 측면 패널 탭 관리자는 <strong>웹을 보는 동안</strong> 계속 열려 있어서, 페이지를 떠나지 않고 탭을 저장하고, 찾고, 열고, 닫을 수 있습니다. LB TAB Layers는 <strong>Alt+T</strong>(Mac은 Option+T)로 측면 패널에 열리며, 탭을 Chrome 북마크로 저장되는 그룹에 보관합니다.</p>
+
+    <h2>Chrome 측면 패널이란</h2>
+    <p>측면 패널은 브라우저 창 한쪽에 붙는, 크기를 조절할 수 있는 세로 영역입니다. 페이지를 덮지 않고 화면을 나눠 씁니다. Chrome은 이곳을 북마크, 읽기 목록, 읽기 모드 등(버전에 따라 다름) 자체 도구에 쓰며, Chrome 114부터는 확장 프로그램도 자기 패널을 이곳에 띄울 수 있습니다.</p>
+    <p>탭 관리에서는 이 마지막 부분이 중요합니다. 측면 패널이 생기기 전에는 탭 관리자가 있을 곳이 두 군데뿐이었습니다. 페이지를 클릭하는 순간 닫히는 작은 <strong>팝업</strong>, 아니면 오가며 전환해야 하는 <strong>별도의 탭</strong>입니다. 어느 쪽도 탭과 하던 작업을 동시에 볼 수 없습니다.</p>
+
+    <h2>측면 패널을 열고, 옮기고, 크기를 바꾸는 방법</h2>
+    <ul>
+      <li><strong>열기</strong>: 툴바의 측면 패널 버튼을 누르거나, 측면 패널을 쓰는 확장 프로그램이라면 그 아이콘을 클릭합니다. 단축키를 제공하는 확장 프로그램도 많습니다.</li>
+      <li><strong>패널 전환</strong>: 패널 위쪽의 메뉴에서 바꿉니다. 이 메뉴에는 Chrome 도구와 패널을 제공하는 확장 프로그램이 나열됩니다.</li>
+      <li><strong>크기 조절</strong>: 패널 안쪽 가장자리를 드래그합니다.</li>
+      <li><strong>왼쪽 또는 오른쪽으로 옮기기</strong>: Chrome 설정의 모양에서 측면 패널 위치를 고릅니다. 왼쪽 가장자리부터 읽는 사람에게는 왼쪽이 맞고, 오른쪽에 두면 방해가 덜 됩니다.</li>
+    </ul>
+
+    <h2>탭 관리자가 측면 패널에 있어야 하는 이유</h2>
+    <table>
+      <thead><tr><th>탭 관리자를 두는 곳</th><th>작업하면서 보이나요?</th><th>흔한 문제</th></tr></thead>
+      <tbody>
+        <tr><td>툴바 팝업</td><td>아니요 — 페이지를 클릭하면 닫힘</td><td>한 번의 조작에는 괜찮지만 정리하기엔 피곤함</td></tr>
+        <tr><td>별도의 탭</td><td>아니요 — 오가며 전환해야 함</td><td>탭이 또 하나 늘어남</td></tr>
+        <tr><td>탭 바 자체</td><td>예, 하지만 비좁음</td><td>탭 제목이 아이콘만큼 줄어듦</td></tr>
+        <tr><td>측면 패널</td><td>예</td><td>화면 폭을 조금 씀</td></tr>
+      </tbody>
+    </table>
+    <p>세로 목록은 가로 탭 바보다 읽기도 쉽습니다. 제목이 읽힐 만큼 공간이 있고, 그룹을 폴더처럼 중첩하고 접을 수 있습니다.</p>
+
+    <h2>LB TAB Layers가 측면 패널에 보여 주는 것</h2>
+    <table>
+      <thead><tr><th>영역</th><th>하는 일</th></tr></thead>
+      <tbody>
+        <tr><td>모드 바(위)</td><td><strong>탭</strong>, <strong>정리</strong>, <strong>스크린샷</strong>, <strong>AI</strong>, <strong>DB</strong> 사이를 전환</td></tr>
+        <tr><td>검색·고정 바</td><td>오타에 강한 저장된 탭 검색, 자주 가는 사이트를 최대 10개까지 아이콘으로 고정</td></tr>
+        <tr><td>그룹 목록(가운데)</td><td>그룹과 하위 그룹. ▶는 그룹의 탭을 열고, ■는 닫고, +는 현재 탭을 저장</td></tr>
+        <tr><td>단독 탭 / 기록(1주일)(아래)</td><td>아직 어디에도 저장하지 않은 열린 탭, 또는 지난 7일 동안 방문한 페이지(기록은 PRO)</td></tr>
+      </tbody>
+    </table>
+    <p>저장된 탭은 열려 있을 때와 닫혀 있을 때 모양이 달라서, 지금 화면에 무엇이 있는지 한눈에 알 수 있습니다. 그룹 목록과 아래 영역 사이의 구분선은 드래그해서 옮길 수 있습니다. <a href="../../en/blog/feature-panel-layout.html">패널 레이아웃</a>을 참고하세요.</p>
+
+    <h2>페이지를 떠나지 않고 할 수 있는 일</h2>
+    <ul>
+      <li><strong>읽고 있는 페이지 저장</strong>: 그룹의 +를 누르거나, 단독 탭에서 탭을 그룹으로 드래그합니다.</li>
+      <li><strong>백그라운드에서 열기</strong>: 닫혀 있는 저장된 탭을 가운데 버튼으로 클릭하면, 현재 탭 바로 옆에 열리지만 그 탭으로 전환되지는 않습니다. 링크를 가운데 버튼으로 클릭할 때와 같습니다. 열려 있는 탭을 가운데 버튼으로 클릭하면 닫힙니다.</li>
+      <li><strong>프로젝트 전환</strong>: 한 그룹에서 ■, 다른 그룹에서 ▶. 탭이 바뀌는 동안 패널은 그대로 있습니다.</li>
+      <li><strong>페이지에 대해 묻기</strong>: AI 모드는 보고 있는 페이지를 첨부해 요약하거나 질문에 답할 수 있습니다. Chrome이 지원하는 환경이라면 Chrome 내장 AI를 써서 API 키 없이 쓸 수 있습니다.</li>
+      <li><strong>시간 확인</strong>: 고정 바 영역에 시계와 작업 타이머가 있습니다.</li>
+    </ul>
+
+    <h2>Chrome 자체 북마크 패널과는 무엇이 다른가요?</h2>
+    <p>Chrome은 이미 측면 패널에 북마크를 보여 줄 수 있으니, 탭 관리자가 무엇을 더하는지 궁금할 만합니다. 북마크 패널은 저장된 링크의 목록입니다. 탭 관리자는 <strong>열려 있는</strong> 탭도 알고 있습니다.</p>
+    <ul>
+      <li>저장된 페이지 중 지금 열려 있는 것과 닫혀 있는 것을 보여 줍니다.</li>
+      <li>링크를 하나씩 여는 대신, 폴더 하나 분량의 탭을 한 번의 클릭(▶와 ■)으로 열거나 닫을 수 있습니다.</li>
+      <li>아직 어디에도 저장하지 않은 열린 탭(<strong>단독 탭</strong>)을 보여 주므로, 창을 닫기 전에 정리할 수 있습니다.</li>
+      <li>저장된 탭에 다는 메모, 오타에 강한 검색처럼 북마크에는 없는 기능을 더합니다.</li>
+    </ul>
+    <p>LB TAB Layers는 그룹을 북마크 폴더로 저장하기 때문에 둘은 서로 겹치지 않습니다. 패널에서 만든 그룹은 Chrome의 북마크 패널과 북마크 관리자에도 “LB TAB Layers” 폴더 안에 나타납니다.</p>
+
+    <h2>측면 패널인가, 오버레이인가?</h2>
+    <p>LB TAB Layers에는 설정에서 고르는 두 가지 표시 방식이 있습니다.</p>
+    <ul>
+      <li><strong>고정 (표준 사이드 패널)</strong> — Chrome의 측면 패널입니다. 자리를 내주느라 페이지가 좁아집니다. 기본값이며 무료입니다.</li>
+      <li><strong>오버레이</strong> — 패널이 페이지 위로 미끄러져 나왔다가 버튼으로 다시 숨으므로, 페이지는 원래 폭을 유지합니다. 오버레이는 PRO 기능입니다(무료 체험에 포함).</li>
+    </ul>
+    <p>넓은 모니터라면 보통 표준 측면 패널이 낫습니다. 하루 종일 열어 둘 수 있습니다. 작은 노트북 화면에서는 오버레이가 폭을 아껴 줍니다.</p>
+
+    <h2>시작하기</h2>
+    <ol>
+      <li>Chrome 웹 스토어에서 <strong>LB TAB Layers를 설치</strong>합니다.</li>
+      <li><strong>Alt+T</strong>(Mac은 Option+T)를 눌러 측면 패널에 엽니다. 키를 바꾸려면 <code>chrome://extensions/shortcuts</code>로 가세요. <a href="../../en/blog/extension-shortcut-keys.html">확장 프로그램 단축키</a>를 참고하세요.</li>
+      <li>새 그룹 버튼으로 <strong>그룹을 만들고</strong> 탭 몇 개를 드래그해 넣습니다. 같은 이름의 Chrome 북마크 폴더가 동시에 생깁니다.</li>
+      <li>작업하는 동안 <strong>패널을 열어 두고</strong>, 탭은 탭 바의 × 대신 ■로 닫습니다.</li>
+    </ol>
+
+
+    <h2>자주 묻는 질문</h2>
+
+    <h3>확장 프로그램이 Chrome 측면 패널을 쓸 수 있나요?</h3>
+    <p>네. Chrome 114부터 확장 프로그램은 측면 패널에 자기 패널을 띄울 수 있습니다. 패널 위쪽의 메뉴에서 고르거나 확장 프로그램 아이콘을 클릭하면 됩니다.</p>
+
+    <h3>LB TAB Layers를 측면 패널에 어떻게 여나요?</h3>
+    <p>Alt+T(Mac은 Option+T)를 누르거나 툴바에서 확장 프로그램 아이콘을 클릭하세요. 단축키는 chrome://extensions/shortcuts에서 바꿀 수 있습니다.</p>
+
+    <h3>측면 패널을 왼쪽으로 옮길 수 있나요?</h3>
+    <p>네. Chrome 설정의 모양에서 측면 패널을 왼쪽에 둘지 오른쪽에 둘지 고를 수 있습니다.</p>
+
+    <h3>측면 패널 탭 관리자 때문에 Chrome이 느려지나요?</h3>
+    <p>패널 자체는 페이지 하나라서 탭 몇 개를 더 여는 것보다 훨씬 가볍습니다. 탭 관리자가 있으면 탭을 안심하고 닫을 수 있으므로, 대체로 전체 메모리 사용량은 줄어듭니다.</p>
+
+    <div class="blog-cta-box"><h3>탭을 작업 바로 옆에.</h3><p>Alt+T로 LB TAB Layers를 측면 패널에 여세요. 모든 기능을 30일 동안 무료로 써 보세요.</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?hl=ko&amp;utm_source=blog&amp;utm_campaign=ko_chrome-side-panel-tab-manager" class="btn">Chrome에 무료로 추가 →</a></div>
+
+    <p><a href="../../en/blog/chrome-side-panel-tab-manager.html" lang="en" hreflang="en">English version →</a></p>
+  </article>
+
+  <footer id="site-footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><img src="../../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>영상 & 모션 그래픽스 제작<br>일본 고베 본사</p></div><div class="footer-links"><h3 class="footer-h">Products</h3><a href="https://www.liquid-block.com/video-pool">Video Pool</a><a href="../#">LB TAB Layers</a><a href="https://aipromptbar.liquid-block.com/ko/">LB AI Prompt side bar</a></div><div class="footer-links"><h3 class="footer-h">Company</h3><a href="https://www.liquid-block.com">회사 소개</a><a href="../../privacy-policy.html">개인정보처리방침</a><a href="mailto:info@liquid-block.com">문의하기</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X (@LBTabLayers)</a></div></div><div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div></div></footer>
+  <script src="../../script.js"></script>
+</body>
+</html>
