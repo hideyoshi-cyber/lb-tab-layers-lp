@@ -212,6 +212,30 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
 #qs-detail h2{font-size:revert;line-height:revert}
 </style>
 <!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+<style>
+/* 2026-12-24：入れた直後に、Alt+T の「出る・しまう・戻る」を見せる */
+.alt3{list-style:none;display:flex;justify-content:center;gap:14px;margin:26px auto 0;padding:0}
+.alt3 li{position:relative;width:218px;background:rgba(255,255,255,.86);border:2px solid transparent;border-radius:18px;padding:16px 12px 14px;box-shadow:0 8px 28px rgba(20,30,80,.09);transition:border-color .3s,background .3s}
+.alt3 b{display:block;font-size:17px;line-height:1.4;margin-top:12px;color:#1d1d1f}
+.alt3 .st{position:absolute;left:10px;top:10px;width:24px;height:24px;border-radius:50%;background:#E8EAF3;color:#4b4f5e;font:700 13px/24px Inter,sans-serif;text-align:center}
+.alt3 li.now{border-color:#4A60D1}
+.alt3 li.ok{border-color:#1E9E63;background:#F0FBF5}
+.alt3 li.now .st{background:#4A60D1;color:#fff}.alt3 li.ok .st{background:#1A8754;color:#fff}
+.mw{display:block;position:relative;width:104px;height:62px;margin:0 auto;border:2px solid #B8BDCE;border-radius:7px;overflow:hidden;background:#fff}
+.mw::before{content:"";position:absolute;left:0;right:0;top:0;height:10px;background:#E8EAF3}
+.mw i{position:absolute;right:0;top:10px;bottom:0;width:36px;background:linear-gradient(#6E82EA,#4A60D1);animation:mwin 3.6s ease-in-out infinite}
+.mw.out i{animation-name:mwout}
+@keyframes mwin{0%,20%{transform:translateX(100%)}38%,100%{transform:none}}
+@keyframes mwout{0%,20%{transform:none}38%,100%{transform:translateX(100%)}}
+.hero .alt3-msg{font-size:16px;margin-top:18px;min-height:1.7em;line-height:1.7}
+.hero .alt3-msg.fin{color:#1A7A4C;font-weight:700}
+.hero .hint{margin-top:22px}
+@media (max-width:760px){.alt3{flex-direction:column;align-items:center;gap:8px}.alt3 li{width:min(330px,88vw);display:flex;align-items:center;gap:14px;padding:9px 12px 9px 44px;text-align:left}.alt3 .st{top:50%;margin-top:-12px}.mw{margin:0;flex:none;width:68px;height:42px}.mw i{width:24px}.alt3 b{margin:0;font-size:16px}}
+/* パネルを出した幅で、下の「ほかの機能」のカードが右にはみ出していたので 2 列にする（前からあった） */
+@media (min-width:901px) and (max-width:1240px){.grid{grid-template-columns:repeat(2,1fr)!important;max-width:760px}}
+@media (max-height:740px) and (min-width:761px){.hero{padding-top:28px;padding-bottom:20px}.hero p{margin-top:14px}.alt3{margin-top:14px}.alt3 li{padding:11px 12px 10px}.hero .alt3-msg{margin-top:12px}.hero .hint{margin-top:12px}}
+@media (prefers-reduced-motion:reduce){.mw i{animation:none}.mw.out i{transform:translateX(100%)}}
+</style>
 </head>
 <body>
 <header id="site-header">
@@ -232,7 +256,9 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
 <section class="hero">
   <div class="done rise">✓ 安装完成</div>
   <h1>标签页和书签，<br><span class="grad">都在这里。</span></h1>
-  <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span>，随时在侧边打开。</span><br><span class="nw small">Mac 上是 <span class="key">Option</span>+<span class="key">T</span></span></p>
+  <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span>，打开，也能收起。</span><br><span class="nw small">Mac 上是 <span class="key">Option</span>+<span class="key">T</span></span></p>
+  <ol class="alt3 rise d2"><li><span class="st">1</span><span class="mw"><i></i></span><b>按一下，在侧边打开</b></li><li><span class="st">2</span><span class="mw out"><i></i></span><b>再按一下，就收起</b></li><li><span class="st">3</span><span class="mw"><i></i></span><b>再按，马上回来</b></li></ol>
+  <p class="alt3-msg rise d3" role="status" data-m0="现在就按一下试试。觉得碍事时，随时可以收起。" data-m1="打开了。再按一下就会收起。" data-m2="收起了，内容都还在。再按一下就会回来。" data-m3="准备完成。想看完整页面时，收起来就好。">现在就按一下试试。觉得碍事时，随时可以收起。</p>
   <div class="hint rise d3">向下滚动，1 分钟看完 ↓</div>
 </section>
 
@@ -240,7 +266,7 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
   <div class="eyebrow rise">标签页</div>
   <h2>所有打开的标签页，<br>都在这里。</h2>
   <p class="lead rise d1"><span class="nw">比挤在上方的标签栏</span><br><span class="nw">好找得多。</span><br><span class="nw">点一下，就跳过去。</span></p>
-  <span class="try rise d2"><span class="nw">现在按 Alt+T，侧边就会打开 →</span></span>
+  <span class="try rise d2"><span class="nw">按 Alt+T 打开、收起 →</span></span>
   <div class="shot"><video src="qs-new/s01-tabs.mp4" poster="qs-new/s01-tabs.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
 </div></section>
 
@@ -570,6 +596,29 @@ addEventListener('resize', tick); tick(); seek();
     const b = document.createElement('button'); b.type = 'button'; b.className = 'qplay'; b.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>'; b.append(U('play'));
     b.addEventListener('click', e => { e.stopPropagation(); lv.src = v.getAttribute('src'); lv.muted = true; lv.currentTime = 0; lb.classList.add('open'); lv.play().catch(() => {}); });
     sh.appendChild(b); });
+})();
+</script>
+<script>
+// 2026-12-24：パネルが出入りすると、窓の大きさはそのままで、ページの幅が大きく変わる。それで 1・2・3 に印をつける
+// 見分けられないとき（幅が変わらない設定など）は、印がつかないまま。先へはいつでも進める
+(() => {
+  const li = [...document.querySelectorAll('.alt3 li')], msg = document.querySelector('.alt3-msg');
+  if (li.length !== 3 || !msg) return;
+  let n = 0, w = innerWidth, h = innerHeight, ow = outerWidth, z = devicePixelRatio, t = 0;
+  const draw = () => {
+    li.forEach((e, i) => { e.classList.toggle('ok', i < n); e.classList.toggle('now', i === n); e.querySelector('.st').textContent = i < n ? '✓' : i + 1; });
+    const s = msg.dataset['m' + n]; if (msg.textContent !== s) msg.textContent = s; msg.classList.toggle('fin', n === 3);
+  };
+  const check = () => {
+    const d = innerWidth - w, same = innerHeight === h && outerWidth === ow && devicePixelRatio === z;
+    w = innerWidth; h = innerHeight; ow = outerWidth; z = devicePixelRatio;
+    if (!same || Math.abs(d) < 180 || n >= 3) return;
+    if (d < 0 && n !== 1) n = n === 0 ? 1 : 3;        // 狭くなった＝出た
+    else if (d > 0 && n < 2) n = 2;                    // 広くなった＝しまった（はじめから出ていたときも）
+    draw();
+  };
+  addEventListener('resize', () => { clearTimeout(t); t = setTimeout(check, 260); });
+  draw();
 })();
 </script>
 </body>
