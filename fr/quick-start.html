@@ -552,20 +552,29 @@ function tick() {
       o.target = t * (o.v.duration - .05);
       if (o.bar) o.bar.style.setProperty('--v', t.toFixed(3));
     }
-    // 文字の飛び込み：動画の残りが 1 秒を切ったら、イーズアウトで大きくして見切れさせる（スクロールで戻せば戻る）
+    // 文字の飛び込み：動画の残りが 2 秒を切ったら、イーズアウトで大きくして見切れさせる（スクロールで戻せば戻る）
     if (o.type && !reduce) {
       let k = 0;
-      if (o.v && o.v.duration) k = clamp(1 - ((o.v.duration - .05) - o.target) / 1);   // 残り 1 秒（動画の秒）で 0→1
-      else k = clamp((prog - .82) / .18);   // 静止画の場面は、貼りつきの終わりで
-      const e = 1 - Math.pow(1 - k, 3);      // easeOutCubic
-      o.type.style.transform = k ? `scale(${(1 + e * 7).toFixed(3)})` : '';
-      o.type.style.opacity = k ? String(clamp(1 - Math.max(0, e - .55) / .45)) : '';
+      if (o.v && o.v.duration) k = clamp(1 - ((o.v.duration - .05) - o.target) / 2);   // 残り 2 秒（動画の秒）で 0→1
+      else k = clamp((prog - .64) / .36);   // 静止画の場面は、貼りつきの終わりで
+      o.k = k;                               // 大きさは、下の seek で少しずつ近づける
     }
   });
 }
 // 目標の位置へ少しずつ近づける（なめらかに見せる）
-function seek() {
+function zoom(o, dt) {
+  if (o.k == null || o.k === o.kc) return;
+  const c = o.kc || 0, n = c + (o.k - c) * (1 - Math.exp(-dt / 45));
+  o.kc = Math.abs(o.k - n) < .002 ? o.k : n;
+  const e = 1 - Math.pow(1 - o.kc, 3);       // easeOutCubic
+  o.type.style.transform = o.kc ? `scale(${(1 + e * 7).toFixed(3)})` : '';
+  o.type.style.opacity = o.kc ? String(clamp(1 - Math.max(0, e - .55) / .45)) : '';
+}
+let last = 0;
+function seek(now) {
+  const dt = Math.min(50, Math.max(0, (now || 0) - last)); last = now || 0;
   scenes.forEach(o => {
+    zoom(o, dt);
     if (!o.v || o.target == null) return;
     o.cur += (o.target - o.cur) * .25;
     if (Math.abs(o.v.currentTime - o.cur) > 1 / 30 && !o.v.seeking) o.v.currentTime = o.cur;
