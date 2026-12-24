@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>年末に Chrome の閲覧データを削除する前に — 消えるもの・消えないもの | LB TAB Layers Blog</title>
+  <meta name="description" content="年末の大掃除で Chrome の閲覧データ（履歴・Cookie・キャッシュなど）を削除する前に、項目ごとに何が消えて何が残るかをまとめました。ブックマーク・拡張機能・パスワードは残ります。同期中に消すと、ほかのデバイスからも消えます。Google Chrome ヘルプで確かめた内容です。">
+  <meta name="keywords" content="chrome 閲覧データ 削除 どうなる,chrome 閲覧履歴 削除 消えるもの,chrome キャッシュ 削除 ログイン,chrome cookie 削除 影響,chrome 閲覧履歴データを削除 ブックマーク,パソコン 大掃除 ブラウザ">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/blog/chrome-clear-browsing-data-what-stays.html">
+  <meta property="og:title" content="Chrome の閲覧データを削除する前に — 消えるもの・消えないもの"><meta property="og:description" content="履歴・Cookie・キャッシュを消すと何が起きるか。ブックマーク・拡張機能・パスワードは残る。"><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/blog/chrome-clear-browsing-data-what-stays.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-safety-update.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="ja_JP">
+  <meta property="article:published_time" content="2026-12-25T00:00:00+09:00"><meta property="article:author" content="蔡本 英賛">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="Chrome の閲覧データを削除する前に — 消えるもの・消えないもの"><meta name="twitter:description" content="履歴・Cookie・キャッシュを消すと何が起きるか。ブックマーク・拡張機能・パスワードは残る。"><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-safety-update.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tablayers.liquid-block.com/blog/"},{"@type":"ListItem","position":3,"name":"閲覧データを削除する前に","item":"https://tablayers.liquid-block.com/blog/chrome-clear-browsing-data-what-stays.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"年末に Chrome の閲覧データを削除する前に — 消えるもの・消えないもの","author":{"@type":"Person","name":"蔡本 英賛","alternateName":"Hideyoshi Saimoto","jobTitle":"株式会社リキッドブロック 代表","worksFor":{"@type":"Organization","name":"Liquid Block Inc.","alternateName":"株式会社リキッドブロック","url":"https://www.liquid-block.com"},"url":"https://tablayers.liquid-block.com/about.html","description":"映像制作に携わって24年。2012年に神戸で株式会社リキッドブロックを設立し、CM や企業の映像、展示会・ミュージアム、大阪・関西万博の展示映像、プロジェクションマッピングなどの CG・VFX・モーショングラフィックスを手がけています（パナソニック、小林製薬、大和ハウス工業など）。バンタンゲームアカデミー（以前）と神戸・甲陽デザイン&テクノロジー専門学校（神戸テック・現在）で After Effects のコンポジットと映像概論を教えています。カンヌ国際映画祭のショートフィルムコーナーと提携する国際短編映画コンペ The 48 Hour Film Project（大阪大会）でビジュアルエフェクト部門を2回受賞、兵庫県展グラフィック部門で三席・入賞。","knowsAbout":["映像制作","CG","VFX","モーショングラフィックス","After Effects","コンポジット"]},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-25","image":"https://tablayers.liquid-block.com/blog/hero-safety-update.webp","speakable":{"@type":"SpeakableSpecification","cssSelector":["article h1","article h2",".ai-answer"]},"mainEntityOfPage":"https://tablayers.liquid-block.com/blog/chrome-clear-browsing-data-what-stays.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Noto+Sans+JP:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../favicon.png"><link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&amp;display=swap" onload="this.onload=null;this.rel='stylesheet'"><noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=LINE+Seed+JP:wght@400;700;800&amp;display=swap"></noscript><link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="blog.css">
+
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Chrome の閲覧データを削除すると、ブックマークは消えますか？","acceptedAnswer":{"@type":"Answer","text":"消えません。ブックマークは削除の項目に入っていません。拡張機能とパスワードも残ります。"}},{"@type":"Question","name":"キャッシュを消すとログアウトしますか？","acceptedAnswer":{"@type":"Answer","text":"キャッシュ（キャッシュされた画像とファイル）を消すのであれば、消えるのは表示用の写しです。ログインし直しになるのは、主に「Cookie と他のサイトデータ」を消したときです。"}},{"@type":"Question","name":"閲覧履歴を消したら、新しいタブのショートカットが消えました。","acceptedAnswer":{"@type":"Answer","text":"Google Chrome ヘルプでは、閲覧履歴を消すと新しいタブのショートカットも消えるとされています。よく使うサイトは、ショートカットを自分で追加しておくか、ブックマークに保存しておくと安心です。"}},{"@type":"Question","name":"会社のパソコンで消したら、家のパソコンでも消えますか？","acceptedAnswer":{"@type":"Answer","text":"同じ Google アカウントでログインして同期しているときは、ほかのデバイスからも消えます。"}}]}
+  </script>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+</head>
+<body>
+  <header id="site-header"><nav class="nav-container"><a href="https://tablayers.liquid-block.com/" class="logo" aria-label="LB TAB Layers Home"><img src="../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a><div class="nav-links"><a href="../features.html">機能紹介</a><a href="../blog/quick-start.html">はじめかた</a><a href="../blog/">Blog</a></div><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=nav" class="nav-cta">無料で始める</a></nav></header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">Chrome活用</span><h1>Chrome の閲覧データを削除する前に<br>消えるもの・消えないもの</h1><p class="blog-meta"><time datetime="2026-12-25">2026.12.25</time> · <span class="blog-author">執筆：<a href="../about.html">蔡本 英賛</a>（株式会社リキッドブロック 代表）</span> · 読了 6分</p></div></section>
+
+  <article class="blog-content">
+    <img src="hero-safety-update.webp" alt="ブラウザの安全を確かめる画面のイメージ" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+    <div class="blog-share blog-share-top" role="group" aria-label="この記事をシェア"><div class="blog-share-buttons"><a class="bshare-btn bshare-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fchrome-clear-browsing-data-what-stays.html&amp;text=%E5%B9%B4%E6%9C%AB%E3%81%AB%20Chrome%20%E3%81%AE%E9%96%B2%E8%A6%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%89%8A%E9%99%A4%E3%81%99%E3%82%8B%E5%89%8D%E3%81%AB%20%E2%80%94%20%E6%B6%88%E3%81%88%E3%82%8B%E3%82%82%E3%81%AE%E3%83%BB%E6%B6%88%E3%81%88%E3%81%AA%E3%81%84%E3%82%82%E3%81%AE" target="_blank" rel="noopener" aria-label="Xでシェア"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span class="bshare-label">ポスト</span></a><a class="bshare-btn bshare-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fchrome-clear-browsing-data-what-stays.html" target="_blank" rel="noopener" aria-label="Facebookでシェア"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg><span class="bshare-label">シェア</span></a><a class="bshare-btn bshare-line" href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fchrome-clear-browsing-data-what-stays.html" target="_blank" rel="noopener" aria-label="LINEで送る"><span class="bshare-mark">LINE</span><span class="bshare-label">送る</span></a><a class="bshare-btn bshare-hatena" href="https://b.hatena.ne.jp/add?mode=confirm&amp;url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fchrome-clear-browsing-data-what-stays.html&amp;title=%E5%B9%B4%E6%9C%AB%E3%81%AB%20Chrome%20%E3%81%AE%E9%96%B2%E8%A6%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%89%8A%E9%99%A4%E3%81%99%E3%82%8B%E5%89%8D%E3%81%AB%20%E2%80%94%20%E6%B6%88%E3%81%88%E3%82%8B%E3%82%82%E3%81%AE%E3%83%BB%E6%B6%88%E3%81%88%E3%81%AA%E3%81%84%E3%82%82%E3%81%AE" target="_blank" rel="noopener" aria-label="はてなブックマークに追加"><span class="bshare-mark">B!</span><span class="bshare-label">ブックマーク</span></a><button type="button" class="bshare-btn bshare-copy" data-url="https://tablayers.liquid-block.com/blog/chrome-clear-browsing-data-what-stays.html" aria-label="リンクをコピー"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="bshare-label">リンクをコピー</span></button><button type="button" class="bshare-btn bshare-native" data-url="https://tablayers.liquid-block.com/blog/chrome-clear-browsing-data-what-stays.html" data-title="年末に Chrome の閲覧データを削除する前に — 消えるもの・消えないもの" aria-label="その他のアプリで共有" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="bshare-label">共有</span></button></div></div>
+
+    <p class="ai-answer"><strong>Chrome の閲覧データを削除しても、ブックマーク・拡張機能・パスワードは消えません。</strong>消えるのは、選んだ項目の中身です。閲覧履歴を消すと、履歴のページと新しいタブのショートカット、アドレスバーの候補から消えます。Cookie と他のサイトデータを消すと、多くのサイトでログインし直すことになります。キャッシュを消すと、次にページを開くときに少し時間がかかります。Chrome にログインして同期しているときは、ほかのデバイスからも消えます（Google Chrome ヘルプ・2026 年 12 月時点）。</p>
+    <div class="blog-callout blog-early-cta" data-cta="auto"><p>💡 <strong>タブとブックマークを、仕事ごとの棚に。</strong> LB TAB Layers は、開いているタブとブックマークを、仕事（案件）ごとにサイドパネルへ並べる拡張機能です。▶ でまとめて開いて、■ でまとめてしまえます。 <span style="display:block;margin-top:.35rem;font-size:.9em;">無料で使えます。PRO の機能も 30 日間、無料で試せます（カードの登録は要りません）。</span><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=chrome-clear-browsing-data-what-stays&amp;utm_content=answer" style="display:inline-block;margin-top:.6rem;padding:.45rem 1rem;border-radius:999px;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;">LB TAB Layers を Chrome に無料で追加 →</a></p></div>
+    <!-- media-line --><p class="lbt-media-line" style="margin:.35rem 0 1.2rem;font-size:.85em;color:var(--text-sub,#5b616b);">📰 PRONEWS・窓の杜で紹介されました（<a href="../press.html#coverage">掲載された記事</a>）</p><!-- /media-line -->
+
+    <p>年末にパソコンの大掃除をするなら、Chrome の「閲覧履歴データを削除」も候補に上がります。ただ、何も考えずに全部の項目にチェックを入れると、年明けに「ログインし直しばかり」「よく使うサイトのショートカットが消えた」となりがちです。消す前に、項目ごとの違いを知っておきましょう。</p>
+
+    <h2>閲覧データを削除する手順</h2>
+    <ol>
+      <li>右上の ︙ →［閲覧履歴データを削除］を選ぶ</li>
+      <li>期間を選ぶ（「1 時間以内」から「全期間」まで）</li>
+      <li>消したい項目にチェックを入れる</li>
+      <li>［データを削除］を選ぶ</li>
+    </ol>
+    <p>アドレスバーに「閲覧履歴データを削除」と入れて、出てきたボタンを選んでも開けます。</p>
+
+    <aside class="blog-mid-cta has-video" aria-label="LB TAB Layers の紹介">
+      <video class="blog-mid-cta-video" muted loop playsinline preload="none" data-poster="../img/hero-demo-m.webp" width="720" height="720" aria-label="実際の画面。■ で今やらない案件のタブをしまい、▶ で次の案件のタブをまとめて開く"><source src="../img/hero-demo-m.mp4" type="video/mp4"></video>
+      <div class="blog-mid-cta-body">
+        <p class="blog-mid-cta-lead">タブを仕事ごとにまとめて、<strong>▶ で開いて ■ で閉じる</strong>。</p>
+        <p class="blog-mid-cta-text">LB TAB Layers は、開いているタブを仕事ごとに Chrome のブックマークへ保存し、▶ ひとつで同じ名前・色のタブグループとして開き直せる、サイドパネルの拡張機能です。閉じても消えません。</p>
+        <div class="blog-mid-cta-actions"><a class="blog-mid-cta-btn" href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=chrome-clear-browsing-data-what-stays&amp;utm_content=mid">Chrome に無料で追加</a><a class="blog-mid-cta-link" href="operation-guide.html">動く画面で見る →</a></div>
+      </div>
+    </aside>
+    <script>(function(){var v=document.querySelector('.blog-mid-cta-video');if(!v||!('IntersectionObserver' in window)){if(v){v.poster=v.getAttribute('data-poster');v.controls=true;}return;}var calm=matchMedia('(prefers-reduced-motion: reduce)').matches,save=!!(navigator.connection&&navigator.connection.saveData);new IntersectionObserver(function(es,o){if(es[0].isIntersecting){v.poster=v.getAttribute('data-poster');o.disconnect();}},{rootMargin:'900px'}).observe(v);if(calm||save){v.controls=true;v.loop=false;return;}new IntersectionObserver(function(es){if(es[0].isIntersecting){var p=v.play();if(p&&p.catch)p.catch(function(){v.controls=true;});}else v.pause();},{threshold:.45}).observe(v);})();</script>
+
+    <h2>項目ごとに、消すと何が起きるか</h2>
+    <div class="blog-table-wrap"><table class="blog-table"><thead><tr><th>項目</th><th>消すと</th></tr></thead><tbody>
+    <tr><td>閲覧履歴</td><td>履歴のページから消える。新しいタブのショートカットも消える。アドレスバーの予測の候補にも出なくなる</td></tr>
+    <tr><td>Cookie と他のサイトデータ</td><td>サイトが保存していた情報が消える。多くのサイトで、ログインし直すことになる</td></tr>
+    <tr><td>キャッシュされた画像とファイル</td><td>ページを速く出すための写しが消える。次に開くときは読み込み直すので、少し時間がかかる</td></tr>
+    <tr><td>ダウンロード履歴</td><td>ダウンロードの一覧から消える。ファイルそのものはパソコンに残る</td></tr>
+    <tr><td>自動入力のデータ</td><td>このパソコンに保存した住所などが消える（Google アカウントに保存したものは残る）</td></tr>
+    <tr><td>サイトの設定</td><td>カメラや現在地などを許可した設定が消える</td></tr>
+    </tbody></table></div>
+
+    <h2>消えないもの</h2>
+    <ul>
+      <li><strong>ブックマーク</strong>：削除の項目に入っていません。</li>
+      <li><strong>拡張機能</strong>：拡張機能そのものは、外さない限り残ります。</li>
+      <li><strong>パスワードとパスキー</strong>：Google パスワード マネージャーで管理します。</li>
+      <li><strong>Google アカウントに保存された検索履歴など</strong>：Google のサービス側のアクティビティは、別に管理します。</li>
+    </ul>
+
+    <h2>同期しているときの注意</h2>
+    <p>Chrome にログインして同期しているときに削除すると、その内容はほかのデバイスと Google アカウントからも消えます。仕事のパソコンで履歴を消したら、家のパソコンの履歴も消えた、ということが起きます。</p>
+
+    <h2>大掃除なら、この順番がおすすめ</h2>
+    <ol>
+      <li><strong>まず「キャッシュされた画像とファイル」</strong>：消しても困ることがいちばん少ない項目です。表示がおかしいサイトがあるときにも効きます。</li>
+      <li><strong>履歴は期間をしぼる</strong>：全期間ではなく、要らない期間にしぼります。新しいタブのショートカットが消えてもよいか、先に考えます。</li>
+      <li><strong>Cookie は最後に</strong>：消すとログインし直しになるので、パスワードが分かるサイトか確かめてからにします。</li>
+    </ol>
+    <p>ページ全体ではなく、履歴のページで個別のサイトにチェックを入れて消すこともできます。</p>
+
+    <h2>大掃除で消えないところに、仕事のタブを置く</h2>
+    <p>履歴を消すと、「あのページ、どこだっけ」をたどる手がかりも一緒に消えます。年明けにまた使うページは、履歴に頼らず、残る場所に置いておくのが安心です。</p>
+    <p>Chrome の拡張機能「LB TAB Layers」は、開いているタブを仕事ごとのグループに保存します。保存先は Chrome のブックマークなので、閲覧データを削除しても残ります。年明けは、パネルのグループの ▶ で、そのグループのタブをまとめて開き直せます。</p>
+    <p>なお、LB TAB Layers の「履歴（1週間）」は Chrome の閲覧履歴を読んで表示しているので、Chrome の履歴を消すと、こちらからも消えます。</p>
+    <p>無料のままでも、グループは 5 つまで使えます。履歴など一部は PRO の機能で、入れてから 30 日間はすべての機能を試せます。カードの登録は要りません。くわしくは「<a href="save-tabs-to-folder.html">Chromeで開いているタブをフォルダに保存する方法</a>」へ。</p>
+
+    <h2>まとめ</h2>
+    <ul>
+      <li>閲覧データを消しても、ブックマーク・拡張機能・パスワードは残る</li>
+      <li>履歴を消すと、新しいタブのショートカットも消える</li>
+      <li>Cookie を消すと、多くのサイトでログインし直し</li>
+      <li>同期中は、ほかのデバイスからも消える</li>
+      <li>大掃除は、キャッシュ → 期間をしぼった履歴 → Cookie の順に</li>
+    </ul>
+
+
+    <h2>よくある質問</h2>
+
+    <h3>Q. Chrome の閲覧データを削除すると、ブックマークは消えますか？</h3>
+    <p>消えません。ブックマークは削除の項目に入っていません。拡張機能とパスワードも残ります。</p>
+
+    <h3>Q. キャッシュを消すとログアウトしますか？</h3>
+    <p>キャッシュ（キャッシュされた画像とファイル）を消すのであれば、消えるのは表示用の写しです。ログインし直しになるのは、主に「Cookie と他のサイトデータ」を消したときです。</p>
+
+    <h3>Q. 閲覧履歴を消したら、新しいタブのショートカットが消えました。</h3>
+    <p>Google Chrome ヘルプでは、閲覧履歴を消すと新しいタブのショートカットも消えるとされています。よく使うサイトは、ショートカットを自分で追加しておくか、ブックマークに保存しておくと安心です。</p>
+
+    <h3>Q. 会社のパソコンで消したら、家のパソコンでも消えますか？</h3>
+    <p>同じ Google アカウントでログインして同期しているときは、ほかのデバイスからも消えます。</p>
+
+    <div class="blog-share blog-share-bottom" role="group" aria-label="この記事をシェア"><p class="blog-share-title">この記事が役に立ったらシェアしてください</p><div class="blog-share-buttons"><a class="bshare-btn bshare-x" href="https://twitter.com/intent/tweet?url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fchrome-clear-browsing-data-what-stays.html&amp;text=%E5%B9%B4%E6%9C%AB%E3%81%AB%20Chrome%20%E3%81%AE%E9%96%B2%E8%A6%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%89%8A%E9%99%A4%E3%81%99%E3%82%8B%E5%89%8D%E3%81%AB%20%E2%80%94%20%E6%B6%88%E3%81%88%E3%82%8B%E3%82%82%E3%81%AE%E3%83%BB%E6%B6%88%E3%81%88%E3%81%AA%E3%81%84%E3%82%82%E3%81%AE" target="_blank" rel="noopener" aria-label="Xでシェア"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg><span class="bshare-label">ポスト</span></a><a class="bshare-btn bshare-fb" href="https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fchrome-clear-browsing-data-what-stays.html" target="_blank" rel="noopener" aria-label="Facebookでシェア"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 12.073C24 5.405 18.627 0 12 0S0 5.405 0 12.073C0 18.1 4.388 23.094 10.125 24v-8.437H7.078v-3.49h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.49h-2.796V24C19.612 23.094 24 18.1 24 12.073z"/></svg><span class="bshare-label">シェア</span></a><a class="bshare-btn bshare-line" href="https://social-plugins.line.me/lineit/share?url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fchrome-clear-browsing-data-what-stays.html" target="_blank" rel="noopener" aria-label="LINEで送る"><span class="bshare-mark">LINE</span><span class="bshare-label">送る</span></a><a class="bshare-btn bshare-hatena" href="https://b.hatena.ne.jp/add?mode=confirm&amp;url=https%3A%2F%2Ftablayers.liquid-block.com%2Fblog%2Fchrome-clear-browsing-data-what-stays.html&amp;title=%E5%B9%B4%E6%9C%AB%E3%81%AB%20Chrome%20%E3%81%AE%E9%96%B2%E8%A6%A7%E3%83%87%E3%83%BC%E3%82%BF%E3%82%92%E5%89%8A%E9%99%A4%E3%81%99%E3%82%8B%E5%89%8D%E3%81%AB%20%E2%80%94%20%E6%B6%88%E3%81%88%E3%82%8B%E3%82%82%E3%81%AE%E3%83%BB%E6%B6%88%E3%81%88%E3%81%AA%E3%81%84%E3%82%82%E3%81%AE" target="_blank" rel="noopener" aria-label="はてなブックマークに追加"><span class="bshare-mark">B!</span><span class="bshare-label">ブックマーク</span></a><button type="button" class="bshare-btn bshare-copy" data-url="https://tablayers.liquid-block.com/blog/chrome-clear-browsing-data-what-stays.html" aria-label="リンクをコピー"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg><span class="bshare-label">リンクをコピー</span></button><button type="button" class="bshare-btn bshare-native" data-url="https://tablayers.liquid-block.com/blog/chrome-clear-browsing-data-what-stays.html" data-title="年末に Chrome の閲覧データを削除する前に — 消えるもの・消えないもの" aria-label="その他のアプリで共有" hidden><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg><span class="bshare-label">共有</span></button></div></div>
+    <div class="blog-video"><p class="blog-video-title">▶ 実際の操作を動画で見る</p><button type="button" class="blog-video-play" data-yt="YeEdM_l6fMk" aria-label="操作イメージの動画を再生"><img src="https://i.ytimg.com/vi/YeEdM_l6fMk/hqdefault.jpg" alt="LB TAB Layers 操作イメージ映像" loading="lazy" width="480" height="360"><span class="blog-video-btn" aria-hidden="true"></span></button><p class="blog-video-note">サイドバーで、ブックマークとタブをいっしょに管理する様子です。</p></div>
+    <div class="blog-cta-box"><h3>大掃除で消えない場所に、年明けのタブを。</h3><p>開いているタブを仕事ごとのグループに保存。保存先は Chrome のブックマーク。年明けは ▶ でまとめて開く。30 日間はすべての機能を無料で · カードの登録は要りません</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=chrome-clear-browsing-data-what-stays" class="btn">Chrome に無料で追加 →</a></div>
+    <div class="blog-callout blog-author-box"><p><strong>この記事を書いた人：蔡本 英賛</strong>（株式会社リキッドブロック 代表取締役）</p><p>映像制作に携わって24年。2012年に神戸で株式会社リキッドブロックを設立し、CM や企業の映像、展示会・ミュージアム、大阪・関西万博の展示映像、プロジェクションマッピングなどの CG・VFX・モーショングラフィックスを手がけています（パナソニック、小林製薬、大和ハウス工業など）。バンタンゲームアカデミー（以前）と神戸・甲陽デザイン&amp;テクノロジー専門学校（神戸テック・現在）で After Effects のコンポジットと映像概論を教えています。カンヌ国際映画祭のショートフィルムコーナーと提携する国際短編映画コンペ The 48 Hour Film Project（大阪大会）でビジュアルエフェクト部門を2回受賞、兵庫県展グラフィック部門で三席・入賞。このブログは、毎日の仕事で実際にしているやり方をもとに書いています。</p><p><a href="../about.html#author">運営者情報</a> ・ <a href="https://www.liquid-block.com/works?utm_source=tablayers&amp;utm_medium=referral&amp;utm_campaign=author_box" target="_blank" rel="noopener">映像の制作実績（リキッドブロック）</a></p></div>
+
+    <div class="blog-related"><h3>関連記事</h3><a href="chrome-memory-saving.html">Chrome メモリ節約テクニック7選 <span>→</span></a><a href="save-tabs-to-folder.html">Chromeで開いているタブをフォルダに保存する方法 <span>→</span></a><a href="desktop-downloads-cleanup.html">デスクトップとダウンロードフォルダが散らかる人へ <span>→</span></a><a href="chrome-extension-safety.html">Chrome拡張機能の安全性 <span>→</span></a><a href="chrome-pinned-tab-guide.html">Chrome のタブを固定する方法 <span>→</span></a><a href="chrome-changes.html">Chrome の変更まとめ <span>→</span></a></div>
+
+    <div class="blog-related">
+      <h3>🔗  参考リンク</h3>
+      <a href="https://support.google.com/chrome/answer/2392709?hl=ja" target="_blank" rel="noopener">閲覧履歴データを削除する — Google Chrome ヘルプ</a>
+      <a href="https://support.google.com/chrome/answer/95589?hl=ja" target="_blank" rel="noopener">閲覧履歴を確認、削除する — Google Chrome ヘルプ</a>
+    </div>
+    <form class="blog-search-mini" action="./" method="get" role="search"><label for="blog-search-mini-q" class="blog-search-mini-label">🔍 ブログ内を検索</label><div class="blog-search-mini-row"><input id="blog-search-mini-q" type="search" name="q" placeholder="例：スクショ、ブックマーク 重複、RSS" autocomplete="off"><button type="submit">検索</button></div></form>
+  </article>
+
+  <footer id="site-footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><img src="../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>映像・モーショングラフィックス制作<br>神戸を拠点に全国対応</p></div><div class="footer-links"><h4>Products</h4><a href="https://www.liquid-block.com/video-pool">Video Pool</a><a href="https://tablayers.liquid-block.com/">LB TAB Layers</a><a href="https://gijimemorec.liquid-block.com/">議事メモレック</a><a href="https://aipromptbar.liquid-block.com/">LB AI Prompt side bar</a></div><div class="footer-links"><h4>Company</h4><a href="https://tablayers.liquid-block.com/about.html">会社概要</a><a href="../privacy-policy.html">プライバシーポリシー</a><a href="../terms.html">利用規約</a><a href="../tokushoho.html">特定商取引法に基づく表記</a><a href="mailto:info@liquid-block.com">お問い合わせ</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X（@LBTabLayers）</a></div></div><div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div></div></footer>
+  <script src="../script.js"></script>
+  <script src="blog-ui.js" defer></script>
+<!-- store-cta:sticky --><div id="lbt-sticky-cta" style="display:none;position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:60;align-items:center;gap:14px;background:#2b2f36;color:#fff;border-radius:999px;padding:10px 12px 10px 22px;box-shadow:0 10px 30px rgba(0,0,0,.22);font-size:.95rem;max-width:calc(100% - 32px);"><span style="font-weight:700;white-space:nowrap;">タブとブックマークを、仕事ごとの棚に。無料で使えます。</span><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=chrome-clear-browsing-data-what-stays&amp;utm_content=sticky" style="background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:.45rem 1rem;white-space:nowrap;">Chrome に無料で追加</a><button type="button" aria-label="閉じる" style="background:none;border:none;color:#fff;opacity:.7;font-size:1.2rem;cursor:pointer;padding:0 6px;">✕</button></div><script>(function(){var b=document.getElementById('lbt-sticky-cta');if(!b)return;var k='lbtStickyCtaClosed';try{if(sessionStorage.getItem(k))return;}catch(e){}if(!matchMedia('(min-width: 900px)').matches)return;var shown=false;function f(){var h=document.documentElement.scrollHeight-innerHeight;if(!shown&&h>0&&scrollY/h>0.33){shown=true;b.style.display="flex";removeEventListener('scroll',f);}}addEventListener('scroll',f,{passive:true});f();b.querySelector('button').addEventListener('click',function(){b.style.display='none';try{sessionStorage.setItem(k,'1');}catch(e){}});})();</script><!-- /store-cta:sticky -->
+<!-- store-cta:mobile --><div id="lbt-mobile-cta" style="display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:#2b2f36;color:#fff;border-radius:14px;padding:12px 40px 12px 14px;box-shadow:0 10px 30px rgba(0,0,0,.22);font-size:.9rem;line-height:1.5;"><strong style="display:block;">パソコンの Chrome に追加できます</strong><span style="display:block;margin:.2rem 0 .5rem;font-size:.85em;opacity:.85;">ストアのページで追加のボタンを押すと、同じ Google アカウントでログインしているパソコンの Chrome に入ります（同期がオンのとき）。</span><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=chrome-clear-browsing-data-what-stays&amp;utm_content=mobile" style="display:inline-block;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;border-radius:999px;padding:.4rem 1rem;">ストアで追加する</a><button type="button" aria-label="閉じる" style="position:absolute;top:6px;right:6px;background:none;border:none;color:#fff;opacity:.7;font-size:1.2rem;cursor:pointer;padding:4px 8px;">✕</button></div><script>(function(){var b=document.getElementById('lbt-mobile-cta');if(!b)return;var u=navigator.userAgent;var chrome=/CriOS\//.test(u)||(/Android/.test(u)&&/Chrome\/[\d.]+ Mobile/.test(u));if(!chrome||/SamsungBrowser|Edg|OPR|YaBrowser|; wv\)/.test(u))return;var k='lbtMobileCtaClosed';try{if(sessionStorage.getItem(k))return;}catch(e){}var shown=false;function f(){var h=document.documentElement.scrollHeight-innerHeight;if(!shown&&h>0&&scrollY/h>0.33){shown=true;b.style.display='block';removeEventListener('scroll',f);}}addEventListener('scroll',f,{passive:true});f();b.querySelector('button').addEventListener('click',function(){b.style.display='none';try{sessionStorage.setItem(k,'1');}catch(e){}});})();</script><!-- /store-cta:mobile -->
+</body>
+</html>
