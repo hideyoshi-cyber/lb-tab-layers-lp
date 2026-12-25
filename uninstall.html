@@ -20,6 +20,10 @@
   label.opt { display:flex; align-items:center; gap:10px; padding:11px 12px; border:1px solid var(--line); border-radius:10px; margin-bottom:8px; cursor:pointer; }
   label.opt:hover { border-color:#c9c3be; }
   label.opt input { accent-color:var(--accent); width:18px; height:18px; }
+  .tool { display:none; margin:-2px 0 10px 40px; }
+  .tool.on { display:block; }
+  .tool label { display:block; font-size:14px; color:var(--sub); margin-bottom:4px; }
+  .tool input { width:100%; border:1px solid var(--line); border-radius:10px; padding:9px 12px; font:inherit; }
   textarea { width:100%; min-height:96px; border:1px solid var(--line); border-radius:10px; padding:10px 12px; font:inherit; resize:vertical; margin-top:4px; }
   .q2 { margin:20px 0 4px; font-weight:700; }
   .q2 small { font-weight:400; color:var(--sub); }
@@ -83,6 +87,10 @@
     send: 'Send', note: "We don't ask for your name or email. We only receive your answer, your comment, the extension version and how many days you used it.",
     thanks1: 'Thank you.', thanks2: 'We read every response.'
   };
+  // 2026-12-25：「他のツールで足りた」を選んだ人にだけ、どのツールかを聞く（任意）。答えは「よければ理由を」の欄の頭に「（他のツール：〇〇）」と付けて送る（フォームの質問は増やさない）
+  var OTHER_TOOL = '他のツールで足りた';
+  var TOOL_JA = { q: 'どのツールですか？（任意）', ph: '例：Chrome のタブグループ、OneTab など' };
+  var TOOL_EN = { q: 'Which tool? (optional)', ph: 'e.g. Chrome tab groups, OneTab' };
 
   var p = new URLSearchParams(location.search);
   var lang = (p.get('lang') || navigator.language || 'ja').toLowerCase();
@@ -101,6 +109,13 @@
     i.addEventListener('change', function () { document.getElementById('send').disabled = !document.querySelector('input[name=reason]:checked'); });
     l.appendChild(i); l.appendChild(document.createTextNode(isJa ? r.v : r.en));
     box.appendChild(l);
+    if (r.v === OTHER_TOOL) {
+      var t = document.createElement('div'); t.className = 'tool';
+      var tl = document.createElement('label'); tl.htmlFor = 'tool'; tl.textContent = (isJa ? TOOL_JA : TOOL_EN).q;
+      var ti = document.createElement('input'); ti.type = 'text'; ti.id = 'tool'; ti.maxLength = 80; ti.placeholder = (isJa ? TOOL_JA : TOOL_EN).ph;
+      t.appendChild(tl); t.appendChild(ti); box.appendChild(t);
+      i.addEventListener('change', function () { t.className = i.checked ? 'tool on' : 'tool'; if (i.checked) ti.focus(); });
+    }
   });
 
   // 版・使った日数・言語を1つの欄にまとめる（例：2.13.2 / 3日 / ja）
@@ -116,9 +131,10 @@
     if (!FORM_ACTION || !ENTRY.reason) { done(); return; }
     var body = new URLSearchParams();
     // 「その他」は、フォームの選択肢に無い（無い言葉を送ると、回答がまるごと捨てられる）。理由の欄には送らず、書いた文の頭に印を付ける
-    var other = false;
-    [].forEach.call(picked, function (x) { if (x.value === 'その他') other = true; else body.append(ENTRY.reason, x.value); });
-    if (ENTRY.comment) body.append(ENTRY.comment, ((other ? '（その他）' : '') + document.getElementById('comment').value).slice(0, 1000));
+    var other = false, otherTool = false;
+    [].forEach.call(picked, function (x) { if (x.value === OTHER_TOOL) otherTool = true; if (x.value === 'その他') other = true; else body.append(ENTRY.reason, x.value); });
+    var tool = otherTool ? document.getElementById('tool').value.replace(/\s+/g, ' ').trim().slice(0, 80) : '';
+    if (ENTRY.comment) body.append(ENTRY.comment, ((other ? '（その他）' : '') + (tool ? '（他のツール：' + tool + '）' : '') + document.getElementById('comment').value).slice(0, 1000));
     if (ENTRY.version) body.append(ENTRY.version, meta);
     // Google フォームは別のサイトなので、答えは読めない（no-cors）。送ったらお礼を出す。
     fetch(FORM_ACTION, { method: 'POST', mode: 'no-cors', body: body }).then(done, done);
