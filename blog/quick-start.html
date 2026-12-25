@@ -255,6 +255,19 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
 /* スマホの幅で、Alt+T の行が左右で切れる言語があった（ドイツ語など・前からあった）。折り返せるようにする */
 @media (max-width:760px){.hero p .nw{white-space:normal}}
 </style>
+<style>
+/* qs-phone-fix 2026-12-25 */
+/* 見出し：字の大きさが画面の幅に比例するので、長い行は 900px 以下のどの幅でも左右が切れていた。折り返せるようにする */
+@media (max-width:900px){.scene h2,.more h2,.final h2{white-space:normal}}
+/* 説明の行：日本語のほかは、スマホの幅で折り返す（日本語は、行の切れ目を手で決めてあるのでそのまま） */
+@media (max-width:600px){html:not([lang="ja"]) .scene .nw,html:not([lang="ja"]) .more .nw,html:not([lang="ja"]) .final .nw{white-space:normal}
+/* 下の本文のボタン：文字が長い言語で、ページ全体が横に広がっていた */
+#qs-detail .blog-cta-box .btn{white-space:normal;max-width:100%;box-sizing:border-box}
+/* 「ほかの機能」のカードの題名：長い言語で、カードごと横に広がっていた */
+.card b{white-space:normal}
+/* 日本語の説明の行：小さいスマホで字を少し小さくする決まり（.lead の 4.4vw）が、別の決まりに負けて効いていなかった */
+html[lang="ja"] .scene .lead{font-size:min(17px,4.4vw)}}
+</style>
 </head>
 <body>
 <header id="site-header"><nav class="nav-container"><a href="https://tablayers.liquid-block.com/" class="logo" aria-label="LB TAB Layers Home"><img src="../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a><div class="nav-links"><a href="../features.html">機能紹介</a><a href="../blog/quick-start.html">はじめかた</a><a href="../blog/">Blog</a></div><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=blog&amp;utm_campaign=nav" class="nav-cta">無料で始める</a></nav></header>
@@ -309,7 +322,7 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
 <section style="--len:340vh;--glow:#b8f0d5;--eye:#1E9E63" class="scene"><div class="pin">
   <div class="eyebrow rise">考え方</div>
   <h2>タブは「今」。<br>ブックマークは「今後」。</h2>
-  <p class="lead rise d1"><span class="nw">上では読めないタブも、ここなら名前で選べる。</span><br><span class="nw">いくつか選んで、ブックマークへ。</span><br><span class="nw">そのまま閉じて、上はすっきり。</span></p>
+  <p class="lead rise d1"><span class="nw">上では読めないタブも、</span><span class="nw">ここなら名前で選べる。</span><br><span class="nw">いくつか選んで、ブックマークへ。</span><br><span class="nw">そのまま閉じて、上はすっきり。</span></p>
   <div class="shot"><video src="qs-new/s03-bookmarks.mp4" poster="qs-new/s03-bookmarks.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
