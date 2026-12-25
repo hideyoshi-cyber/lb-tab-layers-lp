@@ -236,6 +236,21 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
 @media (max-height:740px) and (min-width:761px){.hero{padding-top:28px;padding-bottom:20px}.hero p{margin-top:14px}.alt3{margin-top:14px}.alt3 li{padding:11px 12px 10px}.hero .alt3-msg{margin-top:12px}.hero .hint{margin-top:12px}}
 @media (prefers-reduced-motion:reduce){.mw i{animation:none}.mw.out i{transform:translateX(100%)}}
 </style>
+<style>
+/* 2026-12-25：はじめは 3 つだけ見せる。ほかの機能は、ボタンで開く */
+.hero .keep,.final .keep{display:block;width:fit-content;max-width:min(92vw,40em);margin:18px auto 0;padding:10px 22px;border-radius:14px;background:#E9F8F0;color:#14673F;font-size:15px;font-weight:500;line-height:1.6}
+.hero .keep b{font-weight:700}
+.final .keep{margin-top:20px;font-size:clamp(16px,1.4vw,20px);font-weight:700;padding:11px 26px}
+.more-open{text-align:center;padding:8vh 24px 10vh;background:#fff}
+.more-open button{font:inherit;font-size:18px;font-weight:700;color:#1d1d1f;background:#fff;border:2px solid #C9CDDA;border-radius:999px;padding:14px 34px;cursor:pointer}
+.more-open button:hover{border-color:#4A60D1;color:#4A60D1}
+.more-open button:focus-visible{outline:3px solid #4A60D1;outline-offset:3px}
+#qs-more[hidden]{display:none}
+@media (max-height:740px) and (min-width:761px){.hero .keep{margin-top:8px;padding:5px 18px;font-size:13.5px;line-height:1.5}}
+@media (max-width:760px){.hero .keep,.final .keep{font-size:14px;padding:9px 16px}}
+/* スマホの幅で、Alt+T の行が左右で切れる言語があった（ドイツ語など・前からあった）。折り返せるようにする */
+@media (max-width:760px){.hero p .nw{white-space:normal}}
+</style>
 </head>
 <body>
 <header id="site-header">
@@ -259,10 +274,11 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
   <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span> से दिखाएँ। और छिपाएँ।</span><br><span class="nw small">Mac पर: <span class="key">Option</span>+<span class="key">T</span></span></p>
   <ol class="alt3 rise d2"><li><span class="st">1</span><span class="mw"><i></i></span><b>दबाएँ, साइड में दिखेगा</b></li><li><span class="st">2</span><span class="mw out"><i></i></span><b>फिर दबाएँ, छिप जाएगा</b></li><li><span class="st">3</span><span class="mw"><i></i></span><b>फिर दबाएँ, वापस आएगा</b></li></ol>
   <p class="alt3-msg rise d3" role="status" data-m0="अभी आज़माएँ। जगह घेरे, तो जब चाहें छिपा दें।" data-m1="यह खुल गया। छिपाने के लिए फिर दबाएँ।" data-m2="छिप गया, और सब कुछ सुरक्षित है। वापस लाने के लिए फिर दबाएँ।" data-m3="सब तैयार है। पूरा पेज देखना हो, तो इसे छिपा दें।">अभी आज़माएँ। जगह घेरे, तो जब चाहें छिपा दें।</p>
+  <p class="keep rise d3"><b>पहले 30 दिन सभी सुविधाएँ मुफ़्त हैं।</b><br>30 दिन बाद भी आप मुफ़्त संस्करण इस्तेमाल करते रह सकते हैं।</p>
   <div class="hint rise d3">नीचे स्क्रॉल करें — बस एक मिनट ↓</div>
 </section>
 
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#b9c6ff;--eye:#4A60D1"><div class="pin">
   <div class="eyebrow rise">टैब</div>
   <h2>हर खुला टैब,<br>यहीं पर।</h2>
   <p class="lead rise d1"><span class="nw">भीड़ भरी टैब पट्टी से</span><br><span class="nw">कहीं आसानी से मिलता है।</span><br><span class="nw">क्लिक करें, उसी टैब पर पहुँचें।</span></p>
@@ -270,95 +286,106 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
   <div class="shot"><video src="qs-new/s01-tabs.mp4" poster="qs-new/s01-tabs.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#ffd3a8;--eye:#E07A1F"><div class="pin">
   <div class="eyebrow rise">बुकमार्क</div>
   <h2>आपके बुकमार्क,<br>जैसे के तैसे साथ।</h2>
   <p class="lead rise d1"><span class="nw">बस क्लिक करें</span><br><span class="nw">"अपने बुकमार्क से शुरू करें"।</span><br><span class="nw">आपके मूल बुकमार्क वैसे ही रहते हैं।</span></p>
   <div class="shot"><video src="qs-new/s02-import.mp4" poster="qs-new/s02-import.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section style="--len:340vh" class="scene"><div class="pin">
-  <div class="eyebrow rise">सोच</div>
-  <h2>टैब यानी "अभी"।<br>बुकमार्क यानी "बाद में"।</h2>
-  <p class="lead rise d1"><span class="nw">ऊपर नाम नहीं दिखते? यहाँ नाम से चुनें।</span><br><span class="nw">कुछ चुनें और बुकमार्क में रखें।</span><br><span class="nw">उन्हें बंद करें, टैब पट्टी साफ़।</span></p>
-  <div class="shot"><video src="qs-new/s03-bookmarks.mp4" poster="qs-new/s03-bookmarks.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
-</div></section>
-
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#ffc2cf;--eye:#E5484D"><div class="pin">
   <div class="eyebrow rise">सेव</div>
   <h2>एक क्लिक में सेव।<br>और वह बुकमार्क बन गया।</h2>
   <p class="lead rise d1"><span class="nw">हर काम का अपना ग्रुप।</span><br><span class="nw">बंद करने या रीस्टार्ट के बाद भी रहता है।</span></p>
   <div class="shot"><video src="qs-new/s04-save.mp4" poster="qs-new/s04-save.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene"><div class="pin">
+<section class="final">
+  <h2>अब अपने मौजूदा टैब को<br>एक बुकमार्क के रूप में<br><span class="grad">सेव करके देखें।</span></h2>
+  <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span> →</span> <span class="nw">सबसे नीचे "मौजूदा टैब जोड़ें"</span></p>
+  <p class="free rise d3"><span class="nw">इंस्टॉल के बाद 30 दिन तक,</span><br><span class="nw">सभी फ़ीचर मुफ़्त।</span><br><span class="nw">कार्ड की ज़रूरत नहीं।</span></p>
+  <p class="keep rise d3">30 दिन बाद भी आप मुफ़्त संस्करण इस्तेमाल करते रह सकते हैं।</p>
+  <a class="rise d3" href="#qs-detail">पूरी गाइड पढ़ें ›</a>
+</section>
+
+<div class="more-open"><button type="button" aria-expanded="false" aria-controls="qs-more">और फ़ीचर ↓</button></div>
+
+<div id="qs-more" hidden>
+<section style="--len:340vh;--glow:#b8f0d5;--eye:#1E9E63" class="scene"><div class="pin">
+  <div class="eyebrow rise">सोच</div>
+  <h2>टैब यानी "अभी"।<br>बुकमार्क यानी "बाद में"।</h2>
+  <p class="lead rise d1"><span class="nw">ऊपर नाम नहीं दिखते? यहाँ नाम से चुनें।</span><br><span class="nw">कुछ चुनें और बुकमार्क में रखें।</span><br><span class="nw">उन्हें बंद करें, टैब पट्टी साफ़।</span></p>
+  <div class="shot"><video src="qs-new/s03-bookmarks.mp4" poster="qs-new/s03-bookmarks.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section class="scene" style="--glow:#d7c2ff;--eye:#7C4DFF"><div class="pin">
   <div class="eyebrow rise">खोलें और बंद करें</div>
   <h2>▶ से सब एक साथ खुलें।<br>■ से सब एक साथ बंद।</h2>
   <p class="lead rise d1"><span class="nw">सुबह के 10 टैब, या प्रोजेक्ट की सारी फ़ाइलें।</span><br><span class="nw">बंद होकर भी सेव रहते हैं।</span></p>
-  <div class="shot"><video src="qs-new/s05-openclose.mp4" poster="qs-new/s05-openclose.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s05-openclose.mp4" poster="qs-new/s05-openclose.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#a9e8ff;--eye:#0E8FC2"><div class="pin">
   <div class="eyebrow rise">पिन बार</div>
   <h2>रोज़ की साइटें,<br>हाथ की पहुँच में।</h2>
   <p class="lead rise d1"><span class="nw">राइट-क्लिक करके पिन बार में।</span><br><span class="nw">क्लिक करें तो खुले — खुला हो तो उसी पर जाएँ।</span><br><span class="nw">यहीं घड़ी और टाइमर भी।</span></p>
-  <div class="shot"><video src="qs-new/s05b-pinbar.mp4" poster="qs-new/s05b-pinbar.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s05b-pinbar.mp4" poster="qs-new/s05b-pinbar.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#ffe59a;--eye:#C28A00"><div class="pin">
   <div class="eyebrow rise">व्यवस्था</div>
   <h2>अपने तरीके से सजाएँ।</h2>
   <p class="lead rise d1"><span class="nw">प्रोजेक्ट के हिसाब से, दिन के हिसाब से, रिसर्च के लिए।</span><br><span class="nw">फ़ोल्डर के अंदर फ़ोल्डर भी।</span></p>
-  <div class="shot"><video src="qs-new/s06-folders.mp4" poster="qs-new/s06-folders.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s06-folders.mp4" poster="qs-new/s06-folders.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section style="--len:340vh" class="scene"><div class="pin">
+<section style="--len:340vh;--glow:#c4f1f9;--eye:#0B8A9E" class="scene"><div class="pin">
   <div class="eyebrow rise">एक साथ</div>
   <h2>कई चुनें,<br>एक बार में समेटें।</h2>
   <p class="lead rise d1"><span class="nw">सबको दूसरी जगह ले जाएँ।</span><br><span class="nw">फ़ोल्डर के अंदर क्रम बदलें।</span><br><span class="nw">पूरे फ़ोल्डर को दूसरे में रखें।</span></p>
-  <div class="shot"><video src="qs-new/s07-select.mp4" poster="qs-new/s07-select.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s07-select.mp4" poster="qs-new/s07-select.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:300vh"><div class="pin">
+<section class="scene" style="--len:300vh;--glow:#ffd6e8;--eye:#C2185B"><div class="pin">
   <div class="eyebrow rise">☆ से प्रबंधन</div>
   <h2>ज़रूरी चीज़ों पर ☆।<br>और तुरंत सामने।</h2>
   <p class="lead rise d1"><span class="nw">टैब और ग्रुप दोनों पर ☆ लगाएँ।</span><br><span class="nw">फ़िल्टर करें, सिर्फ़ ज़रूरी बचे।</span></p>
-  <div class="shot"><video src="qs-new/s07a-star.mp4" poster="qs-new/s07a-star.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s07a-star.mp4" poster="qs-new/s07a-star.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#d4f5c4;--eye:#3B8F1E"><div class="pin">
   <div class="eyebrow rise">स्टेप टास्क</div>
   <h2>काम को चरणों में बाँटें।<br>सीधे कैलेंडर में भी।</h2>
   <p class="lead rise d1"><span class="nw">टेम्पलेट चुनें, चरण तैयार।</span><br><span class="nw">होते ही चेक करें।</span><br><span class="nw">Google Calendar में भी, एक बटन से।</span></p>
-  <div class="shot"><video src="../en/blog/qs-new/s07b-steps.mp4" poster="../en/blog/qs-new/s07b-steps.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="../en/blog/qs-new/s07b-steps.mp4" poster="../en/blog/qs-new/s07b-steps.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#ffe2c4;--eye:#D35400"><div class="pin">
   <div class="eyebrow rise">नोट्स</div>
   <h2>अपना प्रॉम्प्ट<br>बगल वाले AI को दें।</h2>
   <p class="lead rise d1"><span class="nw">पेज के बगल में नोट लिखें।</span><br><span class="nw">"दें" दबाएँ,</span><br><span class="nw">और वह सीधे Gemini के इनपुट में।</span></p>
-  <div class="shot"><video src="../en/blog/qs-new/s07c-memo.mp4" poster="../en/blog/qs-new/s07c-memo.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="../en/blog/qs-new/s07c-memo.mp4" poster="../en/blog/qs-new/s07c-memo.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#fff0b3;--eye:#B7791F"><div class="pin">
   <div class="eyebrow rise">NotebookLM</div>
   <h2>मिले हुए पेज और वीडियो,<br>सब NotebookLM में।</h2>
   <p class="lead rise d1"><span class="nw">साइटें और YouTube वीडियो चुनें,</span><br><span class="nw">और नोटबुक में भेजें।</span></p>
-  <div class="shot"><video src="../en/blog/qs-new/s07d-nlm.mp4" poster="../en/blog/qs-new/s07d-nlm.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="../en/blog/qs-new/s07d-nlm.mp4" poster="../en/blog/qs-new/s07d-nlm.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene dark"><div class="pin">
+<section class="scene dark" style="--glow:initial;--eye:initial"><div class="pin">
   <div class="eyebrow rise">और भी</div>
   <h2>पेज की इमेज इकट्ठा करें,<br><span class="grad">PowerPoint में कतार से।</span></h2>
   <p class="lead rise d1"><span class="nw">पेज से इमेज इकट्ठा करें,</span><br><span class="nw">और तुरंत एक्सपोर्ट करें।</span><br><span class="nw">प्रेज़ेंटेशन की तैयारी, सेकंडों में।</span></p>
-  <div class="shot"><video src="qs-new/s08-images-pptx.mp4" poster="qs-new/s08-images-pptx.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s08-images-pptx.mp4" poster="qs-new/s08-images-pptx.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene dark" style="--len:380vh"><div class="pin">
+<section class="scene dark" style="--len:380vh;--glow:initial;--eye:initial"><div class="pin">
   <div class="eyebrow rise">और भी</div>
   <h2>रोकें, लिखें, Enter।<br><span class="grad">रिव्यू नोट्स जमा होते जाते हैं।</span></h2>
   <p class="lead rise d1"><span class="nw">रुके हुए फ़्रेम पर एक टिप्पणी।</span><br><span class="nw">पिन और बॉक्स से निशान लगाएँ।</span><br><span class="nw">आख़िर में PowerPoint रिव्यू शीट।</span></p>
-  <div class="shot"><video src="qs-new/s09-review.mp4" poster="qs-new/s09-review.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s09-review.mp4" poster="qs-new/s09-review.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
   
 </div></section>
 
@@ -376,13 +403,7 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
   </div>
   <div class="road rise d1"><p><span class="nw">Chrome का साथी बनने के लिए बना,</span><br><span class="nw">डेवलपमेंट आगे भी जारी है।</span></p><p class="road-big"><span class="nw">ढूँढने में कम समय,</span><br><span class="nw"><span class="grad">सोचने में ज़्यादा!</span></span></p></div>
 </section>
-
-<section class="final">
-  <h2>अब अपने मौजूदा टैब को<br>एक बुकमार्क के रूप में<br><span class="grad">सेव करके देखें।</span></h2>
-  <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span> →</span> <span class="nw">सबसे नीचे "मौजूदा टैब जोड़ें"</span></p>
-  <p class="free rise d3"><span class="nw">इंस्टॉल के बाद 30 दिन तक,</span><br><span class="nw">सभी फ़ीचर मुफ़्त।</span><br><span class="nw">कार्ड की ज़रूरत नहीं।</span></p>
-  <a class="rise d3" href="#qs-detail">पूरी गाइड पढ़ें ›</a>
-</section>
+</div>
 
 <div id="qs-detail"><p class="detail-lead">नीचे: पूरी गाइड टेक्स्ट में</p>
 
@@ -578,7 +599,7 @@ function seek(now) {
   });
   requestAnimationFrame(seek);
 }
-const unlock = () => { scenes.forEach(o => { if (o.v) { const p = o.v.play(); if (p) p.then(() => o.v.pause()).catch(() => {}); } }); removeEventListener('touchstart', unlock); };
+const unlock = () => { scenes.forEach(o => { if (o.v && o.sc.getClientRects().length) { const p = o.v.play(); if (p) p.then(() => o.v.pause()).catch(() => {}); } }); removeEventListener('touchstart', unlock); };
 addEventListener('touchstart', unlock, { passive: true });
 addEventListener('scroll', tick, { passive: true });
 addEventListener('resize', tick); tick(); seek();
@@ -593,8 +614,8 @@ addEventListener('resize', tick); tick(); seek();
   const links = secs.map(s => { const a = document.createElement('a'); a.href = '#'; const c = getComputedStyle(s).getPropertyValue('--eye').trim(); if (c) a.style.setProperty('--c', c); const sp = document.createElement('span'); sp.textContent = label(s); a.appendChild(sp);
     a.addEventListener('click', e => { e.preventDefault(); const top = s.getBoundingClientRect().top + scrollY + (s.classList.contains('scene') ? innerHeight * .2 : 0); scrollTo({ top, behavior: 'smooth' }); }); nav.appendChild(a); return a; });
   const cnt = document.createElement('div'); cnt.className = 'cnt'; nav.appendChild(cnt);
-  const upd = () => { const y = scrollY + innerHeight * .5; let cur = 0; secs.forEach((s, i) => { if (s.getBoundingClientRect().top + scrollY <= y) cur = i; });
-    links.forEach((a, i) => { a.classList.toggle('on', i === cur); a.classList.toggle('done', i < cur); }); cnt.textContent = (cur + 1) + ' / ' + secs.length;
+  const upd = () => { const y = scrollY + innerHeight * .5; let cur = 0; const seen = secs.map(s => s.getClientRects().length > 0); secs.forEach((s, i) => { if (seen[i] && s.getBoundingClientRect().top + scrollY <= y) cur = i; links[i].style.display = seen[i] ? '' : 'none'; });
+    links.forEach((a, i) => { a.classList.toggle('on', i === cur); a.classList.toggle('done', i < cur); }); cnt.textContent = (cur + 1) + ' / ' + seen.filter(Boolean).length;
     document.body.classList.toggle('dark-now', secs[cur].classList.contains('dark')); };
   addEventListener('scroll', upd, { passive: true }); upd();
   // 動画だけを再生（大きく・最初から・音なし・操作バーつき）
@@ -628,6 +649,22 @@ addEventListener('resize', tick); tick(); seek();
   };
   addEventListener('resize', () => { clearTimeout(t); t = setTimeout(check, 260); });
   draw();
+})();
+</script>
+<script>
+// 2026-12-25：「ほかの機能」を押したら、残りの場面を出して、そこへ進む
+(() => {
+  const b = document.querySelector('.more-open button'), m = document.getElementById('qs-more');
+  if (!b || !m) return;
+  b.addEventListener('click', () => {
+    m.hidden = false; b.setAttribute('aria-expanded', 'true'); b.parentElement.hidden = true;
+    const touch = matchMedia('(pointer: coarse)').matches;   // スマホは、押した手ごたえの中で一度再生しないと、こまを送れない
+    m.querySelectorAll('video').forEach(v => { v.preload = 'auto'; v.load(); if (touch) { const p = v.play(); if (p) p.then(() => v.pause()).catch(() => {}); } });
+    dispatchEvent(new Event('resize')); dispatchEvent(new Event('scroll'));
+    const s = m.querySelector('.scene'); s.tabIndex = -1; s.focus({ preventScroll: true });
+    scrollTo({ top: s.getBoundingClientRect().top + scrollY + innerHeight * .2, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    try { gtag('event', 'qs_more_open'); } catch (e) {}
+  });
 })();
 </script>
 </body>

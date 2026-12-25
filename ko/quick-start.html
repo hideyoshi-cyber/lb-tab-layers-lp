@@ -236,6 +236,21 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
 @media (max-height:740px) and (min-width:761px){.hero{padding-top:28px;padding-bottom:20px}.hero p{margin-top:14px}.alt3{margin-top:14px}.alt3 li{padding:11px 12px 10px}.hero .alt3-msg{margin-top:12px}.hero .hint{margin-top:12px}}
 @media (prefers-reduced-motion:reduce){.mw i{animation:none}.mw.out i{transform:translateX(100%)}}
 </style>
+<style>
+/* 2026-12-25：はじめは 3 つだけ見せる。ほかの機能は、ボタンで開く */
+.hero .keep,.final .keep{display:block;width:fit-content;max-width:min(92vw,40em);margin:18px auto 0;padding:10px 22px;border-radius:14px;background:#E9F8F0;color:#14673F;font-size:15px;font-weight:500;line-height:1.6}
+.hero .keep b{font-weight:700}
+.final .keep{margin-top:20px;font-size:clamp(16px,1.4vw,20px);font-weight:700;padding:11px 26px}
+.more-open{text-align:center;padding:8vh 24px 10vh;background:#fff}
+.more-open button{font:inherit;font-size:18px;font-weight:700;color:#1d1d1f;background:#fff;border:2px solid #C9CDDA;border-radius:999px;padding:14px 34px;cursor:pointer}
+.more-open button:hover{border-color:#4A60D1;color:#4A60D1}
+.more-open button:focus-visible{outline:3px solid #4A60D1;outline-offset:3px}
+#qs-more[hidden]{display:none}
+@media (max-height:740px) and (min-width:761px){.hero .keep{margin-top:8px;padding:5px 18px;font-size:13.5px;line-height:1.5}}
+@media (max-width:760px){.hero .keep,.final .keep{font-size:14px;padding:9px 16px}}
+/* スマホの幅で、Alt+T の行が左右で切れる言語があった（ドイツ語など・前からあった）。折り返せるようにする */
+@media (max-width:760px){.hero p .nw{white-space:normal}}
+</style>
 </head>
 <body>
 <header id="site-header"><nav class="nav-container"><a href="https://tablayers.liquid-block.com/ko/" class="logo"><img src="../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a><div class="nav-links"><a href="features.html" class="active" style="color:var(--text); background:rgba(0,0,0,0.04)">기능 목록</a><a href="features.html">테마</a><a href="features.html">새 기능</a><a href="../en/">🌐 EN</a></div><a href="https://tablayers.liquid-block.com/ko/#cta-main" class="nav-cta">무료로 시작</a></nav></header>
@@ -250,10 +265,11 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
   <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span> 로 열고, 숨기고.</span><br><span class="nw small">Mac은 <span class="key">Option</span>+<span class="key">T</span></span></p>
   <ol class="alt3 rise d2"><li><span class="st">1</span><span class="mw"><i></i></span><b>누르면 옆에 열려요</b></li><li><span class="st">2</span><span class="mw out"><i></i></span><b>한 번 더, 숨겨져요</b></li><li><span class="st">3</span><span class="mw"><i></i></span><b>또 누르면 돌아와요</b></li></ol>
   <p class="alt3-msg rise d3" role="status" data-m0="지금 눌러 보세요. 거슬릴 때는 언제든 숨길 수 있어요." data-m1="열렸어요. 한 번 더 누르면 숨겨져요." data-m2="숨겨졌어요. 내용은 그대로 남아 있어요. 다시 누르면 돌아와요." data-m3="준비가 끝났어요. 페이지를 넓게 보고 싶을 때는 숨겨 두세요.">지금 눌러 보세요. 거슬릴 때는 언제든 숨길 수 있어요.</p>
+  <p class="keep rise d3"><b>설치 후 30일 동안은 모든 기능을 무료로 쓸 수 있어요.</b><br>30일이 지나도 무료 버전으로 계속 쓸 수 있어요.</p>
   <div class="hint rise d3">스크롤해서 1분만 보세요 ↓</div>
 </section>
 
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#b9c6ff;--eye:#4A60D1"><div class="pin">
   <div class="eyebrow rise">탭</div>
   <h2>열려 있는 탭이<br>전부 여기에.</h2>
   <p class="lead rise d1"><span class="nw">빽빽한 위쪽 탭보다</span><br><span class="nw">훨씬 찾기 쉽다.</span><br><span class="nw">누르면 그 탭으로.</span></p>
@@ -261,95 +277,106 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
   <div class="shot"><video src="qs-new/s01-tabs.mp4" poster="qs-new/s01-tabs.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#ffd3a8;--eye:#E07A1F"><div class="pin">
   <div class="eyebrow rise">북마크</div>
   <h2>지금까지의 북마크도<br>그대로.</h2>
   <p class="lead rise d1"><span class="nw">「지금의 북마크로 시작하기」를</span><br><span class="nw">누르기만 하면 돼요.</span><br><span class="nw">원래 북마크는 그대로 남아요.</span></p>
   <div class="shot"><video src="qs-new/s02-import.mp4" poster="qs-new/s02-import.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section style="--len:340vh" class="scene"><div class="pin">
-  <div class="eyebrow rise">생각</div>
-  <h2>탭은 '지금'.<br>북마크는 '나중'.</h2>
-  <p class="lead rise d1"><span class="nw">위에서 안 보이는 탭도 여기선 이름으로.</span><br><span class="nw">몇 개 골라서 북마크로.</span><br><span class="nw">그대로 닫으면 위쪽이 깔끔.</span></p>
-  <div class="shot"><video src="qs-new/s03-bookmarks.mp4" poster="qs-new/s03-bookmarks.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
-</div></section>
-
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#ffc2cf;--eye:#E5484D"><div class="pin">
   <div class="eyebrow rise">저장</div>
   <h2>클릭 한 번으로 저장.<br>그게 북마크가 된다.</h2>
   <p class="lead rise d1"><span class="nw">업무별 그룹으로.</span><br><span class="nw">닫아도, 재시작해도 사라지지 않아요.</span></p>
   <div class="shot"><video src="qs-new/s04-save.mp4" poster="qs-new/s04-save.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene"><div class="pin">
+<section class="final">
+  <h2>자, 지금 탭을<br>북마크에 하나<br><span class="grad">저장해 봅시다.</span></h2>
+  <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span> →</span> <span class="nw">맨 아래 「현재 탭 추가」</span></p>
+  <p class="free rise d3"><span class="nw">설치 후 30일 동안</span><br><span class="nw">모든 기능이 무료.</span><br><span class="nw">카드 등록은 필요 없어요.</span></p>
+  <p class="keep rise d3">30일이 지나도 무료 버전으로 계속 쓸 수 있어요.</p>
+  <a class="rise d3" href="#qs-detail">글로 자세히 읽기 ›</a>
+</section>
+
+<div class="more-open"><button type="button" aria-expanded="false" aria-controls="qs-more">다른 기능 ↓</button></div>
+
+<div id="qs-more" hidden>
+<section style="--len:340vh;--glow:#b8f0d5;--eye:#1E9E63" class="scene"><div class="pin">
+  <div class="eyebrow rise">생각</div>
+  <h2>탭은 '지금'.<br>북마크는 '나중'.</h2>
+  <p class="lead rise d1"><span class="nw">위에서 안 보이는 탭도 여기선 이름으로.</span><br><span class="nw">몇 개 골라서 북마크로.</span><br><span class="nw">그대로 닫으면 위쪽이 깔끔.</span></p>
+  <div class="shot"><video src="qs-new/s03-bookmarks.mp4" poster="qs-new/s03-bookmarks.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section class="scene" style="--glow:#d7c2ff;--eye:#7C4DFF"><div class="pin">
   <div class="eyebrow rise">열기·닫기</div>
   <h2>▶ 로 한꺼번에 열고,<br>■ 로 한꺼번에 닫는다.</h2>
   <p class="lead rise d1"><span class="nw">아침의 탭 10개도, 프로젝트 자료도.</span><br><span class="nw">닫아도 그대로 남아 있어요.</span></p>
-  <div class="shot"><video src="qs-new/s05-openclose.mp4" poster="qs-new/s05-openclose.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s05-openclose.mp4" poster="qs-new/s05-openclose.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#a9e8ff;--eye:#0E8FC2"><div class="pin">
   <div class="eyebrow rise">핀바</div>
   <h2>매일 쓰는 사이트는<br>손 닿는 곳에.</h2>
   <p class="lead rise d1"><span class="nw">우클릭으로 핀바에.</span><br><span class="nw">누르면 열리고, 열려 있으면 그 탭으로.</span><br><span class="nw">같은 곳에 시계와 타이머도.</span></p>
-  <div class="shot"><video src="qs-new/s05b-pinbar.mp4" poster="qs-new/s05b-pinbar.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s05b-pinbar.mp4" poster="qs-new/s05b-pinbar.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#ffe59a;--eye:#C28A00"><div class="pin">
   <div class="eyebrow rise">정리</div>
   <h2>나누는 방법은 자유.</h2>
   <p class="lead rise d1"><span class="nw">프로젝트별, 요일별, 리서치용.</span><br><span class="nw">폴더 안에 폴더도.</span></p>
-  <div class="shot"><video src="qs-new/s06-folders.mp4" poster="qs-new/s06-folders.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s06-folders.mp4" poster="qs-new/s06-folders.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section style="--len:340vh" class="scene"><div class="pin">
+<section style="--len:340vh;--glow:#c4f1f9;--eye:#0B8A9E" class="scene"><div class="pin">
   <div class="eyebrow rise">한꺼번에</div>
   <h2>여러 개 골라서<br>한 번에 정리.</h2>
   <p class="lead rise d1"><span class="nw">한꺼번에 다른 곳으로.</span><br><span class="nw">폴더 안에서 순서 바꾸기.</span><br><span class="nw">폴더째 중첩도.</span></p>
-  <div class="shot"><video src="qs-new/s07-select.mp4" poster="qs-new/s07-select.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s07-select.mp4" poster="qs-new/s07-select.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:300vh"><div class="pin">
+<section class="scene" style="--len:300vh;--glow:#ffd6e8;--eye:#C2185B"><div class="pin">
   <div class="eyebrow rise">☆ 로 관리</div>
   <h2>중요한 것에 ☆.<br>그것만 바로 꺼낸다.</h2>
   <p class="lead rise d1"><span class="nw">탭에도 그룹에도 ☆를 달 수 있어요.</span><br><span class="nw">좁히면 중요한 것만 남아요.</span></p>
-  <div class="shot"><video src="qs-new/s07a-star.mp4" poster="qs-new/s07a-star.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s07a-star.mp4" poster="qs-new/s07a-star.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#d4f5c4;--eye:#3B8F1E"><div class="pin">
   <div class="eyebrow rise">스텝 태스크</div>
   <h2>일을 단계로 나누고,<br>일정에도 그대로.</h2>
   <p class="lead rise d1"><span class="nw">템플릿을 고르면 단계가 줄지어.</span><br><span class="nw">끝나면 체크.</span><br><span class="nw">Google 캘린더에도 버튼 하나로.</span></p>
-  <div class="shot"><video src="../en/blog/qs-new/s07b-steps.mp4" poster="../en/blog/qs-new/s07b-steps.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="../en/blog/qs-new/s07b-steps.mp4" poster="../en/blog/qs-new/s07b-steps.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#ffe2c4;--eye:#D35400"><div class="pin">
   <div class="eyebrow rise">메모</div>
   <h2>쓴 프롬프트를<br>옆의 AI로.</h2>
   <p class="lead rise d1"><span class="nw">페이지 옆에서 메모를 쓴다.</span><br><span class="nw">「넘기기」를 누르면</span><br><span class="nw">Gemini 입력창에 그대로.</span></p>
-  <div class="shot"><video src="../en/blog/qs-new/s07c-memo.mp4" poster="../en/blog/qs-new/s07c-memo.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="../en/blog/qs-new/s07c-memo.mp4" poster="../en/blog/qs-new/s07c-memo.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#fff0b3;--eye:#B7791F"><div class="pin">
   <div class="eyebrow rise">NotebookLM</div>
   <h2>찾은 페이지도 영상도<br>한꺼번에 NotebookLM으로.</h2>
   <p class="lead rise d1"><span class="nw">사이트와 YouTube를 골라</span><br><span class="nw">노트북에 보내기만.</span></p>
-  <div class="shot"><video src="../en/blog/qs-new/s07d-nlm.mp4" poster="../en/blog/qs-new/s07d-nlm.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="../en/blog/qs-new/s07d-nlm.mp4" poster="../en/blog/qs-new/s07d-nlm.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene dark"><div class="pin">
+<section class="scene dark" style="--glow:initial;--eye:initial"><div class="pin">
   <div class="eyebrow rise">이런 것도</div>
   <h2>페이지 이미지를 모아<br><span class="grad">PowerPoint에 쭉.</span></h2>
   <p class="lead rise d1"><span class="nw">페이지에서 이미지를 모아</span><br><span class="nw">그대로 내보내기.</span><br><span class="nw">자료 만들기 준비가 몇 초 만에.</span></p>
-  <div class="shot"><video src="qs-new/s08-images-pptx.mp4" poster="qs-new/s08-images-pptx.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s08-images-pptx.mp4" poster="qs-new/s08-images-pptx.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene dark" style="--len:380vh"><div class="pin">
+<section class="scene dark" style="--len:380vh;--glow:initial;--eye:initial"><div class="pin">
   <div class="eyebrow rise">이런 것도</div>
   <h2>멈추고, 쓰고, Enter.<br><span class="grad">수정 지시가 쌓여 간다.</span></h2>
   <p class="lead rise d1"><span class="nw">멈춘 장면에 한마디.</span><br><span class="nw">그림에는 번호 핀과 사각형으로.</span><br><span class="nw">마지막은 PowerPoint 지시서로.</span></p>
-  <div class="shot"><video src="qs-new/s09-review.mp4" poster="qs-new/s09-review.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s09-review.mp4" poster="qs-new/s09-review.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
   
 </div></section>
 
@@ -367,13 +394,7 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
   </div>
   <div class="road rise d1"><p><span class="nw">Chrome의 단짝이 되고자,</span><br><span class="nw">개발은 계속됩니다.</span></p><p class="road-big"><span class="nw">찾는 시간을</span><br><span class="nw"><span class="grad">생각하는 시간으로!</span></span></p></div>
 </section>
-
-<section class="final">
-  <h2>자, 지금 탭을<br>북마크에 하나<br><span class="grad">저장해 봅시다.</span></h2>
-  <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span> →</span> <span class="nw">맨 아래 「현재 탭 추가」</span></p>
-  <p class="free rise d3"><span class="nw">설치 후 30일 동안</span><br><span class="nw">모든 기능이 무료.</span><br><span class="nw">카드 등록은 필요 없어요.</span></p>
-  <a class="rise d3" href="#qs-detail">글로 자세히 읽기 ›</a>
-</section>
+</div>
 
 <div id="qs-detail"><p class="detail-lead">아래: 글로 읽는 전체 가이드</p>
 
@@ -560,7 +581,7 @@ function seek(now) {
   });
   requestAnimationFrame(seek);
 }
-const unlock = () => { scenes.forEach(o => { if (o.v) { const p = o.v.play(); if (p) p.then(() => o.v.pause()).catch(() => {}); } }); removeEventListener('touchstart', unlock); };
+const unlock = () => { scenes.forEach(o => { if (o.v && o.sc.getClientRects().length) { const p = o.v.play(); if (p) p.then(() => o.v.pause()).catch(() => {}); } }); removeEventListener('touchstart', unlock); };
 addEventListener('touchstart', unlock, { passive: true });
 addEventListener('scroll', tick, { passive: true });
 addEventListener('resize', tick); tick(); seek();
@@ -575,8 +596,8 @@ addEventListener('resize', tick); tick(); seek();
   const links = secs.map(s => { const a = document.createElement('a'); a.href = '#'; const c = getComputedStyle(s).getPropertyValue('--eye').trim(); if (c) a.style.setProperty('--c', c); const sp = document.createElement('span'); sp.textContent = label(s); a.appendChild(sp);
     a.addEventListener('click', e => { e.preventDefault(); const top = s.getBoundingClientRect().top + scrollY + (s.classList.contains('scene') ? innerHeight * .2 : 0); scrollTo({ top, behavior: 'smooth' }); }); nav.appendChild(a); return a; });
   const cnt = document.createElement('div'); cnt.className = 'cnt'; nav.appendChild(cnt);
-  const upd = () => { const y = scrollY + innerHeight * .5; let cur = 0; secs.forEach((s, i) => { if (s.getBoundingClientRect().top + scrollY <= y) cur = i; });
-    links.forEach((a, i) => { a.classList.toggle('on', i === cur); a.classList.toggle('done', i < cur); }); cnt.textContent = (cur + 1) + ' / ' + secs.length;
+  const upd = () => { const y = scrollY + innerHeight * .5; let cur = 0; const seen = secs.map(s => s.getClientRects().length > 0); secs.forEach((s, i) => { if (seen[i] && s.getBoundingClientRect().top + scrollY <= y) cur = i; links[i].style.display = seen[i] ? '' : 'none'; });
+    links.forEach((a, i) => { a.classList.toggle('on', i === cur); a.classList.toggle('done', i < cur); }); cnt.textContent = (cur + 1) + ' / ' + seen.filter(Boolean).length;
     document.body.classList.toggle('dark-now', secs[cur].classList.contains('dark')); };
   addEventListener('scroll', upd, { passive: true }); upd();
   // 動画だけを再生（大きく・最初から・音なし・操作バーつき）
@@ -610,6 +631,22 @@ addEventListener('resize', tick); tick(); seek();
   };
   addEventListener('resize', () => { clearTimeout(t); t = setTimeout(check, 260); });
   draw();
+})();
+</script>
+<script>
+// 2026-12-25：「ほかの機能」を押したら、残りの場面を出して、そこへ進む
+(() => {
+  const b = document.querySelector('.more-open button'), m = document.getElementById('qs-more');
+  if (!b || !m) return;
+  b.addEventListener('click', () => {
+    m.hidden = false; b.setAttribute('aria-expanded', 'true'); b.parentElement.hidden = true;
+    const touch = matchMedia('(pointer: coarse)').matches;   // スマホは、押した手ごたえの中で一度再生しないと、こまを送れない
+    m.querySelectorAll('video').forEach(v => { v.preload = 'auto'; v.load(); if (touch) { const p = v.play(); if (p) p.then(() => v.pause()).catch(() => {}); } });
+    dispatchEvent(new Event('resize')); dispatchEvent(new Event('scroll'));
+    const s = m.querySelector('.scene'); s.tabIndex = -1; s.focus({ preventScroll: true });
+    scrollTo({ top: s.getBoundingClientRect().top + scrollY + innerHeight * .2, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    try { gtag('event', 'qs_more_open'); } catch (e) {}
+  });
 })();
 </script>
 </body>

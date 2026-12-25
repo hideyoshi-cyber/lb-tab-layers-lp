@@ -236,6 +236,21 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
 @media (max-height:740px) and (min-width:761px){.hero{padding-top:28px;padding-bottom:20px}.hero p{margin-top:14px}.alt3{margin-top:14px}.alt3 li{padding:11px 12px 10px}.hero .alt3-msg{margin-top:12px}.hero .hint{margin-top:12px}}
 @media (prefers-reduced-motion:reduce){.mw i{animation:none}.mw.out i{transform:translateX(100%)}}
 </style>
+<style>
+/* 2026-12-25：はじめは 3 つだけ見せる。ほかの機能は、ボタンで開く */
+.hero .keep,.final .keep{display:block;width:fit-content;max-width:min(92vw,40em);margin:18px auto 0;padding:10px 22px;border-radius:14px;background:#E9F8F0;color:#14673F;font-size:15px;font-weight:500;line-height:1.6}
+.hero .keep b{font-weight:700}
+.final .keep{margin-top:20px;font-size:clamp(16px,1.4vw,20px);font-weight:700;padding:11px 26px}
+.more-open{text-align:center;padding:8vh 24px 10vh;background:#fff}
+.more-open button{font:inherit;font-size:18px;font-weight:700;color:#1d1d1f;background:#fff;border:2px solid #C9CDDA;border-radius:999px;padding:14px 34px;cursor:pointer}
+.more-open button:hover{border-color:#4A60D1;color:#4A60D1}
+.more-open button:focus-visible{outline:3px solid #4A60D1;outline-offset:3px}
+#qs-more[hidden]{display:none}
+@media (max-height:740px) and (min-width:761px){.hero .keep{margin-top:8px;padding:5px 18px;font-size:13.5px;line-height:1.5}}
+@media (max-width:760px){.hero .keep,.final .keep{font-size:14px;padding:9px 16px}}
+/* スマホの幅で、Alt+T の行が左右で切れる言語があった（ドイツ語など・前からあった）。折り返せるようにする */
+@media (max-width:760px){.hero p .nw{white-space:normal}}
+</style>
 </head>
 <body>
 <header id="site-header">
@@ -259,10 +274,11 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
   <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span> toont het. En verbergt het.</span><br><span class="nw small">Op Mac: <span class="key">Option</span>+<span class="key">T</span></span></p>
   <ol class="alt3 rise d2"><li><span class="st">1</span><span class="mw"><i></i></span><b>Druk en het verschijnt</b></li><li><span class="st">2</span><span class="mw out"><i></i></span><b>Nog eens: verborgen</b></li><li><span class="st">3</span><span class="mw"><i></i></span><b>Nog eens: weer terug</b></li></ol>
   <p class="alt3-msg rise d3" role="status" data-m0="Probeer het nu. Zit het in de weg? Verberg het wanneer je wilt." data-m1="Daar is het. Druk nog eens om het te verbergen." data-m2="Verborgen, en alles blijft bewaard. Druk nog eens om het terug te halen." data-m3="Klaar. Verberg het wanneer je de hele pagina wilt zien.">Probeer het nu. Zit het in de weg? Verberg het wanneer je wilt.</p>
+  <p class="keep rise d3"><b>De eerste 30 dagen zijn alle functies gratis.</b><br>Na 30 dagen kun je de gratis versie blijven gebruiken.</p>
   <div class="hint rise d3">Scroll omlaag — het duurt een minuut ↓</div>
 </section>
 
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#b9c6ff;--eye:#4A60D1"><div class="pin">
   <div class="eyebrow rise">Tabbladen</div>
   <h2>Al je open tabbladen,<br>hier bij elkaar.</h2>
   <p class="lead rise d1"><span class="nw">Veel makkelijker te vinden</span><br><span class="nw">dan in de volle tabbalk.</span><br><span class="nw">Klik om erheen te gaan.</span></p>
@@ -270,95 +286,106 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
   <div class="shot"><video src="qs-new/s01-tabs.mp4" poster="qs-new/s01-tabs.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#ffd3a8;--eye:#E07A1F"><div class="pin">
   <div class="eyebrow rise">Bookmarks</div>
   <h2>Je bookmarks<br>gaan gewoon mee.</h2>
   <p class="lead rise d1"><span class="nw">Klik gewoon op</span><br><span class="nw">"Begin met je bookmarks".</span><br><span class="nw">Je oorspronkelijke bookmarks blijven zoals ze zijn.</span></p>
   <div class="shot"><video src="qs-new/s02-import.mp4" poster="qs-new/s02-import.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section style="--len:340vh" class="scene"><div class="pin">
-  <div class="eyebrow rise">Het idee</div>
-  <h2>Tabbladen zijn "nu".<br>Bookmarks zijn "straks".</h2>
-  <p class="lead rise d1"><span class="nw">Bovenin onleesbaar? Kies hier op naam.</span><br><span class="nw">Selecteer er een paar en bewaar ze als bookmark.</span><br><span class="nw">Sluit ze, en de tabbalk is weer leeg.</span></p>
-  <div class="shot"><video src="qs-new/s03-bookmarks.mp4" poster="qs-new/s03-bookmarks.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
-</div></section>
-
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#ffc2cf;--eye:#E5484D"><div class="pin">
   <div class="eyebrow rise">Bewaren</div>
   <h2>Bewaar met één klik.<br>Het wordt een bookmark.</h2>
   <p class="lead rise d1"><span class="nw">In een groep per klus.</span><br><span class="nw">Het blijft, ook na sluiten of herstarten.</span></p>
   <div class="shot"><video src="qs-new/s04-save.mp4" poster="qs-new/s04-save.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene"><div class="pin">
+<section class="final">
+  <h2>Bewaar nu<br>je huidige tabblad<br><span class="grad">als bookmark.</span></h2>
+  <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span> →</span> <span class="nw">"Huidig tabblad toevoegen" onderaan</span></p>
+  <p class="free rise d3"><span class="nw">30 dagen na installatie</span><br><span class="nw">is elke functie gratis.</span><br><span class="nw">Geen creditcard nodig.</span></p>
+  <p class="keep rise d3">Na 30 dagen kun je de gratis versie blijven gebruiken.</p>
+  <a class="rise d3" href="#qs-detail">Lees de volledige gids ›</a>
+</section>
+
+<div class="more-open"><button type="button" aria-expanded="false" aria-controls="qs-more">Meer functies ↓</button></div>
+
+<div id="qs-more" hidden>
+<section style="--len:340vh;--glow:#b8f0d5;--eye:#1E9E63" class="scene"><div class="pin">
+  <div class="eyebrow rise">Het idee</div>
+  <h2>Tabbladen zijn "nu".<br>Bookmarks zijn "straks".</h2>
+  <p class="lead rise d1"><span class="nw">Bovenin onleesbaar? Kies hier op naam.</span><br><span class="nw">Selecteer er een paar en bewaar ze als bookmark.</span><br><span class="nw">Sluit ze, en de tabbalk is weer leeg.</span></p>
+  <div class="shot"><video src="qs-new/s03-bookmarks.mp4" poster="qs-new/s03-bookmarks.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section class="scene" style="--glow:#d7c2ff;--eye:#7C4DFF"><div class="pin">
   <div class="eyebrow rise">Openen en sluiten</div>
   <h2>▶ opent ze allemaal.<br>■ sluit ze allemaal.</h2>
   <p class="lead rise d1"><span class="nw">Je 10 ochtendtabbladen, alle projectstukken.</span><br><span class="nw">Gesloten, maar nog bewaard.</span></p>
-  <div class="shot"><video src="qs-new/s05-openclose.mp4" poster="qs-new/s05-openclose.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s05-openclose.mp4" poster="qs-new/s05-openclose.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#a9e8ff;--eye:#0E8FC2"><div class="pin">
   <div class="eyebrow rise">Pinbalk</div>
   <h2>Je dagelijkse sites,<br>binnen handbereik.</h2>
   <p class="lead rise d1"><span class="nw">Rechtsklik om aan de Pinbalk toe te voegen.</span><br><span class="nw">Klik om te openen — of ga erheen als hij al open is.</span><br><span class="nw">Ook een klok en timer staan hier.</span></p>
-  <div class="shot"><video src="qs-new/s05b-pinbar.mp4" poster="qs-new/s05b-pinbar.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s05b-pinbar.mp4" poster="qs-new/s05b-pinbar.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#ffe59a;--eye:#C28A00"><div class="pin">
   <div class="eyebrow rise">Ordenen</div>
   <h2>Orden het op jouw manier.</h2>
   <p class="lead rise d1"><span class="nw">Per project, per weekdag, voor onderzoek.</span><br><span class="nw">Ook mappen in mappen.</span></p>
-  <div class="shot"><video src="qs-new/s06-folders.mp4" poster="qs-new/s06-folders.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s06-folders.mp4" poster="qs-new/s06-folders.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section style="--len:340vh" class="scene"><div class="pin">
+<section style="--len:340vh;--glow:#c4f1f9;--eye:#0B8A9E" class="scene"><div class="pin">
   <div class="eyebrow rise">In één keer</div>
   <h2>Selecteer er veel,<br>ruim in één keer op.</h2>
   <p class="lead rise d1"><span class="nw">Verplaats ze allemaal ergens anders heen.</span><br><span class="nw">Herschik binnen een map.</span><br><span class="nw">Zet een hele map in een andere.</span></p>
-  <div class="shot"><video src="qs-new/s07-select.mp4" poster="qs-new/s07-select.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s07-select.mp4" poster="qs-new/s07-select.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:300vh"><div class="pin">
+<section class="scene" style="--len:300vh;--glow:#ffd6e8;--eye:#C2185B"><div class="pin">
   <div class="eyebrow rise">Beheer met ☆</div>
   <h2>Een ☆ voor wat telt.<br>Meteen terug te vinden.</h2>
   <p class="lead rise d1"><span class="nw">☆ op tabbladen én groepen.</span><br><span class="nw">Filter, en alleen wat telt blijft over.</span></p>
-  <div class="shot"><video src="qs-new/s07a-star.mp4" poster="qs-new/s07a-star.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s07a-star.mp4" poster="qs-new/s07a-star.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#d4f5c4;--eye:#3B8F1E"><div class="pin">
   <div class="eyebrow rise">Staptaken</div>
   <h2>Deel werk op in stappen.<br>Zo in je agenda.</h2>
   <p class="lead rise d1"><span class="nw">Kies een sjabloon en de stappen staan klaar.</span><br><span class="nw">Vink ze af terwijl je bezig bent.</span><br><span class="nw">Eén knop naar Google Agenda.</span></p>
-  <div class="shot"><video src="../en/blog/qs-new/s07b-steps.mp4" poster="../en/blog/qs-new/s07b-steps.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="../en/blog/qs-new/s07b-steps.mp4" poster="../en/blog/qs-new/s07b-steps.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#ffe2c4;--eye:#D35400"><div class="pin">
   <div class="eyebrow rise">Notities</div>
   <h2>Geef je prompt<br>door aan de AI ernaast.</h2>
   <p class="lead rise d1"><span class="nw">Schrijf een notitie naast de pagina.</span><br><span class="nw">Klik op "Doorgeven",</span><br><span class="nw">en het staat in het invoerveld van Gemini.</span></p>
-  <div class="shot"><video src="../en/blog/qs-new/s07c-memo.mp4" poster="../en/blog/qs-new/s07c-memo.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="../en/blog/qs-new/s07c-memo.mp4" poster="../en/blog/qs-new/s07c-memo.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#fff0b3;--eye:#B7791F"><div class="pin">
   <div class="eyebrow rise">NotebookLM</div>
   <h2>Gevonden pagina's en video's,<br>allemaal naar NotebookLM.</h2>
   <p class="lead rise d1"><span class="nw">Kies sites en YouTube-video's</span><br><span class="nw">en stuur ze naar een notebook.</span></p>
-  <div class="shot"><video src="../en/blog/qs-new/s07d-nlm.mp4" poster="../en/blog/qs-new/s07d-nlm.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="../en/blog/qs-new/s07d-nlm.mp4" poster="../en/blog/qs-new/s07d-nlm.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene dark"><div class="pin">
+<section class="scene dark" style="--glow:initial;--eye:initial"><div class="pin">
   <div class="eyebrow rise">En ook</div>
   <h2>Pak de beelden van een pagina,<br><span class="grad">netjes in PowerPoint.</span></h2>
   <p class="lead rise d1"><span class="nw">Haal afbeeldingen van een pagina</span><br><span class="nw">en exporteer ze meteen.</span><br><span class="nw">Je presentatie voorbereid in seconden.</span></p>
-  <div class="shot"><video src="qs-new/s08-images-pptx.mp4" poster="qs-new/s08-images-pptx.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s08-images-pptx.mp4" poster="qs-new/s08-images-pptx.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene dark" style="--len:380vh"><div class="pin">
+<section class="scene dark" style="--len:380vh;--glow:initial;--eye:initial"><div class="pin">
   <div class="eyebrow rise">En ook</div>
   <h2>Pauzeer, typ, Enter.<br><span class="grad">Je feedback stapelt zich op.</span></h2>
   <p class="lead rise d1"><span class="nw">Een opmerking bij het gepauzeerde beeld.</span><br><span class="nw">Markeer met genummerde pins en kaders.</span><br><span class="nw">Rond af met een feedbackdocument in PowerPoint.</span></p>
-  <div class="shot"><video src="qs-new/s09-review.mp4" poster="qs-new/s09-review.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s09-review.mp4" poster="qs-new/s09-review.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
   
 </div></section>
 
@@ -376,13 +403,7 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
   </div>
   <div class="road rise d1"><p><span class="nw">Gemaakt als maatje van Chrome,</span><br><span class="nw">de ontwikkeling gaat door.</span></p><p class="road-big"><span class="nw">Minder tijd zoeken,</span><br><span class="nw"><span class="grad">meer tijd om te denken!</span></span></p></div>
 </section>
-
-<section class="final">
-  <h2>Bewaar nu<br>je huidige tabblad<br><span class="grad">als bookmark.</span></h2>
-  <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span> →</span> <span class="nw">"Huidig tabblad toevoegen" onderaan</span></p>
-  <p class="free rise d3"><span class="nw">30 dagen na installatie</span><br><span class="nw">is elke functie gratis.</span><br><span class="nw">Geen creditcard nodig.</span></p>
-  <a class="rise d3" href="#qs-detail">Lees de volledige gids ›</a>
-</section>
+</div>
 
 <div id="qs-detail"><p class="detail-lead">Hieronder: de volledige gids in tekst</p>
 
@@ -578,7 +599,7 @@ function seek(now) {
   });
   requestAnimationFrame(seek);
 }
-const unlock = () => { scenes.forEach(o => { if (o.v) { const p = o.v.play(); if (p) p.then(() => o.v.pause()).catch(() => {}); } }); removeEventListener('touchstart', unlock); };
+const unlock = () => { scenes.forEach(o => { if (o.v && o.sc.getClientRects().length) { const p = o.v.play(); if (p) p.then(() => o.v.pause()).catch(() => {}); } }); removeEventListener('touchstart', unlock); };
 addEventListener('touchstart', unlock, { passive: true });
 addEventListener('scroll', tick, { passive: true });
 addEventListener('resize', tick); tick(); seek();
@@ -593,8 +614,8 @@ addEventListener('resize', tick); tick(); seek();
   const links = secs.map(s => { const a = document.createElement('a'); a.href = '#'; const c = getComputedStyle(s).getPropertyValue('--eye').trim(); if (c) a.style.setProperty('--c', c); const sp = document.createElement('span'); sp.textContent = label(s); a.appendChild(sp);
     a.addEventListener('click', e => { e.preventDefault(); const top = s.getBoundingClientRect().top + scrollY + (s.classList.contains('scene') ? innerHeight * .2 : 0); scrollTo({ top, behavior: 'smooth' }); }); nav.appendChild(a); return a; });
   const cnt = document.createElement('div'); cnt.className = 'cnt'; nav.appendChild(cnt);
-  const upd = () => { const y = scrollY + innerHeight * .5; let cur = 0; secs.forEach((s, i) => { if (s.getBoundingClientRect().top + scrollY <= y) cur = i; });
-    links.forEach((a, i) => { a.classList.toggle('on', i === cur); a.classList.toggle('done', i < cur); }); cnt.textContent = (cur + 1) + ' / ' + secs.length;
+  const upd = () => { const y = scrollY + innerHeight * .5; let cur = 0; const seen = secs.map(s => s.getClientRects().length > 0); secs.forEach((s, i) => { if (seen[i] && s.getBoundingClientRect().top + scrollY <= y) cur = i; links[i].style.display = seen[i] ? '' : 'none'; });
+    links.forEach((a, i) => { a.classList.toggle('on', i === cur); a.classList.toggle('done', i < cur); }); cnt.textContent = (cur + 1) + ' / ' + seen.filter(Boolean).length;
     document.body.classList.toggle('dark-now', secs[cur].classList.contains('dark')); };
   addEventListener('scroll', upd, { passive: true }); upd();
   // 動画だけを再生（大きく・最初から・音なし・操作バーつき）
@@ -628,6 +649,22 @@ addEventListener('resize', tick); tick(); seek();
   };
   addEventListener('resize', () => { clearTimeout(t); t = setTimeout(check, 260); });
   draw();
+})();
+</script>
+<script>
+// 2026-12-25：「ほかの機能」を押したら、残りの場面を出して、そこへ進む
+(() => {
+  const b = document.querySelector('.more-open button'), m = document.getElementById('qs-more');
+  if (!b || !m) return;
+  b.addEventListener('click', () => {
+    m.hidden = false; b.setAttribute('aria-expanded', 'true'); b.parentElement.hidden = true;
+    const touch = matchMedia('(pointer: coarse)').matches;   // スマホは、押した手ごたえの中で一度再生しないと、こまを送れない
+    m.querySelectorAll('video').forEach(v => { v.preload = 'auto'; v.load(); if (touch) { const p = v.play(); if (p) p.then(() => v.pause()).catch(() => {}); } });
+    dispatchEvent(new Event('resize')); dispatchEvent(new Event('scroll'));
+    const s = m.querySelector('.scene'); s.tabIndex = -1; s.focus({ preventScroll: true });
+    scrollTo({ top: s.getBoundingClientRect().top + scrollY + innerHeight * .2, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    try { gtag('event', 'qs_more_open'); } catch (e) {}
+  });
 })();
 </script>
 </body>

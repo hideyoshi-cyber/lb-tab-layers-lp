@@ -236,6 +236,21 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
 @media (max-height:740px) and (min-width:761px){.hero{padding-top:28px;padding-bottom:20px}.hero p{margin-top:14px}.alt3{margin-top:14px}.alt3 li{padding:11px 12px 10px}.hero .alt3-msg{margin-top:12px}.hero .hint{margin-top:12px}}
 @media (prefers-reduced-motion:reduce){.mw i{animation:none}.mw.out i{transform:translateX(100%)}}
 </style>
+<style>
+/* 2026-12-25：はじめは 3 つだけ見せる。ほかの機能は、ボタンで開く */
+.hero .keep,.final .keep{display:block;width:fit-content;max-width:min(92vw,40em);margin:18px auto 0;padding:10px 22px;border-radius:14px;background:#E9F8F0;color:#14673F;font-size:15px;font-weight:500;line-height:1.6}
+.hero .keep b{font-weight:700}
+.final .keep{margin-top:20px;font-size:clamp(16px,1.4vw,20px);font-weight:700;padding:11px 26px}
+.more-open{text-align:center;padding:8vh 24px 10vh;background:#fff}
+.more-open button{font:inherit;font-size:18px;font-weight:700;color:#1d1d1f;background:#fff;border:2px solid #C9CDDA;border-radius:999px;padding:14px 34px;cursor:pointer}
+.more-open button:hover{border-color:#4A60D1;color:#4A60D1}
+.more-open button:focus-visible{outline:3px solid #4A60D1;outline-offset:3px}
+#qs-more[hidden]{display:none}
+@media (max-height:740px) and (min-width:761px){.hero .keep{margin-top:8px;padding:5px 18px;font-size:13.5px;line-height:1.5}}
+@media (max-width:760px){.hero .keep,.final .keep{font-size:14px;padding:9px 16px}}
+/* スマホの幅で、Alt+T の行が左右で切れる言語があった（ドイツ語など・前からあった）。折り返せるようにする */
+@media (max-width:760px){.hero p .nw{white-space:normal}}
+</style>
 </head>
 <body>
 <header id="site-header">
@@ -259,10 +274,11 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
   <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span> pokazuje go. I ukrywa.</span><br><span class="nw small">Na Macu: <span class="key">Option</span>+<span class="key">T</span></span></p>
   <ol class="alt3 rise d2"><li><span class="st">1</span><span class="mw"><i></i></span><b>Naciśnij, a się pojawi</b></li><li><span class="st">2</span><span class="mw out"><i></i></span><b>Jeszcze raz: ukryty</b></li><li><span class="st">3</span><span class="mw"><i></i></span><b>I znów jest</b></li></ol>
   <p class="alt3-msg rise d3" role="status" data-m0="Wypróbuj teraz. Gdy przeszkadza, możesz go w każdej chwili ukryć." data-m1="Jest. Naciśnij jeszcze raz, aby go ukryć." data-m2="Ukryty, a wszystko pozostaje zapisane. Naciśnij jeszcze raz, aby wrócił." data-m3="Gotowe. Ukryj go, gdy chcesz widzieć całą stronę.">Wypróbuj teraz. Gdy przeszkadza, możesz go w każdej chwili ukryć.</p>
+  <p class="keep rise d3"><b>Przez pierwsze 30 dni wszystkie funkcje są bezpłatne.</b><br>Po 30 dniach możesz dalej korzystać z wersji bezpłatnej.</p>
   <div class="hint rise d3">Przewiń — to zajmie minutę ↓</div>
 </section>
 
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#b9c6ff;--eye:#4A60D1"><div class="pin">
   <div class="eyebrow rise">Karty</div>
   <h2>Wszystkie otwarte karty,<br>w jednym miejscu.</h2>
   <p class="lead rise d1"><span class="nw">Dużo łatwiej je znaleźć</span><br><span class="nw">niż na zatłoczonym pasku.</span><br><span class="nw">Kliknij, by do niej przejść.</span></p>
@@ -270,95 +286,106 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
   <div class="shot"><video src="qs-new/s01-tabs.mp4" poster="qs-new/s01-tabs.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#ffd3a8;--eye:#E07A1F"><div class="pin">
   <div class="eyebrow rise">Zakładki</div>
   <h2>Twoje zakładki<br>przechodzą razem z tobą.</h2>
   <p class="lead rise d1"><span class="nw">Wystarczy kliknąć</span><br><span class="nw">"Zacznij od swoich zakładek".</span><br><span class="nw">Oryginalne zakładki zostają bez zmian.</span></p>
   <div class="shot"><video src="qs-new/s02-import.mp4" poster="qs-new/s02-import.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section style="--len:340vh" class="scene"><div class="pin">
-  <div class="eyebrow rise">Idea</div>
-  <h2>Karty to "teraz".<br>Zakładki to "później".</h2>
-  <p class="lead rise d1"><span class="nw">Nieczytelne u góry? Tu wybierasz po nazwie.</span><br><span class="nw">Zaznacz kilka i zapisz jako zakładki.</span><br><span class="nw">Zamknij je, a pasek kart jest czysty.</span></p>
-  <div class="shot"><video src="qs-new/s03-bookmarks.mp4" poster="qs-new/s03-bookmarks.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
-</div></section>
-
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#ffc2cf;--eye:#E5484D"><div class="pin">
   <div class="eyebrow rise">Zapisz</div>
   <h2>Zapisz jednym kliknięciem.<br>Staje się zakładką.</h2>
   <p class="lead rise d1"><span class="nw">Do grupy dla każdego zlecenia.</span><br><span class="nw">Zostaje nawet po zamknięciu i restarcie.</span></p>
   <div class="shot"><video src="qs-new/s04-save.mp4" poster="qs-new/s04-save.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene"><div class="pin">
+<section class="final">
+  <h2>A teraz zapisz<br>bieżącą kartę<br><span class="grad">jako zakładkę.</span></h2>
+  <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span> →</span> <span class="nw">"Dodaj bieżącą kartę" na dole</span></p>
+  <p class="free rise d3"><span class="nw">Przez 30 dni od instalacji</span><br><span class="nw">wszystkie funkcje są za darmo.</span><br><span class="nw">Bez karty płatniczej.</span></p>
+  <p class="keep rise d3">Po 30 dniach możesz dalej korzystać z wersji bezpłatnej.</p>
+  <a class="rise d3" href="#qs-detail">Przeczytaj pełny przewodnik ›</a>
+</section>
+
+<div class="more-open"><button type="button" aria-expanded="false" aria-controls="qs-more">Więcej funkcji ↓</button></div>
+
+<div id="qs-more" hidden>
+<section style="--len:340vh;--glow:#b8f0d5;--eye:#1E9E63" class="scene"><div class="pin">
+  <div class="eyebrow rise">Idea</div>
+  <h2>Karty to "teraz".<br>Zakładki to "później".</h2>
+  <p class="lead rise d1"><span class="nw">Nieczytelne u góry? Tu wybierasz po nazwie.</span><br><span class="nw">Zaznacz kilka i zapisz jako zakładki.</span><br><span class="nw">Zamknij je, a pasek kart jest czysty.</span></p>
+  <div class="shot"><video src="qs-new/s03-bookmarks.mp4" poster="qs-new/s03-bookmarks.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section class="scene" style="--glow:#d7c2ff;--eye:#7C4DFF"><div class="pin">
   <div class="eyebrow rise">Otwieranie i zamykanie</div>
   <h2>▶ otwiera wszystkie.<br>■ zamyka wszystkie.</h2>
   <p class="lead rise d1"><span class="nw">10 porannych kart, wszystkie pliki projektu.</span><br><span class="nw">Zamknięte, ale wciąż zapisane.</span></p>
-  <div class="shot"><video src="qs-new/s05-openclose.mp4" poster="qs-new/s05-openclose.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s05-openclose.mp4" poster="qs-new/s05-openclose.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#a9e8ff;--eye:#0E8FC2"><div class="pin">
   <div class="eyebrow rise">Pasek przypiętych</div>
   <h2>Codzienne strony<br>pod ręką.</h2>
   <p class="lead rise d1"><span class="nw">Prawy klik, by dodać do Paska przypiętych.</span><br><span class="nw">Kliknij, by otworzyć — lub przejść, jeśli jest otwarta.</span><br><span class="nw">Tu są też zegar i minutnik.</span></p>
-  <div class="shot"><video src="qs-new/s05b-pinbar.mp4" poster="qs-new/s05b-pinbar.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s05b-pinbar.mp4" poster="qs-new/s05b-pinbar.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#ffe59a;--eye:#C28A00"><div class="pin">
   <div class="eyebrow rise">Porządkowanie</div>
   <h2>Porządkuj po swojemu.</h2>
   <p class="lead rise d1"><span class="nw">Według projektu, dnia tygodnia, researchu.</span><br><span class="nw">Także foldery w folderach.</span></p>
-  <div class="shot"><video src="qs-new/s06-folders.mp4" poster="qs-new/s06-folders.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s06-folders.mp4" poster="qs-new/s06-folders.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section style="--len:340vh" class="scene"><div class="pin">
+<section style="--len:340vh;--glow:#c4f1f9;--eye:#0B8A9E" class="scene"><div class="pin">
   <div class="eyebrow rise">Hurtem</div>
   <h2>Zaznacz wiele,<br>uporządkuj naraz.</h2>
   <p class="lead rise d1"><span class="nw">Przenieś wszystkie w inne miejsce.</span><br><span class="nw">Zmieniaj kolejność w folderze.</span><br><span class="nw">Zagnieżdżaj cały folder w innym.</span></p>
-  <div class="shot"><video src="qs-new/s07-select.mp4" poster="qs-new/s07-select.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s07-select.mp4" poster="qs-new/s07-select.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:300vh"><div class="pin">
+<section class="scene" style="--len:300vh;--glow:#ffd6e8;--eye:#C2185B"><div class="pin">
   <div class="eyebrow rise">Zarządzanie ☆</div>
   <h2>☆ dla tego, co ważne.<br>Od razu pod ręką.</h2>
   <p class="lead rise d1"><span class="nw">☆ dla kart i grup.</span><br><span class="nw">Filtruj, a zostanie tylko to, co ważne.</span></p>
-  <div class="shot"><video src="qs-new/s07a-star.mp4" poster="qs-new/s07a-star.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s07a-star.mp4" poster="qs-new/s07a-star.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#d4f5c4;--eye:#3B8F1E"><div class="pin">
   <div class="eyebrow rise">Zadania krokowe</div>
   <h2>Dziel pracę na kroki.<br>Prosto do kalendarza.</h2>
   <p class="lead rise d1"><span class="nw">Wybierz szablon, a kroki się pojawią.</span><br><span class="nw">Odhaczaj je po kolei.</span><br><span class="nw">Jeden przycisk do Kalendarza Google.</span></p>
-  <div class="shot"><video src="../en/blog/qs-new/s07b-steps.mp4" poster="../en/blog/qs-new/s07b-steps.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="../en/blog/qs-new/s07b-steps.mp4" poster="../en/blog/qs-new/s07b-steps.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#ffe2c4;--eye:#D35400"><div class="pin">
   <div class="eyebrow rise">Notatki</div>
   <h2>Przekaż swój prompt<br>AI obok.</h2>
   <p class="lead rise d1"><span class="nw">Pisz notatkę obok strony.</span><br><span class="nw">Kliknij "Przekaż",</span><br><span class="nw">a trafi prosto do pola Gemini.</span></p>
-  <div class="shot"><video src="../en/blog/qs-new/s07c-memo.mp4" poster="../en/blog/qs-new/s07c-memo.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="../en/blog/qs-new/s07c-memo.mp4" poster="../en/blog/qs-new/s07c-memo.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#fff0b3;--eye:#B7791F"><div class="pin">
   <div class="eyebrow rise">NotebookLM</div>
   <h2>Znalezione strony i filmy<br>razem do NotebookLM.</h2>
   <p class="lead rise d1"><span class="nw">Wybierz strony i filmy z YouTube</span><br><span class="nw">i wyślij do notatnika.</span></p>
-  <div class="shot"><video src="../en/blog/qs-new/s07d-nlm.mp4" poster="../en/blog/qs-new/s07d-nlm.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="../en/blog/qs-new/s07d-nlm.mp4" poster="../en/blog/qs-new/s07d-nlm.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene dark"><div class="pin">
+<section class="scene dark" style="--glow:initial;--eye:initial"><div class="pin">
   <div class="eyebrow rise">A także</div>
   <h2>Zbierz obrazy ze strony,<br><span class="grad">ułożone w PowerPoint.</span></h2>
   <p class="lead rise d1"><span class="nw">Zbierz obrazy ze strony</span><br><span class="nw">i od razu eksportuj.</span><br><span class="nw">Przygotowanie slajdów w kilka sekund.</span></p>
-  <div class="shot"><video src="qs-new/s08-images-pptx.mp4" poster="qs-new/s08-images-pptx.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s08-images-pptx.mp4" poster="qs-new/s08-images-pptx.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene dark" style="--len:380vh"><div class="pin">
+<section class="scene dark" style="--len:380vh;--glow:initial;--eye:initial"><div class="pin">
   <div class="eyebrow rise">A także</div>
   <h2>Pauza, wpisz, Enter.<br><span class="grad">Uwagi do poprawek same się zbierają.</span></h2>
   <p class="lead rise d1"><span class="nw">Uwaga na zatrzymanej klatce.</span><br><span class="nw">Zaznacz pinezkami i ramkami.</span><br><span class="nw">Na koniec arkusz poprawek w PowerPoint.</span></p>
-  <div class="shot"><video src="qs-new/s09-review.mp4" poster="qs-new/s09-review.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s09-review.mp4" poster="qs-new/s09-review.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
   
 </div></section>
 
@@ -376,13 +403,7 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
   </div>
   <div class="road rise d1"><p><span class="nw">Tworzony jako towarzysz Chrome,</span><br><span class="nw">wciąż się rozwija.</span></p><p class="road-big"><span class="nw">Mniej czasu na szukanie,</span><br><span class="nw"><span class="grad">więcej na myślenie!</span></span></p></div>
 </section>
-
-<section class="final">
-  <h2>A teraz zapisz<br>bieżącą kartę<br><span class="grad">jako zakładkę.</span></h2>
-  <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span> →</span> <span class="nw">"Dodaj bieżącą kartę" na dole</span></p>
-  <p class="free rise d3"><span class="nw">Przez 30 dni od instalacji</span><br><span class="nw">wszystkie funkcje są za darmo.</span><br><span class="nw">Bez karty płatniczej.</span></p>
-  <a class="rise d3" href="#qs-detail">Przeczytaj pełny przewodnik ›</a>
-</section>
+</div>
 
 <div id="qs-detail"><p class="detail-lead">Poniżej: pełny przewodnik w tekście</p>
 
@@ -578,7 +599,7 @@ function seek(now) {
   });
   requestAnimationFrame(seek);
 }
-const unlock = () => { scenes.forEach(o => { if (o.v) { const p = o.v.play(); if (p) p.then(() => o.v.pause()).catch(() => {}); } }); removeEventListener('touchstart', unlock); };
+const unlock = () => { scenes.forEach(o => { if (o.v && o.sc.getClientRects().length) { const p = o.v.play(); if (p) p.then(() => o.v.pause()).catch(() => {}); } }); removeEventListener('touchstart', unlock); };
 addEventListener('touchstart', unlock, { passive: true });
 addEventListener('scroll', tick, { passive: true });
 addEventListener('resize', tick); tick(); seek();
@@ -593,8 +614,8 @@ addEventListener('resize', tick); tick(); seek();
   const links = secs.map(s => { const a = document.createElement('a'); a.href = '#'; const c = getComputedStyle(s).getPropertyValue('--eye').trim(); if (c) a.style.setProperty('--c', c); const sp = document.createElement('span'); sp.textContent = label(s); a.appendChild(sp);
     a.addEventListener('click', e => { e.preventDefault(); const top = s.getBoundingClientRect().top + scrollY + (s.classList.contains('scene') ? innerHeight * .2 : 0); scrollTo({ top, behavior: 'smooth' }); }); nav.appendChild(a); return a; });
   const cnt = document.createElement('div'); cnt.className = 'cnt'; nav.appendChild(cnt);
-  const upd = () => { const y = scrollY + innerHeight * .5; let cur = 0; secs.forEach((s, i) => { if (s.getBoundingClientRect().top + scrollY <= y) cur = i; });
-    links.forEach((a, i) => { a.classList.toggle('on', i === cur); a.classList.toggle('done', i < cur); }); cnt.textContent = (cur + 1) + ' / ' + secs.length;
+  const upd = () => { const y = scrollY + innerHeight * .5; let cur = 0; const seen = secs.map(s => s.getClientRects().length > 0); secs.forEach((s, i) => { if (seen[i] && s.getBoundingClientRect().top + scrollY <= y) cur = i; links[i].style.display = seen[i] ? '' : 'none'; });
+    links.forEach((a, i) => { a.classList.toggle('on', i === cur); a.classList.toggle('done', i < cur); }); cnt.textContent = (cur + 1) + ' / ' + seen.filter(Boolean).length;
     document.body.classList.toggle('dark-now', secs[cur].classList.contains('dark')); };
   addEventListener('scroll', upd, { passive: true }); upd();
   // 動画だけを再生（大きく・最初から・音なし・操作バーつき）
@@ -628,6 +649,22 @@ addEventListener('resize', tick); tick(); seek();
   };
   addEventListener('resize', () => { clearTimeout(t); t = setTimeout(check, 260); });
   draw();
+})();
+</script>
+<script>
+// 2026-12-25：「ほかの機能」を押したら、残りの場面を出して、そこへ進む
+(() => {
+  const b = document.querySelector('.more-open button'), m = document.getElementById('qs-more');
+  if (!b || !m) return;
+  b.addEventListener('click', () => {
+    m.hidden = false; b.setAttribute('aria-expanded', 'true'); b.parentElement.hidden = true;
+    const touch = matchMedia('(pointer: coarse)').matches;   // スマホは、押した手ごたえの中で一度再生しないと、こまを送れない
+    m.querySelectorAll('video').forEach(v => { v.preload = 'auto'; v.load(); if (touch) { const p = v.play(); if (p) p.then(() => v.pause()).catch(() => {}); } });
+    dispatchEvent(new Event('resize')); dispatchEvent(new Event('scroll'));
+    const s = m.querySelector('.scene'); s.tabIndex = -1; s.focus({ preventScroll: true });
+    scrollTo({ top: s.getBoundingClientRect().top + scrollY + innerHeight * .2, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    try { gtag('event', 'qs_more_open'); } catch (e) {}
+  });
 })();
 </script>
 </body>

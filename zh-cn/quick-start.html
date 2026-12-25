@@ -236,6 +236,21 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
 @media (max-height:740px) and (min-width:761px){.hero{padding-top:28px;padding-bottom:20px}.hero p{margin-top:14px}.alt3{margin-top:14px}.alt3 li{padding:11px 12px 10px}.hero .alt3-msg{margin-top:12px}.hero .hint{margin-top:12px}}
 @media (prefers-reduced-motion:reduce){.mw i{animation:none}.mw.out i{transform:translateX(100%)}}
 </style>
+<style>
+/* 2026-12-25：はじめは 3 つだけ見せる。ほかの機能は、ボタンで開く */
+.hero .keep,.final .keep{display:block;width:fit-content;max-width:min(92vw,40em);margin:18px auto 0;padding:10px 22px;border-radius:14px;background:#E9F8F0;color:#14673F;font-size:15px;font-weight:500;line-height:1.6}
+.hero .keep b{font-weight:700}
+.final .keep{margin-top:20px;font-size:clamp(16px,1.4vw,20px);font-weight:700;padding:11px 26px}
+.more-open{text-align:center;padding:8vh 24px 10vh;background:#fff}
+.more-open button{font:inherit;font-size:18px;font-weight:700;color:#1d1d1f;background:#fff;border:2px solid #C9CDDA;border-radius:999px;padding:14px 34px;cursor:pointer}
+.more-open button:hover{border-color:#4A60D1;color:#4A60D1}
+.more-open button:focus-visible{outline:3px solid #4A60D1;outline-offset:3px}
+#qs-more[hidden]{display:none}
+@media (max-height:740px) and (min-width:761px){.hero .keep{margin-top:8px;padding:5px 18px;font-size:13.5px;line-height:1.5}}
+@media (max-width:760px){.hero .keep,.final .keep{font-size:14px;padding:9px 16px}}
+/* スマホの幅で、Alt+T の行が左右で切れる言語があった（ドイツ語など・前からあった）。折り返せるようにする */
+@media (max-width:760px){.hero p .nw{white-space:normal}}
+</style>
 </head>
 <body>
 <header id="site-header">
@@ -259,10 +274,11 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
   <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span>，打开，也能收起。</span><br><span class="nw small">Mac 上是 <span class="key">Option</span>+<span class="key">T</span></span></p>
   <ol class="alt3 rise d2"><li><span class="st">1</span><span class="mw"><i></i></span><b>按一下，在侧边打开</b></li><li><span class="st">2</span><span class="mw out"><i></i></span><b>再按一下，就收起</b></li><li><span class="st">3</span><span class="mw"><i></i></span><b>再按，马上回来</b></li></ol>
   <p class="alt3-msg rise d3" role="status" data-m0="现在就按一下试试。觉得碍事时，随时可以收起。" data-m1="打开了。再按一下就会收起。" data-m2="收起了，内容都还在。再按一下就会回来。" data-m3="准备完成。想看完整页面时，收起来就好。">现在就按一下试试。觉得碍事时，随时可以收起。</p>
+  <p class="keep rise d3"><b>安装后的 30 天内，所有功能都可以免费使用。</b><br>30 天后，仍可继续使用免费版。</p>
   <div class="hint rise d3">向下滚动，1 分钟看完 ↓</div>
 </section>
 
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#b9c6ff;--eye:#4A60D1"><div class="pin">
   <div class="eyebrow rise">标签页</div>
   <h2>所有打开的标签页，<br>都在这里。</h2>
   <p class="lead rise d1"><span class="nw">比挤在上方的标签栏</span><br><span class="nw">好找得多。</span><br><span class="nw">点一下，就跳过去。</span></p>
@@ -270,95 +286,106 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
   <div class="shot"><video src="qs-new/s01-tabs.mp4" poster="qs-new/s01-tabs.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#ffd3a8;--eye:#E07A1F"><div class="pin">
   <div class="eyebrow rise">书签</div>
   <h2>你原来的书签，<br>原样带过来。</h2>
   <p class="lead rise d1"><span class="nw">只要点</span><br><span class="nw">「从你的书签开始」。</span><br><span class="nw">原来的书签会原样保留。</span></p>
   <div class="shot"><video src="qs-new/s02-import.mp4" poster="qs-new/s02-import.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section style="--len:340vh" class="scene"><div class="pin">
-  <div class="eyebrow rise">思路</div>
-  <h2>标签页是「现在」。<br>书签是「以后」。</h2>
-  <p class="lead rise d1"><span class="nw">上方看不清的标签，这里按名字选。</span><br><span class="nw">选几个，存成书签。</span><br><span class="nw">然后关掉，上方清清爽爽。</span></p>
-  <div class="shot"><video src="qs-new/s03-bookmarks.mp4" poster="qs-new/s03-bookmarks.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
-</div></section>
-
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#ffc2cf;--eye:#E5484D"><div class="pin">
   <div class="eyebrow rise">保存</div>
   <h2>一键保存。<br>它就成了书签。</h2>
   <p class="lead rise d1"><span class="nw">放进每项工作的分组。</span><br><span class="nw">关掉或重启都不会消失。</span></p>
   <div class="shot"><video src="qs-new/s04-save.mp4" poster="qs-new/s04-save.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene"><div class="pin">
+<section class="final">
+  <h2>来，把当前标签页<br>存成一个<br><span class="grad">书签吧。</span></h2>
+  <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span> →</span> <span class="nw">最下方的「添加当前标签页」</span></p>
+  <p class="free rise d3"><span class="nw">安装后 30 天内，</span><br><span class="nw">所有功能免费。</span><br><span class="nw">无需绑定银行卡。</span></p>
+  <p class="keep rise d3">30 天后，仍可继续使用免费版。</p>
+  <a class="rise d3" href="#qs-detail">阅读完整文字指南 ›</a>
+</section>
+
+<div class="more-open"><button type="button" aria-expanded="false" aria-controls="qs-more">更多功能 ↓</button></div>
+
+<div id="qs-more" hidden>
+<section style="--len:340vh;--glow:#b8f0d5;--eye:#1E9E63" class="scene"><div class="pin">
+  <div class="eyebrow rise">思路</div>
+  <h2>标签页是「现在」。<br>书签是「以后」。</h2>
+  <p class="lead rise d1"><span class="nw">上方看不清的标签，这里按名字选。</span><br><span class="nw">选几个，存成书签。</span><br><span class="nw">然后关掉，上方清清爽爽。</span></p>
+  <div class="shot"><video src="qs-new/s03-bookmarks.mp4" poster="qs-new/s03-bookmarks.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
+</div></section>
+
+<section class="scene" style="--glow:#d7c2ff;--eye:#7C4DFF"><div class="pin">
   <div class="eyebrow rise">打开·关闭</div>
   <h2>▶ 一次全部打开。<br>■ 一次全部关闭。</h2>
   <p class="lead rise d1"><span class="nw">早上的 10 个标签，整个项目的资料。</span><br><span class="nw">关掉了，也好好保存着。</span></p>
-  <div class="shot"><video src="qs-new/s05-openclose.mp4" poster="qs-new/s05-openclose.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s05-openclose.mp4" poster="qs-new/s05-openclose.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#a9e8ff;--eye:#0E8FC2"><div class="pin">
   <div class="eyebrow rise">固定栏</div>
   <h2>每天用的网站，<br>放在手边。</h2>
   <p class="lead rise d1"><span class="nw">右键，放进固定栏。</span><br><span class="nw">点一下打开；已打开就跳过去。</span><br><span class="nw">这里还有时钟和计时器。</span></p>
-  <div class="shot"><video src="qs-new/s05b-pinbar.mp4" poster="qs-new/s05b-pinbar.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s05b-pinbar.mp4" poster="qs-new/s05b-pinbar.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene"><div class="pin">
+<section class="scene" style="--glow:#ffe59a;--eye:#C28A00"><div class="pin">
   <div class="eyebrow rise">整理</div>
   <h2>怎么分，随你。</h2>
   <p class="lead rise d1"><span class="nw">按项目、按星期、调研用。</span><br><span class="nw">文件夹里还能放文件夹。</span></p>
-  <div class="shot"><video src="qs-new/s06-folders.mp4" poster="qs-new/s06-folders.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s06-folders.mp4" poster="qs-new/s06-folders.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section style="--len:340vh" class="scene"><div class="pin">
+<section style="--len:340vh;--glow:#c4f1f9;--eye:#0B8A9E" class="scene"><div class="pin">
   <div class="eyebrow rise">批量</div>
   <h2>多选几个，<br>一次收拾好。</h2>
   <p class="lead rise d1"><span class="nw">一起移到别处。</span><br><span class="nw">在文件夹里排序。</span><br><span class="nw">整个文件夹也能嵌套。</span></p>
-  <div class="shot"><video src="qs-new/s07-select.mp4" poster="qs-new/s07-select.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s07-select.mp4" poster="qs-new/s07-select.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:300vh"><div class="pin">
+<section class="scene" style="--len:300vh;--glow:#ffd6e8;--eye:#C2185B"><div class="pin">
   <div class="eyebrow rise">用 ☆ 管理</div>
   <h2>重要的，打 ☆。<br>马上就能调出来。</h2>
   <p class="lead rise d1"><span class="nw">标签页和分组都能打 ☆。</span><br><span class="nw">一筛选，只剩重要的。</span></p>
-  <div class="shot"><video src="qs-new/s07a-star.mp4" poster="qs-new/s07a-star.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s07a-star.mp4" poster="qs-new/s07a-star.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#d4f5c4;--eye:#3B8F1E"><div class="pin">
   <div class="eyebrow rise">步骤任务</div>
   <h2>把工作拆成步骤，<br>直接排进日程。</h2>
   <p class="lead rise d1"><span class="nw">选个模板，步骤就排好。</span><br><span class="nw">做完就勾选。</span><br><span class="nw">一个按钮加到 Google 日历。</span></p>
-  <div class="shot"><video src="../en/blog/qs-new/s07b-steps.mp4" poster="../en/blog/qs-new/s07b-steps.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="../en/blog/qs-new/s07b-steps.mp4" poster="../en/blog/qs-new/s07b-steps.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#ffe2c4;--eye:#D35400"><div class="pin">
   <div class="eyebrow rise">笔记</div>
   <h2>写好的提示词，<br>传给旁边的 AI。</h2>
   <p class="lead rise d1"><span class="nw">在页面旁边写笔记。</span><br><span class="nw">点「传入」，</span><br><span class="nw">直接进入 Gemini 输入框。</span></p>
-  <div class="shot"><video src="../en/blog/qs-new/s07c-memo.mp4" poster="../en/blog/qs-new/s07c-memo.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="../en/blog/qs-new/s07c-memo.mp4" poster="../en/blog/qs-new/s07c-memo.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene" style="--len:320vh"><div class="pin">
+<section class="scene" style="--len:320vh;--glow:#fff0b3;--eye:#B7791F"><div class="pin">
   <div class="eyebrow rise">NotebookLM</div>
   <h2>找到的网页和视频，<br>一起送进 NotebookLM。</h2>
   <p class="lead rise d1"><span class="nw">选好网站和 YouTube，</span><br><span class="nw">发送到笔记本即可。</span></p>
-  <div class="shot"><video src="../en/blog/qs-new/s07d-nlm.mp4" poster="../en/blog/qs-new/s07d-nlm.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="../en/blog/qs-new/s07d-nlm.mp4" poster="../en/blog/qs-new/s07d-nlm.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene dark"><div class="pin">
+<section class="scene dark" style="--glow:initial;--eye:initial"><div class="pin">
   <div class="eyebrow rise">还能这样</div>
   <h2>收集页面的图片，<br><span class="grad">排进 PowerPoint。</span></h2>
   <p class="lead rise d1"><span class="nw">从页面收集图片，</span><br><span class="nw">直接导出。</span><br><span class="nw">做资料的准备，几秒完成。</span></p>
-  <div class="shot"><video src="qs-new/s08-images-pptx.mp4" poster="qs-new/s08-images-pptx.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s08-images-pptx.mp4" poster="qs-new/s08-images-pptx.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
 </div></section>
 
-<section class="scene dark" style="--len:380vh"><div class="pin">
+<section class="scene dark" style="--len:380vh;--glow:initial;--eye:initial"><div class="pin">
   <div class="eyebrow rise">还能这样</div>
   <h2>暂停、输入、Enter。<br><span class="grad">修改意见越积越多。</span></h2>
   <p class="lead rise d1"><span class="nw">在暂停的画面写一句。</span><br><span class="nw">画面上用编号图钉和方框。</span><br><span class="nw">最后生成 PowerPoint 修改单。</span></p>
-  <div class="shot"><video src="qs-new/s09-review.mp4" poster="qs-new/s09-review.jpg" muted loop playsinline preload="auto"></video></div><div class="bar"><i></i></div>
+  <div class="shot"><video src="qs-new/s09-review.mp4" poster="qs-new/s09-review.jpg" muted loop playsinline preload="none"></video></div><div class="bar"><i></i></div>
   
 </div></section>
 
@@ -376,13 +403,7 @@ html[lang="ja"] .hero h1,html[lang="ja"] .scene h2,html[lang="ja"] .more h2,html
   </div>
   <div class="road rise d1"><p><span class="nw">为成为 Chrome 的好搭档，</span><br><span class="nw">我们会持续开发。</span></p><p class="road-big"><span class="nw">把找东西的时间，</span><br><span class="nw"><span class="grad">变成思考的时间！</span></span></p></div>
 </section>
-
-<section class="final">
-  <h2>来，把当前标签页<br>存成一个<br><span class="grad">书签吧。</span></h2>
-  <p class="rise d2"><span class="nw"><span class="key tap">Alt</span>+<span class="key tap">T</span> →</span> <span class="nw">最下方的「添加当前标签页」</span></p>
-  <p class="free rise d3"><span class="nw">安装后 30 天内，</span><br><span class="nw">所有功能免费。</span><br><span class="nw">无需绑定银行卡。</span></p>
-  <a class="rise d3" href="#qs-detail">阅读完整文字指南 ›</a>
-</section>
+</div>
 
 <div id="qs-detail"><p class="detail-lead">以下：完整的文字指南</p>
 
@@ -578,7 +599,7 @@ function seek(now) {
   });
   requestAnimationFrame(seek);
 }
-const unlock = () => { scenes.forEach(o => { if (o.v) { const p = o.v.play(); if (p) p.then(() => o.v.pause()).catch(() => {}); } }); removeEventListener('touchstart', unlock); };
+const unlock = () => { scenes.forEach(o => { if (o.v && o.sc.getClientRects().length) { const p = o.v.play(); if (p) p.then(() => o.v.pause()).catch(() => {}); } }); removeEventListener('touchstart', unlock); };
 addEventListener('touchstart', unlock, { passive: true });
 addEventListener('scroll', tick, { passive: true });
 addEventListener('resize', tick); tick(); seek();
@@ -593,8 +614,8 @@ addEventListener('resize', tick); tick(); seek();
   const links = secs.map(s => { const a = document.createElement('a'); a.href = '#'; const c = getComputedStyle(s).getPropertyValue('--eye').trim(); if (c) a.style.setProperty('--c', c); const sp = document.createElement('span'); sp.textContent = label(s); a.appendChild(sp);
     a.addEventListener('click', e => { e.preventDefault(); const top = s.getBoundingClientRect().top + scrollY + (s.classList.contains('scene') ? innerHeight * .2 : 0); scrollTo({ top, behavior: 'smooth' }); }); nav.appendChild(a); return a; });
   const cnt = document.createElement('div'); cnt.className = 'cnt'; nav.appendChild(cnt);
-  const upd = () => { const y = scrollY + innerHeight * .5; let cur = 0; secs.forEach((s, i) => { if (s.getBoundingClientRect().top + scrollY <= y) cur = i; });
-    links.forEach((a, i) => { a.classList.toggle('on', i === cur); a.classList.toggle('done', i < cur); }); cnt.textContent = (cur + 1) + ' / ' + secs.length;
+  const upd = () => { const y = scrollY + innerHeight * .5; let cur = 0; const seen = secs.map(s => s.getClientRects().length > 0); secs.forEach((s, i) => { if (seen[i] && s.getBoundingClientRect().top + scrollY <= y) cur = i; links[i].style.display = seen[i] ? '' : 'none'; });
+    links.forEach((a, i) => { a.classList.toggle('on', i === cur); a.classList.toggle('done', i < cur); }); cnt.textContent = (cur + 1) + ' / ' + seen.filter(Boolean).length;
     document.body.classList.toggle('dark-now', secs[cur].classList.contains('dark')); };
   addEventListener('scroll', upd, { passive: true }); upd();
   // 動画だけを再生（大きく・最初から・音なし・操作バーつき）
@@ -628,6 +649,22 @@ addEventListener('resize', tick); tick(); seek();
   };
   addEventListener('resize', () => { clearTimeout(t); t = setTimeout(check, 260); });
   draw();
+})();
+</script>
+<script>
+// 2026-12-25：「ほかの機能」を押したら、残りの場面を出して、そこへ進む
+(() => {
+  const b = document.querySelector('.more-open button'), m = document.getElementById('qs-more');
+  if (!b || !m) return;
+  b.addEventListener('click', () => {
+    m.hidden = false; b.setAttribute('aria-expanded', 'true'); b.parentElement.hidden = true;
+    const touch = matchMedia('(pointer: coarse)').matches;   // スマホは、押した手ごたえの中で一度再生しないと、こまを送れない
+    m.querySelectorAll('video').forEach(v => { v.preload = 'auto'; v.load(); if (touch) { const p = v.play(); if (p) p.then(() => v.pause()).catch(() => {}); } });
+    dispatchEvent(new Event('resize')); dispatchEvent(new Event('scroll'));
+    const s = m.querySelector('.scene'); s.tabIndex = -1; s.focus({ preventScroll: true });
+    scrollTo({ top: s.getBoundingClientRect().top + scrollY + innerHeight * .2, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+    try { gtag('event', 'qs_more_open'); } catch (e) {}
+  });
 })();
 </script>
 </body>

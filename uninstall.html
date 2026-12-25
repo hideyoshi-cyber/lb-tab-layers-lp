@@ -32,6 +32,14 @@
   .note { color:var(--sub); font-size:13px; margin-top:14px; }
   .thanks { display:none; text-align:center; padding:12px 0; }
   .thanks p { margin:6px 0; }
+  .where { display:none; margin:14px 0 4px; padding:14px; border-radius:10px; background:var(--bg); }
+  .where.on { display:block; }
+  .where p { margin:0 0 8px; font-weight:700; font-size:15px; } .where p small { font-weight:400; color:var(--sub); }
+  .where label { display:inline-flex; align-items:center; gap:6px; margin:0 6px 8px 0; padding:7px 12px; border:1px solid var(--line); border-radius:999px; background:#fff; font-size:14px; cursor:pointer; }
+  .where input { accent-color:var(--accent); }
+  #tips { text-align:left; } #tips:empty { display:none; }
+  #tips p { margin:14px 0 0; padding:14px 16px; border-radius:10px; background:var(--bg); font-size:15px; }
+  #tips a { color:#B0004C; font-weight:700; white-space:nowrap; }
   .done .form { display:none; } .done .thanks { display:block; }
 </style>
 <!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
@@ -46,6 +54,7 @@
     <form class="form" id="f">
       <p class="q" data-t="q1">どうしてアンインストールしましたか？</p>
       <div id="opts"></div>
+      <div class="where" id="where"></div>
       <p class="q2"><span data-t="q2">よければ理由を教えてください</span> <small data-t="opt">（任意）</small></p>
       <textarea id="comment" maxlength="1000"></textarea>
       <button type="submit" id="send" disabled data-t="send">送信する</button>
@@ -54,6 +63,7 @@
     <div class="thanks">
       <p><strong data-t="thanks1">ありがとうございました。</strong></p>
       <p data-t="thanks2">いただいた声は、すべて読んでいます。</p>
+      <div id="tips"></div>
     </div>
   </div>
 </div>
@@ -92,6 +102,22 @@
   var TOOL_JA = { q: 'どのツールですか？（任意）', ph: '例：Chrome のタブグループ、OneTab など' };
   var TOOL_EN = { q: 'Which tool? (optional)', ph: 'e.g. Chrome tab groups, OneTab' };
 
+  // 2026-12-25：分かりにくかった人に、どこで迷ったかを聞く（任意）。答えは「よければ理由を」の欄の頭に「（迷った所：〇〇）」と付けて送る（フォームの質問は増やさない）
+  var LOST = ['何のツールか分からなかった', '使い方が分からなかった', '思っていたものと違った', 'その他'];
+  var WHERE = [
+    { v: '最初の画面', en: 'The first screen' },
+    { v: '機能やボタンが多い', en: 'Too many features or buttons' },
+    { v: '保存のしかた', en: 'How to save' },
+    { v: 'パネルの出し方・しまい方', en: 'Opening or hiding the panel' },
+    { v: '言葉の意味', en: 'The wording' }
+  ];
+  // お礼の画面で、選んだ理由に合わせて一言返す（送る中身には関係しない）
+  var TIPS = [
+    { on: ['邪魔に感じた'], ja: 'パネルは、Alt+T（Mac は Option+T）でいつでもしまえます。もう一度押すと、戻ります。', en: 'You can hide the panel any time with Alt+T (Option+T on Mac). Press it again to bring it back.' },
+    { on: ['有料だと思った・値段が合わなかった'], ja: '入れてから 30 日を過ぎても、無料版でそのまま使えます（グループは 5 つまで）。カードの登録は要りません。', en: 'After the first 30 days, you can keep using the free version (up to 5 groups). No card is needed.' },
+    { on: ['何のツールか分からなかった', '使い方が分からなかった'], ja: 'はじめ方を、3 つにまとめました。', en: 'We put the basics into three short steps.', link: { ja: '1 分で見る', en: 'See them in a minute' } }
+  ];
+
   var p = new URLSearchParams(location.search);
   var lang = (p.get('lang') || navigator.language || 'ja').toLowerCase();
   var isJa = lang.indexOf('ja') === 0;
@@ -118,6 +144,38 @@
     }
   });
 
+  var where = document.getElementById('where');
+  (function () {
+    var h = document.createElement('p'); h.textContent = isJa ? 'どこで迷いましたか？' : 'Where did you get stuck?';
+    var sm = document.createElement('small'); sm.textContent = isJa ? '（任意）' : ' (optional)'; h.appendChild(sm); where.appendChild(h);
+    WHERE.forEach(function (w) {
+      var l = document.createElement('label'), i = document.createElement('input'); i.type = 'checkbox'; i.name = 'where'; i.value = w.v;
+      l.appendChild(i); l.appendChild(document.createTextNode(isJa ? w.v : w.en)); where.appendChild(l);
+    });
+    box.addEventListener('change', function () {
+      var on = [].some.call(document.querySelectorAll('input[name=reason]:checked'), function (x) { return LOST.indexOf(x.value) >= 0; });
+      where.className = on ? 'where on' : 'where';
+    });
+  })();
+  // はじめ方のページは、その人の言語のものへ（拡張機能が入れた直後に開くページと同じ分け方）
+  function quickStart(l) {
+    if (l.indexOf('ja') === 0) return 'blog/quick-start.html';
+    if (/^zh[-_](tw|hk|mo|hant)/.test(l)) return 'zh/quick-start.html';
+    if (l.indexOf('zh') === 0) return 'zh-cn/quick-start.html';
+    if (l === 'id' || l.indexOf('id-') === 0 || l === 'in') return 'id/quick-start.html';
+    var m = /^(ko|de|fr|es|pt|it|nl|pl|tr|ru|hi|vi)/.exec(l);
+    return m ? m[1] + '/quick-start.html' : 'en/blog/quick-start.html';
+  }
+  function showTips(values) {
+    var t = document.getElementById('tips');
+    TIPS.forEach(function (x) {
+      if (!x.on.some(function (v) { return values.indexOf(v) >= 0; })) return;
+      var el = document.createElement('p'); el.textContent = isJa ? x.ja : x.en;
+      if (x.link) { var a = document.createElement('a'); a.href = quickStart(lang) + '?utm_source=uninstall_survey&utm_medium=referral'; a.textContent = isJa ? x.link.ja : x.link.en; el.appendChild(document.createTextNode(' ')); el.appendChild(a); }
+      t.appendChild(el);
+    });
+  }
+
   // 版・使った日数・言語を1つの欄にまとめる（例：2.13.2 / 3日 / ja）
   function clean(s, max) { return String(s || '').replace(/[^\w.\-]/g, '').slice(0, max); }
   var meta = [clean(p.get('v'), 20) || '?', (clean(p.get('d'), 5) || '?') + '日', clean(p.get('lang'), 10) || '?'].join(' / ');
@@ -127,14 +185,16 @@
     var picked = document.querySelectorAll('input[name=reason]:checked');
     if (!picked.length) return;
     document.getElementById('send').disabled = true;
-    var done = function () { document.getElementById('card').className = 'card done'; };
+    var values = [].map.call(picked, function (x) { return x.value; });
+    var done = function () { showTips(values); document.getElementById('card').className = 'card done'; };
     if (!FORM_ACTION || !ENTRY.reason) { done(); return; }
     var body = new URLSearchParams();
     // 「その他」は、フォームの選択肢に無い（無い言葉を送ると、回答がまるごと捨てられる）。理由の欄には送らず、書いた文の頭に印を付ける
     var other = false, otherTool = false;
     [].forEach.call(picked, function (x) { if (x.value === OTHER_TOOL) otherTool = true; if (x.value === 'その他') other = true; else body.append(ENTRY.reason, x.value); });
     var tool = otherTool ? document.getElementById('tool').value.replace(/\s+/g, ' ').trim().slice(0, 80) : '';
-    if (ENTRY.comment) body.append(ENTRY.comment, ((other ? '（その他）' : '') + (tool ? '（他のツール：' + tool + '）' : '') + document.getElementById('comment').value).slice(0, 1000));
+    var lost = where.className === 'where' ? '' : [].map.call(document.querySelectorAll('input[name=where]:checked'), function (x) { return x.value; }).join('・');
+    if (ENTRY.comment) body.append(ENTRY.comment, ((other ? '（その他）' : '') + (lost ? '（迷った所：' + lost + '）' : '') + (tool ? '（他のツール：' + tool + '）' : '') + document.getElementById('comment').value).slice(0, 1000));
     if (ENTRY.version) body.append(ENTRY.version, meta);
     // Google フォームは別のサイトなので、答えは読めない（no-cors）。送ったらお礼を出す。
     fetch(FORM_ACTION, { method: 'POST', mode: 'no-cors', body: body }).then(done, done);
