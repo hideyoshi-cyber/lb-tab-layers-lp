@@ -175,9 +175,9 @@
   transform: translateY(-2px);
   box-shadow: 0 8px 24px rgba(0,0,0,0.2);
 }
-/* スマホの幅：ボタンの文字が長いとき（ドイツ語・ロシア語・長い日本語）も、箱の中で折り返す（2026-12-25） */
+/* スマホの幅：ボタンの文字が長いときは箱の中で折り返す。箱の余白に左右 24px まで入れば収まるものは 1 行のまま真ん中に置く（2026-12-25） */
 @media (max-width: 600px) {
-  .blog-cta-box .btn { white-space: normal; max-width: 100%; box-sizing: border-box; text-wrap: balance; }
+  .blog-cta-box .btn { white-space: normal; max-width: calc(100% + 48px); margin-left: -24px; margin-right: -24px; box-sizing: border-box; text-wrap: balance; }
 }
 
 /* Blog CTA Button — large standalone button */
