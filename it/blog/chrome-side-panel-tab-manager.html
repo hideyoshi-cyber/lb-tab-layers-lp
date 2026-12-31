@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>Gestore di schede nel pannello laterale di Chrome, accanto alla pagina | LB TAB Layers Blog</title>
+  <meta name="description" content="Il pannello laterale di Chrome può ospitare le estensioni. Come funziona, come aprirlo e spostarlo, e che cosa fa lì un gestore di schede come LB TAB Layers.">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/it/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="en" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ja" href="https://tablayers.liquid-block.com/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="ko" href="https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tablayers.liquid-block.com/zh/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tablayers.liquid-block.com/zh-tw/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="de" href="https://tablayers.liquid-block.com/de/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="fr" href="https://tablayers.liquid-block.com/fr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es" href="https://tablayers.liquid-block.com/es/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es-419" href="https://tablayers.liquid-block.com/es-419/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://tablayers.liquid-block.com/pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-PT" href="https://tablayers.liquid-block.com/pt-pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="it" href="https://tablayers.liquid-block.com/it/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="nl" href="https://tablayers.liquid-block.com/nl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pl" href="https://tablayers.liquid-block.com/pl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="tr" href="https://tablayers.liquid-block.com/tr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ru" href="https://tablayers.liquid-block.com/ru/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="x-default" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <meta property="og:title" content="Un gestore di schede nel pannello laterale di Chrome"><meta property="og:description" content="Come funziona il pannello laterale di Chrome, come aprirlo e spostarlo, e perché un gestore di schede ci sta meglio che in un popup o in una scheda separata."><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/it/blog/chrome-side-panel-tab-manager.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="it_IT">
+  <meta property="article:published_time" content="2026-12-31T00:00:00+09:00">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="Un gestore di schede nel pannello laterale di Chrome"><meta name="twitter:description" content="Come funziona il pannello laterale di Chrome, come aprirlo e spostarlo, e perché un gestore di schede ci sta meglio che in un popup o in una scheda separata."><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/it/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tablayers.liquid-block.com/it/blog/"},{"@type":"ListItem","position":3,"name":"Gestore di schede nel pannello laterale","item":"https://tablayers.liquid-block.com/it/blog/chrome-side-panel-tab-manager.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"Usare un gestore di schede nel pannello laterale di Chrome: che cos’è il pannello laterale, come aprirlo e perché le schede stanno bene lì","inLanguage":"it","author":{"@type":"Organization","name":"Liquid Block Inc.","url":"https://www.liquid-block.com"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-31","image":"https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp","mainEntityOfPage":"https://tablayers.liquid-block.com/it/blog/chrome-side-panel-tab-manager.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../../favicon.png"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../blog/blog.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Le estensioni possono usare il pannello laterale di Chrome?","acceptedAnswer":{"@type":"Answer","text":"Sì. Da Chrome 114, le estensioni possono mostrare un proprio pannello nel pannello laterale. Lo scegli dal menu in alto nel pannello oppure facendo clic sull’icona dell’estensione."}},{"@type":"Question","name":"Come apro LB TAB Layers nel pannello laterale?","acceptedAnswer":{"@type":"Answer","text":"Premi Alt+T (Option+T su Mac) oppure fai clic sull’icona dell’estensione nella barra degli strumenti. Puoi cambiare la scorciatoia su chrome://extensions/shortcuts."}},{"@type":"Question","name":"Posso spostare il pannello laterale a sinistra?","acceptedAnswer":{"@type":"Answer","text":"Sì. Nelle impostazioni Aspetto di Chrome puoi scegliere se il pannello laterale compare a sinistra o a destra."}},{"@type":"Question","name":"Un gestore di schede nel pannello laterale rallenta Chrome?","acceptedAnswer":{"@type":"Answer","text":"Il pannello in sé è una sola pagina, molto più leggera di qualche scheda in più. Un gestore di schede di solito riduce l’uso di memoria nel complesso, perché ti permette di chiudere le schede senza timore."}}]}
+  </script>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+</head>
+<body>
+  <header id="site-header">
+    <nav class="nav-container">
+      <a href="https://tablayers.liquid-block.com/it/" class="logo" aria-label="LB TAB Layers"><img src="../../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a>
+      <div class="nav-links"><a href="../blog/" data-intl-blog>Blog</a>
+        <a href="../quick-start.html">Come funziona</a>
+        <a href="../#privacy">Privacy</a>
+        <a href="../#faq">FAQ</a>
+        <a href="../quick-start.html">Guida rapida</a>
+        <a href="../../en/" title="English">🌐 EN</a>
+      </div>
+      <a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=lp&amp;utm_campaign=it_nav" class="nav-cta">Aggiungi a Chrome</a>
+    </nav>
+  </header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">Guida</span><h1>Gestore di schede nel pannello laterale di Chrome: le tue schede accanto alla pagina</h1><p class="blog-meta"><time datetime="2026-12-31">31 dic 2026</time> · Liquid Block Inc. · 6 min di lettura</p></div></section>
+
+  <article class="blog-content">
+    <img src="../../blog/hero-bookmarks-panel.webp" alt="Un gestore di schede aperto nel pannello laterale di Chrome" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+
+    <p class="ai-answer">Il <strong>pannello laterale</strong> di Chrome è una colonna accanto alla pagina che può mostrare gli strumenti di Chrome, come i preferiti e l’elenco di lettura, oppure il pannello di un’estensione. Un gestore di schede nel pannello laterale resta aperto <strong>mentre navighi</strong>, così puoi salvare, trovare, aprire e chiudere le schede senza lasciare la pagina. LB TAB Layers si apre nel pannello laterale con <strong>Alt+T</strong> (Option+T su Mac) e tiene le tue schede in gruppi salvati come preferiti di Chrome.</p>
+
+    <h2>Che cos’è il pannello laterale di Chrome</h2>
+    <p>Il pannello laterale è una colonna ridimensionabile su un lato della finestra del browser. Divide lo schermo con la pagina invece di coprirla. Chrome lo usa per i propri strumenti (preferiti, elenco di lettura, modalità di lettura e altri, a seconda della versione) e, da Chrome 114, le estensioni possono metterci un proprio pannello.</p>
+    <p>Quest’ultimo punto conta per la gestione delle schede. Prima del pannello laterale, un gestore di schede aveva due posti in cui stare: un piccolo <strong>popup</strong> che si chiude appena fai clic sulla pagina, oppure una <strong>scheda separata</strong> a cui passi e da cui torni indietro. Nessuno dei due ti permette di vedere le schede e il lavoro nello stesso momento.</p>
+
+    <h2>Come aprire, spostare e ridimensionare il pannello laterale</h2>
+    <ul>
+      <li><strong>Aprilo</strong> dal pulsante del pannello laterale nella barra degli strumenti, oppure facendo clic sull’icona di un’estensione, se quell’estensione usa il pannello laterale. Molte estensioni offrono anche una scorciatoia da tastiera.</li>
+      <li><strong>Cambia pannello</strong> con il menu in alto nel pannello, che elenca gli strumenti di Chrome e le estensioni che offrono un pannello.</li>
+      <li><strong>Ridimensionalo</strong> trascinando il bordo interno.</li>
+      <li><strong>Spostalo a sinistra o a destra</strong> nelle impostazioni di Chrome, in Aspetto (posizione del pannello laterale). A sinistra va bene per chi legge partendo dal bordo sinistro; a destra dà meno fastidio.</li>
+    </ul>
+
+    <h2>Perché un gestore di schede sta bene nel pannello laterale</h2>
+    <table>
+      <thead><tr><th>Dove si trova il gestore di schede</th><th>Lo vedi mentre lavori?</th><th>Problema tipico</th></tr></thead>
+      <tbody>
+        <tr><td>Popup della barra degli strumenti</td><td>No: si chiude quando fai clic sulla pagina</td><td>Va bene per una singola azione, stanca quando devi riordinare</td></tr>
+        <tr><td>Una scheda tutta sua</td><td>No: passi avanti e indietro</td><td>Aggiunge un’altra scheda</td></tr>
+        <tr><td>La barra delle schede stessa</td><td>Sì, ma con poco spazio</td><td>I titoli delle schede si riducono a icone</td></tr>
+        <tr><td>Pannello laterale</td><td>Sì</td><td>Occupa un po’ di larghezza dello schermo</td></tr>
+      </tbody>
+    </table>
+    <p>Un elenco verticale si legge anche meglio di una barra delle schede orizzontale. I titoli hanno spazio per essere leggibili, e i gruppi si possono annidare e comprimere come cartelle.</p>
+
+    <h2>Che cosa mostra LB TAB Layers nel pannello laterale</h2>
+    <table>
+      <thead><tr><th>Area</th><th>A che cosa serve</th></tr></thead>
+      <tbody>
+        <tr><td>Barra delle modalità (in alto)</td><td>Passa tra <strong>Schede</strong>, <strong>Pulisci</strong>, <strong>Catture</strong>, <strong>AI</strong> e <strong>DB</strong></td></tr>
+        <tr><td>Ricerca e barra dei pin</td><td>Ricerca tollerante agli errori di battitura tra le schede salvate; fino a 10 siti preferiti fissati come icone</td></tr>
+        <tr><td>Elenco dei gruppi (al centro)</td><td>I tuoi gruppi e sottogruppi. ▶ apre le schede di un gruppo, ■ le chiude, + salva la scheda corrente</td></tr>
+        <tr><td>Schede singole / Cronologia (7 giorni) (in basso)</td><td>Le schede aperte non ancora salvate da nessuna parte, oppure le pagine che hai visitato negli ultimi 7 giorni (Cronologia è PRO)</td></tr>
+      </tbody>
+    </table>
+    <p>Le schede salvate hanno un aspetto diverso a seconda che siano aperte o chiuse, così capisci a colpo d’occhio che cosa c’è sullo schermo. Puoi trascinare il divisore tra l’elenco dei gruppi e l’area in basso: vedi il <a href="../../en/blog/feature-panel-layout.html">layout del pannello</a>.</p>
+
+    <h2>Che cosa puoi fare senza lasciare la pagina</h2>
+    <ul>
+      <li><strong>Salvare la pagina che stai leggendo</strong> con il + di un gruppo, oppure trascinando una scheda da Schede singole su un gruppo.</li>
+      <li><strong>Aprire qualcosa in background.</strong> Fai clic con il tasto centrale su una scheda salvata chiusa: si apre accanto alla scheda corrente senza che tu ci passi sopra, come quando fai clic con il tasto centrale su un link. Un clic con il tasto centrale su una scheda aperta la chiude.</li>
+      <li><strong>Cambiare progetto.</strong> ■ su un gruppo, ▶ su un altro. Il pannello resta dov’è mentre le schede cambiano.</li>
+      <li><strong>Fare domande sulla pagina.</strong> La modalità AI può allegare la pagina che stai guardando e riassumerla o rispondere alle domande. Con l’AI integrata in Chrome, dove il tuo Chrome la supporta, non serve una chiave API.</li>
+      <li><strong>Dare un’occhiata all’ora.</strong> L’area della barra dei pin include un orologio e un timer di lavoro.</li>
+    </ul>
+
+    <h2>In che cosa è diverso dal pannello dei preferiti di Chrome?</h2>
+    <p>Chrome sa già mostrare i tuoi preferiti nel pannello laterale, quindi è giusto chiedersi che cosa aggiunga un gestore di schede. Il pannello dei preferiti è un elenco di link salvati. Un gestore di schede conosce anche le tue schede <strong>aperte</strong>:</p>
+    <ul>
+      <li>Mostra quali pagine salvate sono aperte in questo momento e quali sono chiuse.</li>
+      <li>Può aprire o chiudere un’intera cartella di schede con un clic (▶ e ■), invece di un link alla volta.</li>
+      <li>Elenca le schede aperte che non hai ancora salvato da nessuna parte (<strong>Schede singole</strong>), così puoi riordinarle prima di chiudere la finestra.</li>
+      <li>Aggiunge cose che i preferiti non hanno, come le note su una scheda salvata e una ricerca che tollera gli errori di battitura.</li>
+    </ul>
+    <p>Poiché LB TAB Layers salva i suoi gruppi come cartelle dei preferiti, i due non si fanno concorrenza: un gruppo che crei nel pannello compare anche nel pannello dei preferiti e in Gestione preferiti di Chrome, dentro la cartella “LB TAB Layers”.</p>
+
+    <h2>Pannello laterale o sovrapposizione?</h2>
+    <p>LB TAB Layers ha due modalità di visualizzazione, che scegli nelle impostazioni:</p>
+    <ul>
+      <li><strong>Fissa (pannello laterale standard)</strong>: il pannello laterale di Chrome. La pagina si restringe per fargli spazio. È la modalità predefinita ed è gratuita.</li>
+      <li><strong>Sovrapposta</strong>: il pannello scorre sopra la pagina e si nasconde di nuovo con un pulsante, così la pagina mantiene tutta la sua larghezza. Sovrapposta è una funzione PRO (inclusa nella prova gratuita).</li>
+    </ul>
+    <p>Su un monitor largo, il pannello laterale standard è di solito la scelta più adatta: puoi lasciarlo aperto tutto il giorno. Sullo schermo piccolo di un portatile, la modalità sovrapposta fa risparmiare larghezza.</p>
+
+    <h2>Per iniziare</h2>
+    <ol>
+      <li><strong>Installa LB TAB Layers</strong> dal Chrome Web Store.</li>
+      <li><strong>Premi Alt+T</strong> (Option+T su Mac) per aprirlo nel pannello laterale. Per cambiare il tasto, vai su <code>chrome://extensions/shortcuts</code>: vedi le <a href="../../en/blog/extension-shortcut-keys.html">scorciatoie da tastiera delle estensioni</a>.</li>
+      <li><strong>Crea un gruppo</strong> con il pulsante Nuovo gruppo e trascinaci dentro qualche scheda. Nello stesso momento compare una cartella dei preferiti di Chrome con lo stesso nome.</li>
+      <li><strong>Lascia il pannello aperto</strong> mentre lavori, e chiudi le schede con ■ invece che con la × della barra delle schede.</li>
+    </ol>
+
+
+    <h2>Domande frequenti</h2>
+
+    <h3>Le estensioni possono usare il pannello laterale di Chrome?</h3>
+    <p>Sì. Da Chrome 114, le estensioni possono mostrare un proprio pannello nel pannello laterale. Lo scegli dal menu in alto nel pannello oppure facendo clic sull’icona dell’estensione.</p>
+
+    <h3>Come apro LB TAB Layers nel pannello laterale?</h3>
+    <p>Premi Alt+T (Option+T su Mac) oppure fai clic sull’icona dell’estensione nella barra degli strumenti. Puoi cambiare la scorciatoia su chrome://extensions/shortcuts.</p>
+
+    <h3>Posso spostare il pannello laterale a sinistra?</h3>
+    <p>Sì. Nelle impostazioni Aspetto di Chrome puoi scegliere se il pannello laterale compare a sinistra o a destra.</p>
+
+    <h3>Un gestore di schede nel pannello laterale rallenta Chrome?</h3>
+    <p>Il pannello in sé è una sola pagina, molto più leggera di qualche scheda in più. Un gestore di schede di solito riduce l’uso di memoria nel complesso, perché ti permette di chiudere le schede senza timore.</p>
+
+    <div class="blog-cta-box"><h3>Le tue schede, proprio accanto al tuo lavoro.</h3><p>Apri LB TAB Layers nel pannello laterale con Alt+T. Prova gratis tutte le funzioni per 3 mesi.</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?hl=it&amp;utm_source=blog&amp;utm_campaign=it_chrome-side-panel-tab-manager" class="btn">Aggiungi a Chrome gratis →</a></div>
+
+    <p><a href="../../en/blog/chrome-side-panel-tab-manager.html" lang="en" hreflang="en">English version →</a></p>
+  </article>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="../../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>Produzione video e motion graphics<br>Kobe, Giappone</p></div>
+        <div class="footer-links"><h3 class="footer-h">LB TAB Layers</h3><a href="../quick-start.html">Guida rapida</a><a href="../../en/blog/operation-guide.html">Guide (English)</a><a href="../../en/">English</a><a href="../../">日本語</a></div>
+        <div class="footer-links"><h3 class="footer-h">Liquid Block</h3><a href="https://www.liquid-block.com">liquid-block.com</a><a href="../../en/privacy-policy.html">Informativa sulla privacy</a><a href="mailto:info@liquid-block.com">Contatti</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X (@LBTabLayers)</a></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="../../script.js"></script>
+</body>
+</html>

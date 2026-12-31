@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>Tabbladbeheer in het zijpaneel van Chrome: je tabbladen naast de pagina | LB TAB Layers Blog</title>
+  <meta name="description" content="Het zijpaneel van Chrome kan extensies tonen. Hoe het werkt, hoe je het opent en verplaatst, en wat een tabbladbeheerder als LB TAB Layers daar doet.">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/nl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="en" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ja" href="https://tablayers.liquid-block.com/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="ko" href="https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tablayers.liquid-block.com/zh/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tablayers.liquid-block.com/zh-tw/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="de" href="https://tablayers.liquid-block.com/de/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="fr" href="https://tablayers.liquid-block.com/fr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es" href="https://tablayers.liquid-block.com/es/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es-419" href="https://tablayers.liquid-block.com/es-419/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://tablayers.liquid-block.com/pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-PT" href="https://tablayers.liquid-block.com/pt-pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="it" href="https://tablayers.liquid-block.com/it/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="nl" href="https://tablayers.liquid-block.com/nl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pl" href="https://tablayers.liquid-block.com/pl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="tr" href="https://tablayers.liquid-block.com/tr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ru" href="https://tablayers.liquid-block.com/ru/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="x-default" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <meta property="og:title" content="Een tabbladbeheerder in het zijpaneel van Chrome"><meta property="og:description" content="Hoe het zijpaneel van Chrome werkt, hoe je het opent en verplaatst, en waarom een tabbladbeheerder daar beter past dan in een pop-up of een apart tabblad."><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/nl/blog/chrome-side-panel-tab-manager.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="nl_NL">
+  <meta property="article:published_time" content="2026-12-31T00:00:00+09:00">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="Een tabbladbeheerder in het zijpaneel van Chrome"><meta name="twitter:description" content="Hoe het zijpaneel van Chrome werkt, hoe je het opent en verplaatst, en waarom een tabbladbeheerder daar beter past dan in een pop-up of een apart tabblad."><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/nl/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tablayers.liquid-block.com/nl/blog/"},{"@type":"ListItem","position":3,"name":"Tabbladbeheer in het zijpaneel","item":"https://tablayers.liquid-block.com/nl/blog/chrome-side-panel-tab-manager.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"Een tabbladbeheerder gebruiken in het zijpaneel van Chrome: wat het zijpaneel is, hoe je het opent en waarom tabbladen daar thuishoren","inLanguage":"nl","author":{"@type":"Organization","name":"Liquid Block Inc.","url":"https://www.liquid-block.com"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-31","image":"https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp","mainEntityOfPage":"https://tablayers.liquid-block.com/nl/blog/chrome-side-panel-tab-manager.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../../favicon.png"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../blog/blog.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Kunnen extensies het zijpaneel van Chrome gebruiken?","acceptedAnswer":{"@type":"Answer","text":"Ja. Sinds Chrome 114 kunnen extensies hun eigen paneel in het zijpaneel tonen. Je kiest het in het menu bovenaan het paneel of door op het icoon van de extensie te klikken."}},{"@type":"Question","name":"Hoe open ik LB TAB Layers in het zijpaneel?","acceptedAnswer":{"@type":"Answer","text":"Druk op Alt+T (Option+T op Mac) of klik op het icoon van de extensie in de werkbalk. De sneltoets kun je wijzigen via chrome://extensions/shortcuts."}},{"@type":"Question","name":"Kan ik het zijpaneel naar links verplaatsen?","acceptedAnswer":{"@type":"Answer","text":"Ja. In de instellingen van Chrome kun je onder Uiterlijk (Appearance) kiezen of het zijpaneel links of rechts verschijnt."}},{"@type":"Question","name":"Maakt een tabbladbeheerder in het zijpaneel Chrome trager?","acceptedAnswer":{"@type":"Answer","text":"Het paneel zelf is één pagina, een stuk lichter dan een paar extra tabbladen. Een tabbladbeheerder verlaagt het geheugengebruik over het geheel meestal, omdat je tabbladen er zonder zorgen mee kunt sluiten."}}]}
+  </script>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+</head>
+<body>
+  <header id="site-header">
+    <nav class="nav-container">
+      <a href="https://tablayers.liquid-block.com/nl/" class="logo" aria-label="LB TAB Layers"><img src="../../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a>
+      <div class="nav-links"><a href="../blog/" data-intl-blog>Blog</a>
+        <a href="../quick-start.html">Zo werkt het</a>
+        <a href="../#privacy">Privacy</a>
+        <a href="../#faq">FAQ</a>
+        <a href="../quick-start.html">Snel aan de slag</a>
+        <a href="../../en/" title="English">🌐 EN</a>
+      </div>
+      <a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=lp&amp;utm_campaign=nl_nav" class="nav-cta">Toevoegen aan Chrome</a>
+    </nav>
+  </header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">Gids</span><h1>Tabbladbeheer in het zijpaneel van Chrome: houd je tabbladen naast de pagina</h1><p class="blog-meta"><time datetime="2026-12-31">31 dec 2026</time> · Liquid Block Inc. · 6 min leestijd</p></div></section>
+
+  <article class="blog-content">
+    <img src="../../blog/hero-bookmarks-panel.webp" alt="Een tabbladbeheerder die open staat in het zijpaneel van Chrome" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+
+    <p class="ai-answer">Het <strong>zijpaneel</strong> van Chrome is een kolom naast de pagina. Het kan de eigen tools van Chrome tonen, zoals bookmarks en de leeslijst, of het paneel van een extensie. Een tabbladbeheerder in het zijpaneel blijft open <strong>terwijl je browst</strong>, zodat je tabbladen kunt opslaan, vinden, openen en sluiten zonder de pagina te verlaten. LB TAB Layers opent in het zijpaneel met <strong>Alt+T</strong> (Option+T op Mac) en bewaart je tabbladen in groepen die als Chrome-bookmarks worden opgeslagen.</p>
+
+    <h2>Wat het zijpaneel van Chrome is</h2>
+    <p>Het zijpaneel is een kolom aan één kant van het browservenster waarvan je de breedte kunt aanpassen. Het deelt het scherm met de pagina in plaats van die te bedekken. Chrome gebruikt het voor zijn eigen tools (bookmarks, de leeslijst, de leesmodus en andere, afhankelijk van je versie) en sinds Chrome 114 kunnen extensies er hun eigen paneel in plaatsen.</p>
+    <p>Dat laatste is belangrijk voor tabbladbeheer. Vóór het zijpaneel had een tabbladbeheerder twee plekken: een kleine <strong>pop-up</strong> die sluit zodra je op de pagina klikt, of een <strong>apart tabblad</strong> waar je steeds naartoe en weer vandaan schakelt. In geen van beide zie je je tabbladen en je werk tegelijk.</p>
+
+    <h2>Het zijpaneel openen, verplaatsen en breder of smaller maken</h2>
+    <ul>
+      <li><strong>Open het</strong> via de zijpaneelknop in de werkbalk, of door op het icoon van een extensie te klikken als die extensie het zijpaneel gebruikt. Veel extensies bieden ook een sneltoets.</li>
+      <li><strong>Wissel van paneel</strong> met het menu bovenaan het paneel. Daarin staan de tools van Chrome en de extensies die een paneel aanbieden.</li>
+      <li><strong>Pas de breedte aan</strong> door de binnenrand te slepen.</li>
+      <li><strong>Zet het links of rechts</strong> in de instellingen van Chrome, onder Uiterlijk (Appearance; positie van het zijpaneel). Links past bij wie vanaf de linkerrand leest; rechts zit het minder in de weg.</li>
+    </ul>
+
+    <h2>Waarom een tabbladbeheerder in het zijpaneel thuishoort</h2>
+    <table>
+      <thead><tr><th>Waar de tabbladbeheerder staat</th><th>Zichtbaar terwijl je werkt?</th><th>Typisch probleem</th></tr></thead>
+      <tbody>
+        <tr><td>Pop-up in de werkbalk</td><td>Nee: hij sluit als je op de pagina klikt</td><td>Prima voor één actie, vermoeiend bij het sorteren</td></tr>
+        <tr><td>Een eigen tabblad</td><td>Nee: je schakelt heen en weer</td><td>Weer een tabblad erbij</td></tr>
+        <tr><td>De tabbladbalk zelf</td><td>Ja, maar krap</td><td>Tabbladtitels krimpen tot iconen</td></tr>
+        <tr><td>Zijpaneel</td><td>Ja</td><td>Kost wat schermbreedte</td></tr>
+      </tbody>
+    </table>
+    <p>Een verticale lijst leest ook prettiger dan een horizontale tabbladbalk. Titels hebben ruimte om leesbaar te blijven, en groepen kun je net als mappen nesten en inklappen.</p>
+
+    <h2>Wat LB TAB Layers in het zijpaneel toont</h2>
+    <table>
+      <thead><tr><th>Gebied</th><th>Wat het doet</th></tr></thead>
+      <tbody>
+        <tr><td>Modusbalk (boven)</td><td>Wissel tussen <strong>Tabs</strong>, <strong>Opruimen</strong>, <strong>Shots</strong>, <strong>AI</strong> en <strong>DB</strong></td></tr>
+        <tr><td>Zoeken en pinbalk</td><td>Zoeken in opgeslagen tabbladen dat typefouten verdraagt; tot 10 favoriete sites vastgezet als iconen</td></tr>
+        <tr><td>Groepslijst (midden)</td><td>Je groepen en subgroepen. ▶ opent de tabbladen van een groep, ■ sluit ze, + slaat het huidige tabblad op</td></tr>
+        <tr><td>Losse tabbladen / Geschiedenis (7 dagen) (onder)</td><td>Open tabbladen die nog nergens zijn opgeslagen, of pagina’s die je in de afgelopen 7 dagen hebt bezocht (Geschiedenis is PRO)</td></tr>
+      </tbody>
+    </table>
+    <p>Opgeslagen tabbladen zien er anders uit als ze open of gesloten zijn, dus je ziet in één oogopslag wat er op je scherm staat. De scheidingslijn tussen de groepslijst en het onderste gebied kun je slepen: zie <a href="../../en/blog/feature-panel-layout.html">paneelindeling</a>.</p>
+
+    <h2>Wat je kunt doen zonder de pagina te verlaten</h2>
+    <ul>
+      <li><strong>De pagina opslaan die je leest</strong> met de + bij een groep, of sleep een tabblad vanuit Losse tabbladen naar een groep.</li>
+      <li><strong>Iets op de achtergrond openen.</strong> Klik met de middelste muisknop op een gesloten opgeslagen tabblad en het opent naast je huidige tabblad zonder dat je ernaartoe schakelt, net als wanneer je met de middelste muisknop op een link klikt. Klik je met de middelste muisknop op een open tabblad, dan sluit het.</li>
+      <li><strong>Van project wisselen.</strong> ■ bij de ene groep, ▶ bij de andere. Het paneel blijft staan terwijl de tabbladen wisselen.</li>
+      <li><strong>Vragen stellen over de pagina.</strong> De AI-modus kan de pagina die je bekijkt toevoegen en die samenvatten of vragen beantwoorden. Met de ingebouwde AI van Chrome is geen API-sleutel nodig, mits jouw Chrome die ondersteunt.</li>
+      <li><strong>Even op de klok kijken.</strong> In het gebied van de pinbalk staan een klok en een werktimer.</li>
+    </ul>
+
+    <h2>Wat is het verschil met het eigen bookmarkpaneel van Chrome?</h2>
+    <p>Chrome kan je bookmarks al in het zijpaneel tonen, dus het is een terechte vraag wat een tabbladbeheerder toevoegt. Het bookmarkpaneel is een lijst met opgeslagen links. Een tabbladbeheerder kent ook je <strong>open</strong> tabbladen:</p>
+    <ul>
+      <li>Hij laat zien welke opgeslagen pagina’s nu open zijn en welke gesloten.</li>
+      <li>Hij kan een hele map met tabbladen in één klik openen of sluiten (▶ en ■), in plaats van link voor link.</li>
+      <li>Hij toont de open tabbladen die je nog nergens hebt opgeslagen (<strong>Losse tabbladen</strong>), zodat je ze kunt sorteren voordat je het venster sluit.</li>
+      <li>Hij voegt dingen toe die bookmarks niet hebben, zoals notities bij een opgeslagen tabblad en zoeken dat typefouten verdraagt.</li>
+    </ul>
+    <p>Omdat LB TAB Layers zijn groepen als bookmarkmappen opslaat, zitten de twee elkaar niet in de weg: een groep die je in het paneel maakt, verschijnt ook in het bookmarkpaneel en in Bookmarkbeheer van Chrome, in de map ‘LB TAB Layers’.</p>
+
+    <h2>Zijpaneel of overlay?</h2>
+    <p>LB TAB Layers heeft twee weergavemodi, die je in de instellingen kiest:</p>
+    <ul>
+      <li><strong>Vast (standaard zijpaneel)</strong>: het zijpaneel van Chrome. De pagina wordt smaller om ruimte te maken. Dit is de standaardinstelling en is gratis.</li>
+      <li><strong>Overlay</strong>: het paneel schuift over de pagina en verdwijnt weer met een knop, zodat de pagina haar volle breedte houdt. Overlay is een PRO-functie (inbegrepen in de gratis proefperiode).</li>
+    </ul>
+    <p>Op een brede monitor is het standaard zijpaneel meestal de geschiktere keuze: je kunt het de hele dag open laten. Op een klein laptopscherm bespaart overlay breedte.</p>
+
+    <h2>Aan de slag</h2>
+    <ol>
+      <li><strong>Installeer LB TAB Layers</strong> vanuit de Chrome Web Store.</li>
+      <li><strong>Druk op Alt+T</strong> (Option+T op Mac) om het in het zijpaneel te openen. De toets wijzig je via <code>chrome://extensions/shortcuts</code>: zie <a href="../../en/blog/extension-shortcut-keys.html">sneltoetsen voor extensies</a>.</li>
+      <li><strong>Maak een groep</strong> met de knop Nieuwe groep en sleep er een paar tabbladen in. Tegelijk verschijnt er een Chrome-bookmarkmap met dezelfde naam.</li>
+      <li><strong>Laat het paneel open</strong> terwijl je werkt, en sluit tabbladen met ■ in plaats van met de × van de tabbladbalk.</li>
+    </ol>
+
+
+    <h2>Veelgestelde vragen</h2>
+
+    <h3>Kunnen extensies het zijpaneel van Chrome gebruiken?</h3>
+    <p>Ja. Sinds Chrome 114 kunnen extensies hun eigen paneel in het zijpaneel tonen. Je kiest het in het menu bovenaan het paneel of door op het icoon van de extensie te klikken.</p>
+
+    <h3>Hoe open ik LB TAB Layers in het zijpaneel?</h3>
+    <p>Druk op Alt+T (Option+T op Mac) of klik op het icoon van de extensie in de werkbalk. De sneltoets kun je wijzigen via chrome://extensions/shortcuts.</p>
+
+    <h3>Kan ik het zijpaneel naar links verplaatsen?</h3>
+    <p>Ja. In de instellingen van Chrome kun je onder Uiterlijk (Appearance) kiezen of het zijpaneel links of rechts verschijnt.</p>
+
+    <h3>Maakt een tabbladbeheerder in het zijpaneel Chrome trager?</h3>
+    <p>Het paneel zelf is één pagina, een stuk lichter dan een paar extra tabbladen. Een tabbladbeheerder verlaagt het geheugengebruik over het geheel meestal, omdat je tabbladen er zonder zorgen mee kunt sluiten.</p>
+
+    <div class="blog-cta-box"><h3>Je tabbladen, direct naast je werk.</h3><p>Open LB TAB Layers in het zijpaneel met Alt+T. Probeer alle functies 3 maanden gratis.</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?hl=nl&amp;utm_source=blog&amp;utm_campaign=nl_chrome-side-panel-tab-manager" class="btn">Gratis toevoegen aan Chrome →</a></div>
+
+    <p><a href="../../en/blog/chrome-side-panel-tab-manager.html" lang="en" hreflang="en">English version →</a></p>
+  </article>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="../../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>Videoproductie en motion graphics<br>Kobe, Japan</p></div>
+        <div class="footer-links"><h3 class="footer-h">LB TAB Layers</h3><a href="../quick-start.html">Snel aan de slag</a><a href="../../en/blog/operation-guide.html">Guide (English)</a><a href="../../en/">English</a><a href="../../">日本語</a></div>
+        <div class="footer-links"><h3 class="footer-h">Liquid Block</h3><a href="https://www.liquid-block.com">liquid-block.com</a><a href="../../en/privacy-policy.html">Privacybeleid</a><a href="mailto:info@liquid-block.com">Contact</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X (@LBTabLayers)</a></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="../../script.js"></script>
+</body>
+</html>

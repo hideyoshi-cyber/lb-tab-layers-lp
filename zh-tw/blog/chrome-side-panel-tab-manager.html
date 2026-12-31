@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>Chrome 側邊面板分頁管理工具：讓分頁就在網頁旁邊 | LB TAB Layers 部落格</title>
+  <meta name="description" content="Chrome 的側邊面板可以顯示擴充功能。本文說明它的運作方式、如何開啟和移動，以及 LB TAB Layers 這類側邊面板分頁管理工具在那裡能做什麼。">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/zh-tw/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="en" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ja" href="https://tablayers.liquid-block.com/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="ko" href="https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tablayers.liquid-block.com/zh/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tablayers.liquid-block.com/zh-tw/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="de" href="https://tablayers.liquid-block.com/de/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="fr" href="https://tablayers.liquid-block.com/fr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es" href="https://tablayers.liquid-block.com/es/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es-419" href="https://tablayers.liquid-block.com/es-419/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://tablayers.liquid-block.com/pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-PT" href="https://tablayers.liquid-block.com/pt-pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="it" href="https://tablayers.liquid-block.com/it/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="nl" href="https://tablayers.liquid-block.com/nl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pl" href="https://tablayers.liquid-block.com/pl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="tr" href="https://tablayers.liquid-block.com/tr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ru" href="https://tablayers.liquid-block.com/ru/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="x-default" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <meta property="og:title" content="Chrome 側邊面板中的分頁管理工具"><meta property="og:description" content="Chrome 側邊面板如何運作、如何開啟和移動，以及為什麼分頁管理工具放在側邊面板比放在彈出式視窗或另一個分頁更合適。"><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/zh-tw/blog/chrome-side-panel-tab-manager.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="zh_TW">
+  <meta property="article:published_time" content="2026-12-31T00:00:00+09:00">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="Chrome 側邊面板中的分頁管理工具"><meta name="twitter:description" content="Chrome 側邊面板如何運作、如何開啟和移動，以及為什麼分頁管理工具放在側邊面板比放在彈出式視窗或另一個分頁更合適。"><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/zh-tw/"},{"@type":"ListItem","position":2,"name":"部落格","item":"https://tablayers.liquid-block.com/zh-tw/blog/"},{"@type":"ListItem","position":3,"name":"側邊面板分頁管理工具","item":"https://tablayers.liquid-block.com/zh-tw/blog/chrome-side-panel-tab-manager.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"在 Chrome 側邊面板中使用分頁管理工具——側邊面板是什麼、如何開啟，以及為什麼分頁適合放在那裡","inLanguage":"zh-Hant","author":{"@type":"Organization","name":"Liquid Block Inc.","url":"https://www.liquid-block.com"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-31","image":"https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp","mainEntityOfPage":"https://tablayers.liquid-block.com/zh-tw/blog/chrome-side-panel-tab-manager.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../../favicon.png"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../blog/blog.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"擴充功能可以使用 Chrome 的側邊面板嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。從 Chrome 114 開始，擴充功能可以在側邊面板中顯示自己的面板。你可以從面板頂端的選單選擇，或按一下擴充功能的圖示。"}},{"@type":"Question","name":"如何在側邊面板中開啟 LB TAB Layers？","acceptedAnswer":{"@type":"Answer","text":"按 Alt+T（Mac 為 Option+T），或按一下工具列上的擴充功能圖示。快速鍵可以在 chrome://extensions/shortcuts 變更。"}},{"@type":"Question","name":"可以把側邊面板移到左側嗎？","acceptedAnswer":{"@type":"Answer","text":"可以。在 Chrome 的「外觀」設定中，可以選擇側邊面板顯示在左側還是右側。"}},{"@type":"Question","name":"側邊面板分頁管理工具會拖慢 Chrome 嗎？","acceptedAnswer":{"@type":"Answer","text":"面板本身只是一個頁面，比多開幾個分頁輕得多。分頁管理工具讓你可以放心關閉分頁，所以整體的記憶體用量通常會減少。"}}]}
+  </script>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+</head>
+<body>
+  <header id="site-header">
+    <nav class="nav-container">
+      <a href="https://tablayers.liquid-block.com/zh-tw/" class="logo" aria-label="LB TAB Layers"><img src="../../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a>
+      <div class="nav-links"><a href="../blog/" data-intl-blog>部落格</a>
+        <a href="../../zh/quick-start.html">使用方式</a>
+        <a href="../#privacy">隱私</a>
+        <a href="../#faq">FAQ</a>
+        <a href="../../zh/quick-start.html">快速入門</a>
+        <a href="../../en/" title="English">🌐 EN</a>
+      </div>
+      <a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=lp&amp;utm_campaign=zhtw_nav" class="nav-cta">加到 Chrome</a>
+    </nav>
+  </header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">指南</span><h1>Chrome 側邊面板分頁管理工具：讓分頁就在網頁旁邊</h1><p class="blog-meta"><time datetime="2026-12-31">2026年12月31日</time> · Liquid Block Inc. · 閱讀約 6 分鐘</p></div></section>
+
+  <article class="blog-content">
+    <img src="../../blog/hero-bookmarks-panel.webp" alt="在 Chrome 側邊面板中開啟的分頁管理工具" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+
+    <p class="ai-answer">Chrome 的<strong>側邊面板</strong>是網頁旁邊的一欄，可以顯示 Chrome 內建的工具（例如書籤和閱讀清單），也可以顯示擴充功能的面板。側邊面板分頁管理工具會<strong>在你瀏覽時</strong>保持開啟，所以不必離開目前的網頁，就能儲存、尋找、開啟和關閉分頁。LB TAB Layers 可用 <strong>Alt+T</strong>（Mac 為 Option+T）在側邊面板中開啟，並把分頁放進以 Chrome 書籤形式儲存的群組裡。</p>
+
+    <h2>Chrome 側邊面板是什麼</h2>
+    <p>側邊面板是瀏覽器視窗一側可以調整寬度的一欄。它和網頁共用畫面，而不是蓋住網頁。Chrome 用它來顯示內建的工具——書籤、閱讀清單、閱讀模式等，實際項目視版本而定——從 Chrome 114 開始，擴充功能也可以在這裡放自己的面板。</p>
+    <p>對分頁管理來說，最後這一點很重要。在有側邊面板之前，分頁管理工具只有兩個地方可放：一點網頁就會關閉的小<strong>彈出式視窗</strong>，或是需要來回切換的<strong>獨立分頁</strong>。兩者都沒辦法讓你同時看到分頁和手邊的工作。</p>
+
+    <h2>如何開啟、移動側邊面板和調整寬度</h2>
+    <ul>
+      <li><strong>開啟</strong>：按一下工具列上的側邊面板按鈕；如果某個擴充功能使用側邊面板，也可以按一下它的圖示。許多擴充功能也提供鍵盤快速鍵。</li>
+      <li><strong>切換面板</strong>：使用面板頂端的選單，其中會列出 Chrome 的工具和提供面板的擴充功能。</li>
+      <li><strong>調整寬度</strong>：拖曳面板內側的邊緣。</li>
+      <li><strong>移到左側或右側</strong>：在 Chrome 設定的「外觀」中選擇側邊面板的位置。習慣從左邊開始看的人適合放左側；放右側則比較不礙事。</li>
+    </ul>
+
+    <h2>為什麼分頁管理工具適合放在側邊面板</h2>
+    <table>
+      <thead><tr><th>分頁管理工具放在哪裡</th><th>工作時看得到嗎？</th><th>常見問題</th></tr></thead>
+      <tbody>
+        <tr><td>工具列彈出式視窗</td><td>看不到——點網頁就會關閉</td><td>做一個動作還可以，整理起來很累</td></tr>
+        <tr><td>獨立的分頁</td><td>看不到——需要來回切換</td><td>又多了一個分頁</td></tr>
+        <tr><td>分頁列本身</td><td>看得到，但很擠</td><td>分頁標題會縮到只剩圖示</td></tr>
+        <tr><td>側邊面板</td><td>看得到</td><td>會占用一些畫面寬度</td></tr>
+      </tbody>
+    </table>
+    <p>直向的清單也比橫向的分頁列容易閱讀。標題有足夠的空間顯示，群組還可以像資料夾一樣分層和收合。</p>
+
+    <h2>LB TAB Layers 在側邊面板中顯示什麼</h2>
+    <table>
+      <thead><tr><th>區域</th><th>功能</th></tr></thead>
+      <tbody>
+        <tr><td>模式列（頂端）</td><td>在<strong>分頁</strong>、<strong>整理</strong>、<strong>截圖</strong>、<strong>AI</strong> 和 <strong>DB</strong> 之間切換</td></tr>
+        <tr><td>搜尋與釘選列</td><td>可容許錯字的已儲存分頁搜尋；最多可把 10 個常用網站釘選為圖示</td></tr>
+        <tr><td>群組清單（中間）</td><td>你的群組和子群組。▶ 開啟群組中的分頁，■ 關閉它們，+ 儲存目前的分頁</td></tr>
+        <tr><td>獨立分頁 / 歷史（1週）（底部）</td><td>還沒儲存到任何地方的開啟中分頁，或過去 7 天造訪過的網頁（歷史為 PRO 功能）</td></tr>
+      </tbody>
+    </table>
+    <p>已儲存的分頁在開啟和關閉時看起來不一樣，一眼就能看出畫面上有什麼。群組清單和底部區域之間的分隔線可以拖曳——請參閱<a href="../../en/blog/feature-panel-layout.html">面板版面配置</a>。</p>
+
+    <h2>不必離開網頁就能做的事</h2>
+    <ul>
+      <li><strong>儲存正在閱讀的網頁</strong>：按群組上的 +，或把分頁從獨立分頁拖曳到群組上。</li>
+      <li><strong>在背景開啟</strong>：用滑鼠中鍵按一下已關閉的已儲存分頁，它會在目前分頁旁邊開啟，但不會切換過去——就像用中鍵按連結一樣。用中鍵按開啟中的分頁則會關閉它。</li>
+      <li><strong>切換專案</strong>：在一個群組上按 ■，在另一個群組上按 ▶。分頁更換時，面板會留在原位。</li>
+      <li><strong>針對網頁提問</strong>：AI 模式可以附上你正在看的網頁，並摘要內容或回答問題。如果你的 Chrome 支援 Chrome 內建 AI，就不需要 API 金鑰。</li>
+      <li><strong>看一眼時間</strong>：釘選列區域有時鐘和工作計時器。</li>
+    </ul>
+
+    <h2>這和 Chrome 內建的書籤面板有什麼不同？</h2>
+    <p>Chrome 本來就能在側邊面板中顯示書籤，所以會想問分頁管理工具多了什麼，也很合理。書籤面板是一份已儲存連結的清單。分頁管理工具還知道你<strong>開啟中</strong>的分頁：</p>
+    <ul>
+      <li>它會顯示哪些已儲存的網頁現在是開啟的，哪些已關閉。</li>
+      <li>它能按一下（▶ 和 ■）就開啟或關閉整個資料夾的分頁，而不是一次一個連結。</li>
+      <li>它會列出還沒儲存到任何地方的開啟中分頁（<strong>獨立分頁</strong>），方便你在關閉視窗前整理。</li>
+      <li>它加入了書籤沒有的功能，例如為已儲存的分頁加上備註，以及可容許錯字的搜尋。</li>
+    </ul>
+    <p>由於 LB TAB Layers 把群組儲存為書籤資料夾，兩者並不衝突：你在面板中建立的群組，也會出現在 Chrome 的書籤面板和書籤管理工具中的「LB TAB Layers」資料夾裡。</p>
+
+    <h2>側邊面板還是覆蓋？</h2>
+    <p>LB TAB Layers 有兩種顯示模式，可在設定中選擇：</p>
+    <ul>
+      <li><strong>固定（標準側邊面板）</strong>——Chrome 的側邊面板。網頁會變窄來騰出空間。這是預設模式，可免費使用。</li>
+      <li><strong>覆蓋</strong>——面板會滑到網頁上方，按一下按鈕就能再次隱藏，所以網頁能保持完整寬度。覆蓋是 PRO 功能（包含在免費試用中）。</li>
+    </ul>
+    <p>在寬螢幕上，標準側邊面板通常是比較好的選擇：可以整天開著。在筆電的小螢幕上，覆蓋模式能省下寬度。</p>
+
+    <h2>開始使用</h2>
+    <ol>
+      <li>從 Chrome 線上應用程式商店<strong>安裝 LB TAB Layers</strong>。</li>
+      <li><strong>按 Alt+T</strong>（Mac 為 Option+T）在側邊面板中開啟它。要變更按鍵，請前往 <code>chrome://extensions/shortcuts</code>——請參閱<a href="../../en/blog/extension-shortcut-keys.html">擴充功能鍵盤快速鍵</a>。</li>
+      <li>用「新增群組」按鈕<strong>建立群組</strong>，再把幾個分頁拖曳進去。同名的 Chrome 書籤資料夾會同時出現。</li>
+      <li>工作時<strong>讓面板保持開啟</strong>，並用 ■ 而不是分頁列上的 × 來關閉分頁。</li>
+    </ol>
+
+
+    <h2>常見問題</h2>
+
+    <h3>擴充功能可以使用 Chrome 的側邊面板嗎？</h3>
+    <p>可以。從 Chrome 114 開始，擴充功能可以在側邊面板中顯示自己的面板。你可以從面板頂端的選單選擇，或按一下擴充功能的圖示。</p>
+
+    <h3>如何在側邊面板中開啟 LB TAB Layers？</h3>
+    <p>按 Alt+T（Mac 為 Option+T），或按一下工具列上的擴充功能圖示。快速鍵可以在 chrome://extensions/shortcuts 變更。</p>
+
+    <h3>可以把側邊面板移到左側嗎？</h3>
+    <p>可以。在 Chrome 的「外觀」設定中，可以選擇側邊面板顯示在左側還是右側。</p>
+
+    <h3>側邊面板分頁管理工具會拖慢 Chrome 嗎？</h3>
+    <p>面板本身只是一個頁面，比多開幾個分頁輕得多。分頁管理工具讓你可以放心關閉分頁，所以整體的記憶體用量通常會減少。</p>
+
+    <div class="blog-cta-box"><h3>你的分頁，就在工作旁邊。</h3><p>按 Alt+T 在側邊面板中開啟 LB TAB Layers。可免費試用所有功能 3 個月。</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?hl=zh-TW&amp;utm_source=blog&amp;utm_campaign=zh-tw_chrome-side-panel-tab-manager" class="btn">免費加到 Chrome →</a></div>
+
+    <p><a href="../../en/blog/chrome-side-panel-tab-manager.html" lang="en" hreflang="en">English version →</a></p>
+  </article>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="../../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>影片與動態圖像製作<br>日本神戶</p></div>
+        <div class="footer-links"><h3 class="footer-h">LB TAB Layers</h3><a href="../../zh/quick-start.html">快速入門</a><a href="../../en/blog/operation-guide.html">Guide (English)</a><a href="../../en/">English</a><a href="../../">日本語</a></div>
+        <div class="footer-links"><h3 class="footer-h">Liquid Block</h3><a href="https://www.liquid-block.com">liquid-block.com</a><a href="../../en/privacy-policy.html">隱私權政策</a><a href="mailto:info@liquid-block.com">聯絡我們</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X (@LBTabLayers)</a></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="../../script.js"></script>
+</body>
+</html>

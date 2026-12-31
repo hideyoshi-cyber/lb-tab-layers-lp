@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>Менеджер вкладок в боковой панели Chrome: вкладки рядом со страницей | LB TAB Layers Блог</title>
+  <meta name="description" content="В боковой панели Chrome могут работать расширения. Как она устроена, как её открыть и переместить и что в ней делает менеджер вкладок, такой как LB TAB Layers.">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/ru/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="en" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ja" href="https://tablayers.liquid-block.com/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="ko" href="https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tablayers.liquid-block.com/zh/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tablayers.liquid-block.com/zh-tw/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="de" href="https://tablayers.liquid-block.com/de/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="fr" href="https://tablayers.liquid-block.com/fr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es" href="https://tablayers.liquid-block.com/es/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es-419" href="https://tablayers.liquid-block.com/es-419/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://tablayers.liquid-block.com/pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-PT" href="https://tablayers.liquid-block.com/pt-pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="it" href="https://tablayers.liquid-block.com/it/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="nl" href="https://tablayers.liquid-block.com/nl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pl" href="https://tablayers.liquid-block.com/pl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="tr" href="https://tablayers.liquid-block.com/tr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ru" href="https://tablayers.liquid-block.com/ru/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="x-default" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <meta property="og:title" content="Менеджер вкладок в боковой панели Chrome"><meta property="og:description" content="Как работает боковая панель Chrome, как её открыть и переместить и почему менеджеру вкладок там удобнее, чем во всплывающем окне или отдельной вкладке."><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/ru/blog/chrome-side-panel-tab-manager.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="ru_RU">
+  <meta property="article:published_time" content="2026-12-31T00:00:00+09:00">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="Менеджер вкладок в боковой панели Chrome"><meta name="twitter:description" content="Как работает боковая панель Chrome, как её открыть и переместить и почему менеджеру вкладок там удобнее, чем во всплывающем окне или отдельной вкладке."><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/ru/"},{"@type":"ListItem","position":2,"name":"Блог","item":"https://tablayers.liquid-block.com/ru/blog/"},{"@type":"ListItem","position":3,"name":"Менеджер вкладок в боковой панели","item":"https://tablayers.liquid-block.com/ru/blog/chrome-side-panel-tab-manager.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"Менеджер вкладок в боковой панели Chrome: что такое боковая панель, как её открыть и почему вкладкам там самое место","inLanguage":"ru","author":{"@type":"Organization","name":"Liquid Block Inc.","url":"https://www.liquid-block.com"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-31","image":"https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp","mainEntityOfPage":"https://tablayers.liquid-block.com/ru/blog/chrome-side-panel-tab-manager.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../../favicon.png"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../blog/blog.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Могут ли расширения использовать боковую панель Chrome?","acceptedAnswer":{"@type":"Answer","text":"Да. Начиная с Chrome 114 расширения могут показывать собственную панель в боковой панели. Её можно выбрать в меню в верхней части панели или нажав на значок расширения."}},{"@type":"Question","name":"Как открыть LB TAB Layers в боковой панели?","acceptedAnswer":{"@type":"Answer","text":"Нажмите Alt+T (Option+T на Mac) или нажмите на значок расширения на панели инструментов. Сочетание клавиш можно изменить на странице chrome://extensions/shortcuts."}},{"@type":"Question","name":"Можно ли переместить боковую панель влево?","acceptedAnswer":{"@type":"Answer","text":"Да. В настройках Chrome, в разделе «Внешний вид», можно выбрать, где будет отображаться боковая панель: слева или справа."}},{"@type":"Question","name":"Замедляет ли Chrome менеджер вкладок в боковой панели?","acceptedAnswer":{"@type":"Answer","text":"Сама панель — это одна страница, она намного легче нескольких лишних вкладок. Менеджер вкладок обычно снижает общее потребление памяти, потому что с ним можно закрывать вкладки без опасений."}}]}
+  </script>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+</head>
+<body>
+  <header id="site-header">
+    <nav class="nav-container">
+      <a href="https://tablayers.liquid-block.com/ru/" class="logo" aria-label="LB TAB Layers"><img src="../../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a>
+      <div class="nav-links"><a href="../blog/" data-intl-blog>Блог</a>
+        <a href="../quick-start.html">Как это работает</a>
+        <a href="../#privacy">Конфиденциальность</a>
+        <a href="../#faq">FAQ</a>
+        <a href="../quick-start.html">Быстрый старт</a>
+        <a href="../../en/" title="English">🌐 EN</a>
+      </div>
+      <a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=lp&amp;utm_campaign=ru_nav" class="nav-cta">Установить в Chrome</a>
+    </nav>
+  </header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">Руководство</span><h1>Менеджер вкладок в боковой панели Chrome: держите вкладки рядом со страницей</h1><p class="blog-meta"><time datetime="2026-12-31">31 дек. 2026 г.</time> · Liquid Block Inc. · 6 мин чтения</p></div></section>
+
+  <article class="blog-content">
+    <img src="../../blog/hero-bookmarks-panel.webp" alt="Менеджер вкладок, открытый в боковой панели Chrome" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+
+    <p class="ai-answer"><strong>Боковая панель</strong> Chrome — это колонка рядом со страницей. В ней могут отображаться собственные инструменты Chrome, например закладки и список для чтения, или панель расширения. Менеджер вкладок в боковой панели остаётся открытым, <strong>пока вы просматриваете сайты</strong>, поэтому сохранять, находить, открывать и закрывать вкладки можно, не уходя со страницы. LB TAB Layers открывается в боковой панели сочетанием <strong>Alt+T</strong> (Option+T на Mac) и хранит вкладки в группах, сохранённых как закладки Chrome.</p>
+
+    <h2>Что такое боковая панель Chrome</h2>
+    <p>Боковая панель — это колонка с изменяемой шириной у одного из краёв окна браузера. Она делит экран со страницей, а не закрывает её. Chrome использует её для собственных инструментов (закладки, список для чтения, режим чтения и другие, в зависимости от версии), а начиная с Chrome 114 расширения могут размещать там свою панель.</p>
+    <p>Последнее важно для управления вкладками. До боковой панели у менеджера вкладок было два места: маленькое <strong>всплывающее окно</strong>, которое закрывается, как только вы нажимаете на страницу, или <strong>отдельная вкладка</strong>, на которую приходится переключаться туда и обратно. Ни то, ни другое не позволяет одновременно видеть вкладки и свою работу.</p>
+
+    <h2>Как открыть боковую панель, переместить её и изменить ширину</h2>
+    <ul>
+      <li><strong>Откройте её</strong> кнопкой боковой панели на панели инструментов или нажмите на значок расширения, если оно использует боковую панель. Во многих расширениях есть и сочетание клавиш.</li>
+      <li><strong>Переключайте панели</strong> через меню в верхней части панели: в нём перечислены инструменты Chrome и расширения, у которых есть панель.</li>
+      <li><strong>Измените ширину</strong>, потянув за внутренний край.</li>
+      <li><strong>Переместите её влево или вправо</strong> в настройках Chrome, в разделе «Внешний вид» (положение боковой панели). Слева удобно тем, кто читает от левого края; справа она меньше мешает.</li>
+    </ul>
+
+    <h2>Почему менеджеру вкладок место в боковой панели</h2>
+    <table>
+      <thead><tr><th>Где находится менеджер вкладок</th><th>Видно ли его во время работы?</th><th>Типичная проблема</th></tr></thead>
+      <tbody>
+        <tr><td>Всплывающее окно на панели инструментов</td><td>Нет: закрывается при нажатии на страницу</td><td>Годится для одного действия, утомляет при сортировке</td></tr>
+        <tr><td>Собственная вкладка</td><td>Нет: приходится переключаться туда и обратно</td><td>Добавляет ещё одну вкладку</td></tr>
+        <tr><td>Сама панель вкладок</td><td>Да, но тесно</td><td>Заголовки вкладок сжимаются до значков</td></tr>
+        <tr><td>Боковая панель</td><td>Да</td><td>Занимает часть ширины экрана</td></tr>
+      </tbody>
+    </table>
+    <p>Вертикальный список к тому же читается легче, чем горизонтальная панель вкладок. Заголовкам хватает места, чтобы их можно было прочитать, а группы можно вкладывать друг в друга и сворачивать, как папки.</p>
+
+    <h2>Что LB TAB Layers показывает в боковой панели</h2>
+    <table>
+      <thead><tr><th>Область</th><th>Что она делает</th></tr></thead>
+      <tbody>
+        <tr><td>Панель режимов (вверху)</td><td>Переключение между режимами <strong>Вкладки</strong>, <strong>Очистка</strong>, <strong>Снимки</strong>, <strong>AI</strong> и <strong>Панель</strong></td></tr>
+        <tr><td>Поиск и панель закреплённых</td><td>Поиск по сохранённым вкладкам, терпимый к опечаткам; до 10 избранных сайтов, закреплённых в виде значков</td></tr>
+        <tr><td>Список групп (в середине)</td><td>Ваши группы и подгруппы. ▶ открывает вкладки группы, ■ закрывает их, + сохраняет текущую вкладку</td></tr>
+        <tr><td>Отдельные вкладки / История (7 дней) (внизу)</td><td>Открытые вкладки, которые ещё нигде не сохранены, или страницы, которые вы посещали за последние 7 дней (История доступна в PRO)</td></tr>
+      </tbody>
+    </table>
+    <p>Открытые и закрытые сохранённые вкладки выглядят по-разному, так что с одного взгляда понятно, что сейчас на экране. Разделитель между списком групп и нижней областью можно перетаскивать: см. <a href="../../en/blog/feature-panel-layout.html">компоновку панели</a>.</p>
+
+    <h2>Что можно делать, не уходя со страницы</h2>
+    <ul>
+      <li><strong>Сохранить страницу, которую вы читаете</strong>, кнопкой + на группе или перетащить вкладку из раздела «Отдельные вкладки» на группу.</li>
+      <li><strong>Открыть что-нибудь в фоне.</strong> Нажмите средней кнопкой мыши на закрытую сохранённую вкладку, и она откроется рядом с текущей вкладкой без переключения на неё, как при нажатии средней кнопкой на ссылку. Нажатие средней кнопкой на открытую вкладку закрывает её.</li>
+      <li><strong>Сменить проект.</strong> ■ на одной группе, ▶ на другой. Панель остаётся на месте, а вкладки меняются.</li>
+      <li><strong>Задать вопрос о странице.</strong> Режим AI может прикрепить страницу, которую вы просматриваете, и кратко пересказать её или ответить на вопросы. Со встроенным ИИ Chrome, если ваш Chrome его поддерживает, ключ API не нужен.</li>
+      <li><strong>Взглянуть на время.</strong> В области панели закреплённых есть часы и рабочий таймер.</li>
+    </ul>
+
+    <h2>Чем это отличается от панели закладок самого Chrome?</h2>
+    <p>Chrome уже умеет показывать закладки в боковой панели, поэтому вопрос, что добавляет менеджер вкладок, вполне уместен. Панель закладок — это список сохранённых ссылок. Менеджер вкладок знает ещё и о ваших <strong>открытых</strong> вкладках:</p>
+    <ul>
+      <li>Он показывает, какие сохранённые страницы открыты прямо сейчас, а какие закрыты.</li>
+      <li>Он может открыть или закрыть целую папку вкладок одним нажатием (▶ и ■), а не по одной ссылке.</li>
+      <li>Он выводит список открытых вкладок, которые вы ещё нигде не сохранили (<strong>Отдельные вкладки</strong>), чтобы их можно было разобрать до закрытия окна.</li>
+      <li>Он добавляет то, чего нет у закладок, например заметки к сохранённой вкладке и поиск, терпимый к опечаткам.</li>
+    </ul>
+    <p>LB TAB Layers хранит группы как папки закладок, поэтому одно другому не мешает: группа, созданная в панели, появляется и в панели закладок, и в диспетчере закладок Chrome, в папке «LB TAB Layers».</p>
+
+    <h2>Боковая панель или режим «Поверх»?</h2>
+    <p>У LB TAB Layers два режима отображения, они выбираются в настройках:</p>
+    <ul>
+      <li><strong>Закреплённая (стандартная боковая панель)</strong>: боковая панель Chrome. Страница сужается, чтобы освободить место. Это режим по умолчанию, и он бесплатный.</li>
+      <li><strong>Поверх</strong>: панель выезжает поверх страницы и снова скрывается по кнопке, поэтому страница сохраняет полную ширину. «Поверх» — это функция PRO (входит в бесплатный пробный период).</li>
+    </ul>
+    <p>На широком мониторе стандартная боковая панель обычно подходит больше: её можно держать открытой весь день. На небольшом экране ноутбука режим «Поверх» экономит ширину.</p>
+
+    <h2>С чего начать</h2>
+    <ol>
+      <li><strong>Установите LB TAB Layers</strong> из Интернет-магазина Chrome.</li>
+      <li><strong>Нажмите Alt+T</strong> (Option+T на Mac), чтобы открыть расширение в боковой панели. Чтобы изменить клавишу, перейдите на страницу <code>chrome://extensions/shortcuts</code>: см. <a href="../../en/blog/extension-shortcut-keys.html">сочетания клавиш для расширений</a>.</li>
+      <li><strong>Создайте группу</strong> кнопкой «Новая группа» и перетащите в неё несколько вкладок. Одновременно появится папка закладок Chrome с тем же названием.</li>
+      <li><strong>Оставьте панель открытой</strong>, пока работаете, и закрывайте вкладки кнопкой ■, а не крестиком × на панели вкладок.</li>
+    </ol>
+
+
+    <h2>Частые вопросы</h2>
+
+    <h3>Могут ли расширения использовать боковую панель Chrome?</h3>
+    <p>Да. Начиная с Chrome 114 расширения могут показывать собственную панель в боковой панели. Её можно выбрать в меню в верхней части панели или нажав на значок расширения.</p>
+
+    <h3>Как открыть LB TAB Layers в боковой панели?</h3>
+    <p>Нажмите Alt+T (Option+T на Mac) или нажмите на значок расширения на панели инструментов. Сочетание клавиш можно изменить на странице chrome://extensions/shortcuts.</p>
+
+    <h3>Можно ли переместить боковую панель влево?</h3>
+    <p>Да. В настройках Chrome, в разделе «Внешний вид», можно выбрать, где будет отображаться боковая панель: слева или справа.</p>
+
+    <h3>Замедляет ли Chrome менеджер вкладок в боковой панели?</h3>
+    <p>Сама панель — это одна страница, она намного легче нескольких лишних вкладок. Менеджер вкладок обычно снижает общее потребление памяти, потому что с ним можно закрывать вкладки без опасений.</p>
+
+    <div class="blog-cta-box"><h3>Ваши вкладки — прямо рядом с работой.</h3><p>Откройте LB TAB Layers в боковой панели сочетанием Alt+T. Пробуйте все функции бесплатно 3 месяца.</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?hl=ru&amp;utm_source=blog&amp;utm_campaign=ru_chrome-side-panel-tab-manager" class="btn">Установить в Chrome бесплатно →</a></div>
+
+    <p><a href="../../en/blog/chrome-side-panel-tab-manager.html" lang="en" hreflang="en">English version →</a></p>
+  </article>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="../../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>Производство видео и моушн-графики<br>Кобе, Япония</p></div>
+        <div class="footer-links"><h3 class="footer-h">LB TAB Layers</h3><a href="../quick-start.html">Быстрый старт</a><a href="../../en/blog/operation-guide.html">Guide (English)</a><a href="../../en/">English</a><a href="../../">日本語</a></div>
+        <div class="footer-links"><h3 class="footer-h">Liquid Block</h3><a href="https://www.liquid-block.com">liquid-block.com</a><a href="../../en/privacy-policy.html">Политика конфиденциальности</a><a href="mailto:info@liquid-block.com">Контакты</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X (@LBTabLayers)</a></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="../../script.js"></script>
+</body>
+</html>

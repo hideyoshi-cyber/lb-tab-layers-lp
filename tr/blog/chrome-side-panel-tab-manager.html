@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>Chrome Yan Panelinde Sekme Yöneticisi: Sekmeleriniz Sayfanın Yanında | LB TAB Layers Blog</title>
+  <meta name="description" content="Chrome’un yan paneli uzantıları barındırabilir. Nasıl çalışır, nasıl açılır ve taşınır, LB TAB Layers gibi bir yan panel sekme yöneticisi orada ne yapar.">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/tr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="en" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ja" href="https://tablayers.liquid-block.com/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="ko" href="https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tablayers.liquid-block.com/zh/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tablayers.liquid-block.com/zh-tw/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="de" href="https://tablayers.liquid-block.com/de/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="fr" href="https://tablayers.liquid-block.com/fr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es" href="https://tablayers.liquid-block.com/es/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es-419" href="https://tablayers.liquid-block.com/es-419/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://tablayers.liquid-block.com/pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-PT" href="https://tablayers.liquid-block.com/pt-pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="it" href="https://tablayers.liquid-block.com/it/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="nl" href="https://tablayers.liquid-block.com/nl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pl" href="https://tablayers.liquid-block.com/pl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="tr" href="https://tablayers.liquid-block.com/tr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ru" href="https://tablayers.liquid-block.com/ru/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="x-default" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <meta property="og:title" content="Chrome’un yan panelinde bir sekme yöneticisi"><meta property="og:description" content="Chrome’un yan paneli nasıl çalışır, nasıl açılır ve taşınır, sekme yöneticisi oraya neden bir pop-up’tan ya da ayrı bir sekmeden daha iyi uyar."><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/tr/blog/chrome-side-panel-tab-manager.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="tr_TR">
+  <meta property="article:published_time" content="2026-12-31T00:00:00+09:00">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="Chrome’un yan panelinde bir sekme yöneticisi"><meta name="twitter:description" content="Chrome’un yan paneli nasıl çalışır, nasıl açılır ve taşınır, sekme yöneticisi oraya neden bir pop-up’tan ya da ayrı bir sekmeden daha iyi uyar."><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/tr/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tablayers.liquid-block.com/tr/blog/"},{"@type":"ListItem","position":3,"name":"Yan panelde sekme yöneticisi","item":"https://tablayers.liquid-block.com/tr/blog/chrome-side-panel-tab-manager.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"Chrome’un yan panelinde sekme yöneticisi kullanmak: yan panel nedir, nasıl açılır ve sekmelerin yeri neden orasıdır","inLanguage":"tr","author":{"@type":"Organization","name":"Liquid Block Inc.","url":"https://www.liquid-block.com"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-31","image":"https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp","mainEntityOfPage":"https://tablayers.liquid-block.com/tr/blog/chrome-side-panel-tab-manager.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../../favicon.png"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../blog/blog.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Uzantılar Chrome’un yan panelini kullanabilir mi?","acceptedAnswer":{"@type":"Answer","text":"Evet. Chrome 114’ten beri uzantılar yan panelde kendi panellerini gösterebilir. Paneli, üstteki menüden ya da uzantının simgesini tıklayarak seçersiniz."}},{"@type":"Question","name":"LB TAB Layers’ı yan panelde nasıl açarım?","acceptedAnswer":{"@type":"Answer","text":"Alt+T tuşlarına basın (Mac’te Option+T) ya da araç çubuğundaki uzantı simgesini tıklayın. Kısayolu chrome://extensions/shortcuts adresinden değiştirebilirsiniz."}},{"@type":"Question","name":"Yan paneli sola taşıyabilir miyim?","acceptedAnswer":{"@type":"Answer","text":"Evet. Chrome’un Görünüm ayarlarında yan panelin solda mı sağda mı görüneceğini seçebilirsiniz."}},{"@type":"Question","name":"Yan paneldeki bir sekme yöneticisi Chrome’u yavaşlatır mı?","acceptedAnswer":{"@type":"Answer","text":"Panelin kendisi tek bir sayfadır; fazladan birkaç sekmeden çok daha hafiftir. Bir sekme yöneticisi, sekmeleri gönül rahatlığıyla kapatmanızı sağladığı için genellikle toplam bellek kullanımını azaltır."}}]}
+  </script>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+</head>
+<body>
+  <header id="site-header">
+    <nav class="nav-container">
+      <a href="https://tablayers.liquid-block.com/tr/" class="logo" aria-label="LB TAB Layers"><img src="../../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a>
+      <div class="nav-links"><a href="../blog/" data-intl-blog>Blog</a>
+        <a href="../quick-start.html">Nasıl çalışır</a>
+        <a href="../#privacy">Gizlilik</a>
+        <a href="../#faq">FAQ</a>
+        <a href="../quick-start.html">Hızlı başlangıç</a>
+        <a href="../../en/" title="English">🌐 EN</a>
+      </div>
+      <a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=lp&amp;utm_campaign=tr_nav" class="nav-cta">Chrome’a ekle</a>
+    </nav>
+  </header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">Rehber</span><h1>Chrome yan panelinde sekme yöneticisi: sekmeleriniz sayfanın yanında dursun</h1><p class="blog-meta"><time datetime="2026-12-31">31 Ara 2026</time> · Liquid Block Inc. · 6 dk okuma</p></div></section>
+
+  <article class="blog-content">
+    <img src="../../blog/hero-bookmarks-panel.webp" alt="Chrome’un yan panelinde açık bir sekme yöneticisi" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+
+    <p class="ai-answer">Chrome’un <strong>yan paneli</strong>, sayfanın yanında duran bir sütundur. Yer işaretleri ve okuma listesi gibi Chrome’un kendi araçlarını ya da bir uzantının panelini gösterebilir. Yan paneldeki bir sekme yöneticisi <strong>siz gezinirken</strong> açık kalır; böylece sayfadan ayrılmadan sekmeleri kaydedebilir, bulabilir, açabilir ve kapatabilirsiniz. LB TAB Layers, <strong>Alt+T</strong> (Mac’te Option+T) ile yan panelde açılır ve sekmelerinizi Chrome yer işareti olarak kaydedilen gruplarda tutar.</p>
+
+    <h2>Chrome’un yan paneli nedir</h2>
+    <p>Yan panel, tarayıcı penceresinin bir kenarında duran ve genişliği ayarlanabilen bir sütundur. Sayfanın üstünü örtmez, ekranı sayfayla paylaşır. Chrome onu kendi araçları için kullanır (yer işaretleri, okuma listesi, okuma modu ve sürümünüze göre başkaları). Chrome 114’ten beri uzantılar da oraya kendi panellerini koyabilir.</p>
+    <p>Bu son nokta sekme yönetimi için önemlidir. Yan panelden önce bir sekme yöneticisinin duracağı iki yer vardı: sayfaya tıkladığınız anda kapanan küçük bir <strong>pop-up</strong> ya da gidip geldiğiniz <strong>ayrı bir sekme</strong>. İkisi de sekmelerinize ve işinize aynı anda bakmanıza izin vermez.</p>
+
+    <h2>Yan panel nasıl açılır, taşınır ve yeniden boyutlandırılır</h2>
+    <ul>
+      <li><strong>Açmak için</strong> araç çubuğundaki yan panel düğmesini kullanın ya da yan paneli kullanan bir uzantının simgesini tıklayın. Birçok uzantı klavye kısayolu da sunar.</li>
+      <li><strong>Panel değiştirmek için</strong> panelin üstündeki menüyü kullanın. Bu menü Chrome’un araçlarını ve panel sunan uzantıları listeler.</li>
+      <li><strong>Boyutunu değiştirmek için</strong> iç kenarını sürükleyin.</li>
+      <li><strong>Sola ya da sağa taşımak için</strong> Chrome ayarlarında Görünüm bölümüne gidin (yan panel konumu). Sol taraf, sol kenardan okuyanlara uyar; sağda ise daha az ayak altında olur.</li>
+    </ul>
+
+    <h2>Sekme yöneticisinin yeri neden yan paneldir</h2>
+    <table>
+      <thead><tr><th>Sekme yöneticisinin durduğu yer</th><th>Çalışırken görünür mü?</th><th>Sık görülen sorun</th></tr></thead>
+      <tbody>
+        <tr><td>Araç çubuğu pop-up’ı</td><td>Hayır, sayfaya tıklayınca kapanır</td><td>Tek bir işlem için uygun, düzenleme yaparken yorucu</td></tr>
+        <tr><td>Kendi sekmesi</td><td>Hayır, gidip gelirsiniz</td><td>Bir sekme daha ekler</td></tr>
+        <tr><td>Sekme çubuğunun kendisi</td><td>Evet, ama sıkışık</td><td>Sekme başlıkları simgeye kadar küçülür</td></tr>
+        <tr><td>Yan panel</td><td>Evet</td><td>Ekran genişliğinin bir kısmını kullanır</td></tr>
+      </tbody>
+    </table>
+    <p>Dikey bir liste, yatay bir sekme çubuğundan daha rahat okunur. Başlıkların okunabilecek kadar yeri olur; gruplar da klasörler gibi iç içe yerleştirilip daraltılabilir.</p>
+
+    <h2>LB TAB Layers yan panelde neleri gösterir</h2>
+    <table>
+      <thead><tr><th>Alan</th><th>Ne işe yarar</th></tr></thead>
+      <tbody>
+        <tr><td>Mod çubuğu (üstte)</td><td><strong>Sekmeler</strong>, <strong>Temizle</strong>, <strong>Çekim</strong>, <strong>AI</strong> ve <strong>Pano</strong> arasında geçiş yapar</td></tr>
+        <tr><td>Arama ve sabitleme çubuğu</td><td>Kayıtlı sekmelerde yazım hatalarını hoş gören arama; simge olarak sabitlenen en fazla 10 sık kullanılan site</td></tr>
+        <tr><td>Grup listesi (ortada)</td><td>Gruplarınız ve alt gruplarınız. ▶ bir grubun sekmelerini açar, ■ kapatır, + geçerli sekmeyi kaydeder</td></tr>
+        <tr><td>Tekil Sekmeler / Geçmiş (7 gün) (altta)</td><td>Henüz hiçbir yere kaydedilmemiş açık sekmeler ya da son 7 günde ziyaret ettiğiniz sayfalar (Geçmiş PRO’dadır)</td></tr>
+      </tbody>
+    </table>
+    <p>Kayıtlı sekmeler açıkken ve kapalıyken farklı görünür; böylece ekranda ne olduğunu bir bakışta anlarsınız. Grup listesi ile alt alan arasındaki ayırıcıyı sürükleyebilirsiniz: <a href="../../en/blog/feature-panel-layout.html">panel düzeni</a> sayfasına bakın.</p>
+
+    <h2>Sayfadan ayrılmadan yapabilecekleriniz</h2>
+    <ul>
+      <li><strong>Okuduğunuz sayfayı kaydedin.</strong> Bir grubun üzerindeki + düğmesini kullanın ya da Tekil Sekmeler’den bir sekmeyi bir grubun üzerine sürükleyin.</li>
+      <li><strong>Bir şeyi arka planda açın.</strong> Kapalı bir kayıtlı sekmeye orta tuşla tıklayın; o sekmeye geçmeden, geçerli sekmenizin yanında açılır. Bir bağlantıya orta tuşla tıklamak gibidir. Açık bir sekmeye orta tuşla tıklamak onu kapatır.</li>
+      <li><strong>Proje değiştirin.</strong> Bir grupta ■, diğerinde ▶. Sekmeler değişirken panel yerinde kalır.</li>
+      <li><strong>Sayfa hakkında soru sorun.</strong> AI modu, görüntülediğiniz sayfayı ekleyip özetleyebilir ya da soruları yanıtlayabilir. Chrome’unuz destekliyorsa, Chrome’un yerleşik yapay zekâsıyla API anahtarı gerekmez.</li>
+      <li><strong>Saate göz atın.</strong> Sabitleme çubuğu alanında bir saat ve bir çalışma zamanlayıcısı bulunur.</li>
+    </ul>
+
+    <h2>Bunun Chrome’un kendi yer işaretleri panelinden farkı ne?</h2>
+    <p>Chrome yer işaretlerinizi zaten yan panelde gösterebiliyor; bu yüzden bir sekme yöneticisinin ne kattığını sormak yerinde bir soru. Yer işaretleri paneli, kaydedilmiş bağlantıların bir listesidir. Sekme yöneticisi <strong>açık</strong> sekmelerinizi de bilir:</p>
+    <ul>
+      <li>Kayıtlı sayfalardan hangilerinin şu anda açık, hangilerinin kapalı olduğunu gösterir.</li>
+      <li>Bağlantıları tek tek açmak yerine, bir klasör dolusu sekmeyi tek tıklamayla açabilir ya da kapatabilir (▶ ve ■).</li>
+      <li>Henüz hiçbir yere kaydetmediğiniz açık sekmeleri listeler (<strong>Tekil Sekmeler</strong>); böylece pencereyi kapatmadan önce onları düzenleyebilirsiniz.</li>
+      <li>Yer işaretlerinde olmayan şeyler ekler: örneğin kayıtlı bir sekmeye notlar ve yazım hatalarını hoş gören arama.</li>
+    </ul>
+    <p>LB TAB Layers gruplarını yer işareti klasörleri olarak sakladığı için ikisi birbiriyle yarışmaz: panelde oluşturduğunuz bir grup, Chrome’un yer işaretleri panelinde ve yer işareti yöneticisinde, “LB TAB Layers” klasörünün içinde de görünür.</p>
+
+    <h2>Yan panel mi, kaplama mı?</h2>
+    <p>LB TAB Layers’ın ayarlardan seçilen iki görüntüleme modu vardır:</p>
+    <ul>
+      <li><strong>Sabit (Standart Yan Panel)</strong>: Chrome’un yan paneli. Sayfa, yer açmak için daralır. Varsayılan mod budur ve ücretsizdir.</li>
+      <li><strong>Kaplama</strong>: panel sayfanın üzerine kayar ve bir düğmeyle yeniden gizlenir; böylece sayfa tam genişliğini korur. Kaplama bir PRO özelliğidir (ücretsiz denemeye dahildir).</li>
+    </ul>
+    <p>Geniş bir monitörde standart yan panel çoğu zaman daha uygun seçimdir: onu gün boyu açık bırakabilirsiniz. Küçük bir dizüstü ekranında ise kaplama genişlikten kazandırır.</p>
+
+    <h2>Başlarken</h2>
+    <ol>
+      <li>Chrome Web Mağazası’ndan <strong>LB TAB Layers’ı yükleyin</strong>.</li>
+      <li>Yan panelde açmak için <strong>Alt+T tuşlarına basın</strong> (Mac’te Option+T). Tuşu değiştirmek için <code>chrome://extensions/shortcuts</code> adresine gidin: <a href="../../en/blog/extension-shortcut-keys.html">uzantı klavye kısayolları</a> sayfasına bakın.</li>
+      <li>Yeni Grup düğmesiyle <strong>bir grup oluşturun</strong> ve içine birkaç sekme sürükleyin. Aynı anda aynı adla bir Chrome yer işareti klasörü belirir.</li>
+      <li>Çalışırken <strong>paneli açık bırakın</strong> ve sekmeleri sekme çubuğundaki × yerine ■ ile kapatın.</li>
+    </ol>
+
+
+    <h2>Sık sorulan sorular</h2>
+
+    <h3>Uzantılar Chrome’un yan panelini kullanabilir mi?</h3>
+    <p>Evet. Chrome 114’ten beri uzantılar yan panelde kendi panellerini gösterebilir. Paneli, üstteki menüden ya da uzantının simgesini tıklayarak seçersiniz.</p>
+
+    <h3>LB TAB Layers’ı yan panelde nasıl açarım?</h3>
+    <p>Alt+T tuşlarına basın (Mac’te Option+T) ya da araç çubuğundaki uzantı simgesini tıklayın. Kısayolu chrome://extensions/shortcuts adresinden değiştirebilirsiniz.</p>
+
+    <h3>Yan paneli sola taşıyabilir miyim?</h3>
+    <p>Evet. Chrome’un Görünüm ayarlarında yan panelin solda mı sağda mı görüneceğini seçebilirsiniz.</p>
+
+    <h3>Yan paneldeki bir sekme yöneticisi Chrome’u yavaşlatır mı?</h3>
+    <p>Panelin kendisi tek bir sayfadır; fazladan birkaç sekmeden çok daha hafiftir. Bir sekme yöneticisi, sekmeleri gönül rahatlığıyla kapatmanızı sağladığı için genellikle toplam bellek kullanımını azaltır.</p>
+
+    <div class="blog-cta-box"><h3>Sekmeleriniz, işinizin hemen yanında.</h3><p>LB TAB Layers’ı Alt+T ile yan panelde açın. Tüm özellikleri 3 ay boyunca ücretsiz deneyin.</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?hl=tr&amp;utm_source=blog&amp;utm_campaign=tr_chrome-side-panel-tab-manager" class="btn">Chrome’a ücretsiz ekle →</a></div>
+
+    <p><a href="../../en/blog/chrome-side-panel-tab-manager.html" lang="en" hreflang="en">English version →</a></p>
+  </article>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="../../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>Video prodüksiyonu ve hareketli grafikler<br>Kobe, Japonya</p></div>
+        <div class="footer-links"><h3 class="footer-h">LB TAB Layers</h3><a href="../quick-start.html">Hızlı başlangıç</a><a href="../../en/blog/operation-guide.html">Guide (English)</a><a href="../../en/">English</a><a href="../../">日本語</a></div>
+        <div class="footer-links"><h3 class="footer-h">Liquid Block</h3><a href="https://www.liquid-block.com">liquid-block.com</a><a href="../../en/privacy-policy.html">Gizlilik politikası</a><a href="mailto:info@liquid-block.com">İletişim</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X (@LBTabLayers)</a></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="../../script.js"></script>
+</body>
+</html>

@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>Menedżer kart w panelu bocznym Chrome: karty tuż obok strony | LB TAB Layers Blog</title>
+  <meta name="description" content="W panelu bocznym Chrome mogą działać rozszerzenia. Jak działa panel, jak go otworzyć i przenieść oraz co robi w nim menedżer kart taki jak LB TAB Layers.">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/pl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="en" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ja" href="https://tablayers.liquid-block.com/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="ko" href="https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tablayers.liquid-block.com/zh/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tablayers.liquid-block.com/zh-tw/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="de" href="https://tablayers.liquid-block.com/de/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="fr" href="https://tablayers.liquid-block.com/fr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es" href="https://tablayers.liquid-block.com/es/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es-419" href="https://tablayers.liquid-block.com/es-419/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://tablayers.liquid-block.com/pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-PT" href="https://tablayers.liquid-block.com/pt-pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="it" href="https://tablayers.liquid-block.com/it/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="nl" href="https://tablayers.liquid-block.com/nl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pl" href="https://tablayers.liquid-block.com/pl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="tr" href="https://tablayers.liquid-block.com/tr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ru" href="https://tablayers.liquid-block.com/ru/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="x-default" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <meta property="og:title" content="Menedżer kart w panelu bocznym Chrome"><meta property="og:description" content="Jak działa panel boczny Chrome, jak go otworzyć i przenieść oraz dlaczego menedżer kart pasuje tam lepiej niż do wyskakującego okienka czy osobnej karty."><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/pl/blog/chrome-side-panel-tab-manager.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="pl_PL">
+  <meta property="article:published_time" content="2026-12-31T00:00:00+09:00">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="Menedżer kart w panelu bocznym Chrome"><meta name="twitter:description" content="Jak działa panel boczny Chrome, jak go otworzyć i przenieść oraz dlaczego menedżer kart pasuje tam lepiej niż do wyskakującego okienka czy osobnej karty."><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/pl/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tablayers.liquid-block.com/pl/blog/"},{"@type":"ListItem","position":3,"name":"Menedżer kart w panelu bocznym","item":"https://tablayers.liquid-block.com/pl/blog/chrome-side-panel-tab-manager.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"Menedżer kart w panelu bocznym Chrome: czym jest panel boczny, jak go otworzyć i dlaczego karty mają tam swoje miejsce","inLanguage":"pl","author":{"@type":"Organization","name":"Liquid Block Inc.","url":"https://www.liquid-block.com"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-31","image":"https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp","mainEntityOfPage":"https://tablayers.liquid-block.com/pl/blog/chrome-side-panel-tab-manager.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../../favicon.png"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../blog/blog.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Czy rozszerzenia mogą korzystać z panelu bocznego Chrome?","acceptedAnswer":{"@type":"Answer","text":"Tak. Od wersji Chrome 114 rozszerzenia mogą wyświetlać własny panel w panelu bocznym. Wybierasz go w menu u góry panelu albo klikając ikonę rozszerzenia."}},{"@type":"Question","name":"Jak otworzyć LB TAB Layers w panelu bocznym?","acceptedAnswer":{"@type":"Answer","text":"Naciśnij Alt+T (Option+T na Macu) albo kliknij ikonę rozszerzenia na pasku narzędzi. Skrót możesz zmienić na stronie chrome://extensions/shortcuts."}},{"@type":"Question","name":"Czy mogę przenieść panel boczny na lewą stronę?","acceptedAnswer":{"@type":"Answer","text":"Tak. W ustawieniach Chrome, w sekcji Wygląd, możesz wybrać, czy panel boczny ma się pojawiać po lewej, czy po prawej stronie."}},{"@type":"Question","name":"Czy menedżer kart w panelu bocznym spowalnia Chrome?","acceptedAnswer":{"@type":"Answer","text":"Sam panel to jedna strona, dużo lżejsza niż kilka dodatkowych kart. Menedżer kart zwykle zmniejsza łączne zużycie pamięci, bo dzięki niemu można zamykać karty bez obaw."}}]}
+  </script>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+</head>
+<body>
+  <header id="site-header">
+    <nav class="nav-container">
+      <a href="https://tablayers.liquid-block.com/pl/" class="logo" aria-label="LB TAB Layers"><img src="../../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a>
+      <div class="nav-links"><a href="../blog/" data-intl-blog>Blog</a>
+        <a href="../quick-start.html">Jak to działa</a>
+        <a href="../#privacy">Prywatność</a>
+        <a href="../#faq">FAQ</a>
+        <a href="../quick-start.html">Szybki start</a>
+        <a href="../../en/" title="English">🌐 EN</a>
+      </div>
+      <a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=lp&amp;utm_campaign=pl_nav" class="nav-cta">Dodaj do Chrome</a>
+    </nav>
+  </header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">Poradnik</span><h1>Menedżer kart w panelu bocznym Chrome: miej karty tuż obok strony</h1><p class="blog-meta"><time datetime="2026-12-31">31 gru 2026</time> · Liquid Block Inc. · 6 min czytania</p></div></section>
+
+  <article class="blog-content">
+    <img src="../../blog/hero-bookmarks-panel.webp" alt="Menedżer kart otwarty w panelu bocznym Chrome" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+
+    <p class="ai-answer"><strong>Panel boczny</strong> Chrome to kolumna obok strony, w której mogą być widoczne narzędzia samego Chrome, na przykład zakładki i lista czytelnicza, albo panel rozszerzenia. Menedżer kart w panelu bocznym pozostaje otwarty, <strong>gdy przeglądasz strony</strong>, więc możesz zapisywać, wyszukiwać, otwierać i zamykać karty bez opuszczania strony. LB TAB Layers otwiera się w panelu bocznym skrótem <strong>Alt+T</strong> (Option+T na Macu) i trzyma karty w grupach zapisanych jako zakładki Chrome.</p>
+
+    <h2>Czym jest panel boczny Chrome</h2>
+    <p>Panel boczny to kolumna o regulowanej szerokości po jednej stronie okna przeglądarki. Dzieli ekran ze stroną, zamiast ją zasłaniać. Chrome używa go do własnych narzędzi (zakładki, lista czytelnicza, tryb czytania i inne, zależnie od wersji), a od wersji Chrome 114 rozszerzenia mogą umieszczać w nim własny panel.</p>
+    <p>To ostatnie ma znaczenie dla zarządzania kartami. Przed panelem bocznym menedżer kart miał do wyboru dwa miejsca: małe <strong>wyskakujące okienko</strong>, które zamyka się, gdy tylko klikniesz stronę, albo <strong>osobną kartę</strong>, na którą przechodzisz i z której wracasz. W żadnym z nich nie widzisz kart i swojej pracy jednocześnie.</p>
+
+    <h2>Jak otworzyć, przenieść i zmienić szerokość panelu bocznego</h2>
+    <ul>
+      <li><strong>Otwórz go</strong> przyciskiem panelu bocznego na pasku narzędzi albo kliknij ikonę rozszerzenia, jeśli to rozszerzenie korzysta z panelu bocznego. Wiele rozszerzeń ma też skrót klawiszowy.</li>
+      <li><strong>Przełączaj panele</strong> w menu u góry panelu. Znajdziesz w nim narzędzia Chrome i rozszerzenia, które mają własny panel.</li>
+      <li><strong>Zmień szerokość</strong>, przeciągając wewnętrzną krawędź panelu.</li>
+      <li><strong>Przenieś go na lewą lub prawą stronę</strong> w ustawieniach Chrome, w sekcji Wygląd (położenie panelu bocznego). Lewa strona pasuje osobom, które czytają od lewej krawędzi; po prawej panel mniej przeszkadza.</li>
+    </ul>
+
+    <h2>Dlaczego menedżer kart pasuje do panelu bocznego</h2>
+    <table>
+      <thead><tr><th>Gdzie znajduje się menedżer kart</th><th>Widać go podczas pracy?</th><th>Typowy problem</th></tr></thead>
+      <tbody>
+        <tr><td>Wyskakujące okienko na pasku narzędzi</td><td>Nie: zamyka się, gdy klikniesz stronę</td><td>Dobre do jednej czynności, męczące przy porządkowaniu</td></tr>
+        <tr><td>Własna karta</td><td>Nie: przełączasz się tam i z powrotem</td><td>Dochodzi kolejna karta</td></tr>
+        <tr><td>Sam pasek kart</td><td>Tak, ale jest ciasno</td><td>Tytuły kart kurczą się do ikon</td></tr>
+        <tr><td>Panel boczny</td><td>Tak</td><td>Zajmuje trochę szerokości ekranu</td></tr>
+      </tbody>
+    </table>
+    <p>Pionową listę czyta się też wygodniej niż poziomy pasek kart. Tytuły mają dość miejsca, żeby były czytelne, a grupy można zagnieżdżać i zwijać jak foldery.</p>
+
+    <h2>Co LB TAB Layers pokazuje w panelu bocznym</h2>
+    <table>
+      <thead><tr><th>Obszar</th><th>Do czego służy</th></tr></thead>
+      <tbody>
+        <tr><td>Pasek trybów (u góry)</td><td>Przełączanie między trybami <strong>Karty</strong>, <strong>Porządki</strong>, <strong>Zrzuty</strong>, <strong>AI</strong> i <strong>DB</strong></td></tr>
+        <tr><td>Wyszukiwanie i pasek przypiętych</td><td>Wyszukiwanie w zapisanych kartach odporne na literówki; do 10 ulubionych stron przypiętych jako ikony</td></tr>
+        <tr><td>Lista grup (środek)</td><td>Twoje grupy i podgrupy. ▶ otwiera karty grupy, ■ je zamyka, + zapisuje bieżącą kartę</td></tr>
+        <tr><td>Pojedyncze karty / Historia (7 dni) (na dole)</td><td>Otwarte karty, które nie są jeszcze nigdzie zapisane, albo strony odwiedzone w ciągu ostatnich 7 dni (Historia jest w PRO)</td></tr>
+      </tbody>
+    </table>
+    <p>Zapisane karty wyglądają inaczej, gdy są otwarte, a inaczej, gdy są zamknięte, więc od razu widzisz, co masz na ekranie. Linię podziału między listą grup a dolnym obszarem można przeciągać: zobacz <a href="../../en/blog/feature-panel-layout.html">układ panelu</a>.</p>
+
+    <h2>Co możesz zrobić bez opuszczania strony</h2>
+    <ul>
+      <li><strong>Zapisać czytaną stronę</strong> przyciskiem + przy grupie albo przeciągnąć kartę z sekcji Pojedyncze karty na grupę.</li>
+      <li><strong>Otworzyć coś w tle.</strong> Kliknij środkowym przyciskiem myszy zamkniętą zapisaną kartę, a otworzy się obok bieżącej karty bez przełączania na nią, tak jak przy kliknięciu linku środkowym przyciskiem. Kliknięcie środkowym przyciskiem otwartej karty ją zamyka.</li>
+      <li><strong>Zmienić projekt.</strong> ■ przy jednej grupie, ▶ przy drugiej. Panel zostaje na miejscu, a karty się zmieniają.</li>
+      <li><strong>Zapytać o stronę.</strong> Tryb AI może dołączyć stronę, którą oglądasz, i ją streścić albo odpowiedzieć na pytania. Przy AI wbudowanej w Chrome, jeśli Twój Chrome ją obsługuje, klucz API nie jest potrzebny.</li>
+      <li><strong>Zerknąć na godzinę.</strong> W obszarze paska przypiętych jest zegar i minutnik pracy.</li>
+    </ul>
+
+    <h2>Czym to się różni od panelu zakładek w Chrome?</h2>
+    <p>Chrome już teraz potrafi pokazać zakładki w panelu bocznym, więc warto zapytać, co dodaje menedżer kart. Panel zakładek to lista zapisanych linków. Menedżer kart wie też o Twoich <strong>otwartych</strong> kartach:</p>
+    <ul>
+      <li>Pokazuje, które zapisane strony są teraz otwarte, a które zamknięte.</li>
+      <li>Potrafi jednym kliknięciem otworzyć lub zamknąć cały folder kart (▶ i ■), zamiast po jednym linku.</li>
+      <li>Wyświetla otwarte karty, których jeszcze nigdzie nie zapisano (<strong>Pojedyncze karty</strong>), żeby można je było uporządkować przed zamknięciem okna.</li>
+      <li>Dodaje to, czego zakładki nie mają, na przykład notatki do zapisanej karty i wyszukiwanie tolerujące literówki.</li>
+    </ul>
+    <p>LB TAB Layers przechowuje grupy jako foldery zakładek, więc jedno nie konkuruje z drugim: grupa utworzona w panelu pojawia się też w panelu zakładek i w menedżerze zakładek Chrome, w folderze „LB TAB Layers”.</p>
+
+    <h2>Panel boczny czy nakładka?</h2>
+    <p>LB TAB Layers ma dwa tryby wyświetlania, które wybierasz w ustawieniach:</p>
+    <ul>
+      <li><strong>Stały (standardowy panel boczny)</strong>: panel boczny Chrome. Strona się zwęża, żeby zrobić mu miejsce. To tryb domyślny i jest bezpłatny.</li>
+      <li><strong>Nakładka</strong>: panel wsuwa się na stronę i chowa się z powrotem po naciśnięciu przycisku, więc strona zachowuje pełną szerokość. Nakładka to funkcja PRO (dostępna w bezpłatnym okresie próbnym).</li>
+    </ul>
+    <p>Na szerokim monitorze standardowy panel boczny jest zwykle wygodniejszym wyborem: możesz zostawić go otwartego na cały dzień. Na małym ekranie laptopa nakładka oszczędza szerokość.</p>
+
+    <h2>Jak zacząć</h2>
+    <ol>
+      <li><strong>Zainstaluj LB TAB Layers</strong> z Chrome Web Store.</li>
+      <li><strong>Naciśnij Alt+T</strong> (Option+T na Macu), żeby otworzyć je w panelu bocznym. Klawisz zmienisz na stronie <code>chrome://extensions/shortcuts</code>: zobacz <a href="../../en/blog/extension-shortcut-keys.html">skróty klawiszowe rozszerzeń</a>.</li>
+      <li><strong>Utwórz grupę</strong> przyciskiem Nowa grupa i przeciągnij do niej kilka kart. W tym samym momencie pojawi się folder zakładek Chrome o tej samej nazwie.</li>
+      <li><strong>Zostaw panel otwarty</strong> podczas pracy i zamykaj karty przyciskiem ■ zamiast × na pasku kart.</li>
+    </ol>
+
+
+    <h2>Najczęstsze pytania</h2>
+
+    <h3>Czy rozszerzenia mogą korzystać z panelu bocznego Chrome?</h3>
+    <p>Tak. Od wersji Chrome 114 rozszerzenia mogą wyświetlać własny panel w panelu bocznym. Wybierasz go w menu u góry panelu albo klikając ikonę rozszerzenia.</p>
+
+    <h3>Jak otworzyć LB TAB Layers w panelu bocznym?</h3>
+    <p>Naciśnij Alt+T (Option+T na Macu) albo kliknij ikonę rozszerzenia na pasku narzędzi. Skrót możesz zmienić na stronie chrome://extensions/shortcuts.</p>
+
+    <h3>Czy mogę przenieść panel boczny na lewą stronę?</h3>
+    <p>Tak. W ustawieniach Chrome, w sekcji Wygląd, możesz wybrać, czy panel boczny ma się pojawiać po lewej, czy po prawej stronie.</p>
+
+    <h3>Czy menedżer kart w panelu bocznym spowalnia Chrome?</h3>
+    <p>Sam panel to jedna strona, dużo lżejsza niż kilka dodatkowych kart. Menedżer kart zwykle zmniejsza łączne zużycie pamięci, bo dzięki niemu można zamykać karty bez obaw.</p>
+
+    <div class="blog-cta-box"><h3>Twoje karty tuż obok Twojej pracy.</h3><p>Otwórz LB TAB Layers w panelu bocznym skrótem Alt+T. Wypróbuj wszystkie funkcje za darmo przez 3 miesiące.</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?hl=pl&amp;utm_source=blog&amp;utm_campaign=pl_chrome-side-panel-tab-manager" class="btn">Dodaj do Chrome za darmo →</a></div>
+
+    <p><a href="../../en/blog/chrome-side-panel-tab-manager.html" lang="en" hreflang="en">English version →</a></p>
+  </article>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="../../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>Produkcja wideo i motion graphics<br>Kobe, Japonia</p></div>
+        <div class="footer-links"><h3 class="footer-h">LB TAB Layers</h3><a href="../quick-start.html">Szybki start</a><a href="../../en/blog/operation-guide.html">Guide (English)</a><a href="../../en/">English</a><a href="../../">日本語</a></div>
+        <div class="footer-links"><h3 class="footer-h">Liquid Block</h3><a href="https://www.liquid-block.com">liquid-block.com</a><a href="../../en/privacy-policy.html">Polityka prywatności</a><a href="mailto:info@liquid-block.com">Kontakt</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X (@LBTabLayers)</a></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="../../script.js"></script>
+</body>
+</html>

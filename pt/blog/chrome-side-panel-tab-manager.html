@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>Gerenciador de abas no painel lateral do Chrome: abas ao lado da página | LB TAB Layers Blog</title>
+  <meta name="description" content="O painel lateral do Chrome pode hospedar extensões. Como ele funciona, como abrir e mover, e o que um gerenciador de abas como o LB TAB Layers faz ali.">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="en" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ja" href="https://tablayers.liquid-block.com/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="ko" href="https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tablayers.liquid-block.com/zh/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tablayers.liquid-block.com/zh-tw/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="de" href="https://tablayers.liquid-block.com/de/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="fr" href="https://tablayers.liquid-block.com/fr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es" href="https://tablayers.liquid-block.com/es/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es-419" href="https://tablayers.liquid-block.com/es-419/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://tablayers.liquid-block.com/pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-PT" href="https://tablayers.liquid-block.com/pt-pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="it" href="https://tablayers.liquid-block.com/it/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="nl" href="https://tablayers.liquid-block.com/nl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pl" href="https://tablayers.liquid-block.com/pl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="tr" href="https://tablayers.liquid-block.com/tr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ru" href="https://tablayers.liquid-block.com/ru/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="x-default" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <meta property="og:title" content="Um gerenciador de abas no painel lateral do Chrome"><meta property="og:description" content="Como o painel lateral do Chrome funciona, como abrir e mover, e por que um gerenciador de abas se encaixa melhor ali do que em um pop-up ou em uma aba separada."><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/pt/blog/chrome-side-panel-tab-manager.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="pt_BR">
+  <meta property="article:published_time" content="2026-12-31T00:00:00+09:00">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="Um gerenciador de abas no painel lateral do Chrome"><meta name="twitter:description" content="Como o painel lateral do Chrome funciona, como abrir e mover, e por que um gerenciador de abas se encaixa melhor ali do que em um pop-up ou em uma aba separada."><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/pt/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tablayers.liquid-block.com/pt/blog/"},{"@type":"ListItem","position":3,"name":"Gerenciador de abas no painel lateral","item":"https://tablayers.liquid-block.com/pt/blog/chrome-side-panel-tab-manager.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"Como usar um gerenciador de abas no painel lateral do Chrome: o que é o painel lateral, como abrir e por que as abas ficam bem ali","inLanguage":"pt-BR","author":{"@type":"Organization","name":"Liquid Block Inc.","url":"https://www.liquid-block.com"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-31","image":"https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp","mainEntityOfPage":"https://tablayers.liquid-block.com/pt/blog/chrome-side-panel-tab-manager.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../../favicon.png"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../blog/blog.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"As extensões podem usar o painel lateral do Chrome?","acceptedAnswer":{"@type":"Answer","text":"Sim. Desde o Chrome 114, as extensões podem mostrar o próprio painel no painel lateral. Você escolhe o painel no menu no topo ou clicando no ícone da extensão."}},{"@type":"Question","name":"Como abro o LB TAB Layers no painel lateral?","acceptedAnswer":{"@type":"Answer","text":"Pressione Alt+T (Option+T no Mac) ou clique no ícone da extensão na barra de ferramentas. Você pode mudar o atalho em chrome://extensions/shortcuts."}},{"@type":"Question","name":"Posso mover o painel lateral para a esquerda?","acceptedAnswer":{"@type":"Answer","text":"Sim. Nas configurações de Aparência do Chrome, você escolhe se o painel lateral aparece à esquerda ou à direita."}},{"@type":"Question","name":"Um gerenciador de abas no painel lateral deixa o Chrome mais lento?","acceptedAnswer":{"@type":"Answer","text":"O painel em si é uma única página, bem mais leve do que algumas abas a mais. Um gerenciador de abas costuma reduzir o uso de memória no geral, porque permite fechar abas sem medo."}}]}
+  </script>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+</head>
+<body>
+  <header id="site-header">
+    <nav class="nav-container">
+      <a href="https://tablayers.liquid-block.com/pt/" class="logo" aria-label="LB TAB Layers"><img src="../../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a>
+      <div class="nav-links"><a href="../blog/" data-intl-blog>Blog</a>
+        <a href="../quick-start.html">Como funciona</a>
+        <a href="../#privacy">Privacidade</a>
+        <a href="../#faq">Perguntas</a>
+        <a href="../quick-start.html">Início rápido</a>
+        <a href="../../en/" title="English">🌐 EN</a>
+      </div>
+      <a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=lp&amp;utm_campaign=pt_nav" class="nav-cta">Adicionar ao Chrome</a>
+    </nav>
+  </header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">Guia</span><h1>Gerenciador de abas no painel lateral do Chrome: suas abas ao lado da página</h1><p class="blog-meta"><time datetime="2026-12-31">31 de dez. de 2026</time> · Liquid Block Inc. · 6 min de leitura</p></div></section>
+
+  <article class="blog-content">
+    <img src="../../blog/hero-bookmarks-panel.webp" alt="Um gerenciador de abas aberto no painel lateral do Chrome" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+
+    <p class="ai-answer">O <strong>painel lateral</strong> do Chrome é uma coluna ao lado da página que pode mostrar as ferramentas do próprio Chrome — como os favoritos e a lista de leitura — ou o painel de uma extensão. Um gerenciador de abas no painel lateral fica aberto <strong>enquanto você navega</strong>, então dá para salvar, encontrar, abrir e fechar abas sem sair da página. O LB TAB Layers abre no painel lateral com <strong>Alt+T</strong> (Option+T no Mac) e mantém suas abas em grupos salvos como favoritos do Chrome.</p>
+
+    <h2>O que é o painel lateral do Chrome</h2>
+    <p>O painel lateral é uma coluna de largura ajustável em um dos lados da janela do navegador. Ele divide a tela com a página em vez de cobri-la. O Chrome usa esse espaço para as próprias ferramentas — favoritos, lista de leitura, modo de leitura e outras, dependendo da sua versão — e, desde o Chrome 114, as extensões podem colocar ali o próprio painel.</p>
+    <p>Esse último ponto importa para o gerenciamento de abas. Antes do painel lateral, um gerenciador de abas tinha dois lugares para ficar: um pequeno <strong>pop-up</strong> que fecha assim que você clica na página, ou uma <strong>aba separada</strong> para a qual você vai e volta. Nenhum dos dois deixa você ver suas abas e seu trabalho ao mesmo tempo.</p>
+
+    <h2>Como abrir, mover e redimensionar o painel lateral</h2>
+    <ul>
+      <li><strong>Abra</strong> pelo botão do painel lateral na barra de ferramentas, ou clicando no ícone de uma extensão, se ela usar o painel lateral. Muitas extensões também oferecem um atalho de teclado.</li>
+      <li><strong>Troque de painel</strong> pelo menu no topo do painel, que lista as ferramentas do Chrome e as extensões que oferecem um painel.</li>
+      <li><strong>Redimensione</strong> arrastando a borda interna.</li>
+      <li><strong>Mova para a esquerda ou para a direita</strong> nas configurações do Chrome, em Aparência (posição do painel lateral). À esquerda combina com quem lê a partir da borda esquerda; à direita ele atrapalha menos.</li>
+    </ul>
+
+    <h2>Por que um gerenciador de abas fica bem no painel lateral</h2>
+    <table>
+      <thead><tr><th>Onde fica o gerenciador de abas</th><th>Dá para ver enquanto você trabalha?</th><th>Problema típico</th></tr></thead>
+      <tbody>
+        <tr><td>Pop-up da barra de ferramentas</td><td>Não — ele fecha quando você clica na página</td><td>Serve para uma ação, cansa na hora de organizar</td></tr>
+        <tr><td>Uma aba própria</td><td>Não — você vai e volta</td><td>Acrescenta mais uma aba</td></tr>
+        <tr><td>A própria barra de abas</td><td>Sim, mas apertado</td><td>Os títulos das abas encolhem até virar ícones</td></tr>
+        <tr><td>Painel lateral</td><td>Sim</td><td>Usa um pouco da largura da tela</td></tr>
+      </tbody>
+    </table>
+    <p>Uma lista vertical também é mais fácil de ler do que uma barra de abas horizontal. Os títulos têm espaço para ficar legíveis, e os grupos podem ser aninhados e recolhidos como pastas.</p>
+
+    <h2>O que o LB TAB Layers mostra no painel lateral</h2>
+    <table>
+      <thead><tr><th>Área</th><th>O que faz</th></tr></thead>
+      <tbody>
+        <tr><td>Barra de modos (topo)</td><td>Alterna entre <strong>Abas</strong>, <strong>Limpar</strong>, <strong>Capturas</strong>, <strong>IA</strong> e <strong>PN</strong></td></tr>
+        <tr><td>Busca e barra de fixados</td><td>Busca tolerante a erros de digitação nas abas salvas; até 10 sites preferidos fixados como ícones</td></tr>
+        <tr><td>Lista de grupos (meio)</td><td>Seus grupos e subgrupos. ▶ abre as abas de um grupo, ■ fecha, + salva a aba atual</td></tr>
+        <tr><td>Abas soltas / Histórico (7 dias) (parte de baixo)</td><td>Abas abertas que ainda não foram salvas em lugar nenhum, ou páginas que você visitou nos últimos 7 dias (Histórico é PRO)</td></tr>
+      </tbody>
+    </table>
+    <p>As abas salvas têm aparência diferente quando estão abertas e quando estão fechadas, então você vê de relance o que está na tela. Dá para arrastar o divisor entre a lista de grupos e a área de baixo — veja o <a href="../../en/blog/feature-panel-layout.html">layout do painel</a>.</p>
+
+    <h2>O que dá para fazer sem sair da página</h2>
+    <ul>
+      <li><strong>Salvar a página que você está lendo</strong> com o + de um grupo, ou arrastando uma aba de Abas soltas para um grupo.</li>
+      <li><strong>Abrir algo em segundo plano.</strong> Clique com o botão do meio em uma aba salva que esteja fechada e ela abre ao lado da aba atual, sem mudar para ela — como clicar com o botão do meio em um link. Clicar com o botão do meio em uma aba aberta fecha essa aba.</li>
+      <li><strong>Trocar de projeto.</strong> ■ em um grupo, ▶ em outro. O painel fica onde está enquanto as abas mudam.</li>
+      <li><strong>Perguntar sobre a página.</strong> O modo IA pode anexar a página que você está vendo e resumi-la ou responder a perguntas. Com a IA integrada do Chrome, onde o seu Chrome oferecer suporte, não é preciso chave de API.</li>
+      <li><strong>Dar uma olhada na hora.</strong> A área da barra de fixados inclui um relógio e um timer de trabalho.</li>
+    </ul>
+
+    <h2>Qual é a diferença para o painel de favoritos do próprio Chrome?</h2>
+    <p>O Chrome já consegue mostrar seus favoritos no painel lateral, então é justo perguntar o que um gerenciador de abas acrescenta. O painel de favoritos é uma lista de links salvos. Um gerenciador de abas também conhece suas abas <strong>abertas</strong>:</p>
+    <ul>
+      <li>Ele mostra quais páginas salvas estão abertas agora e quais estão fechadas.</li>
+      <li>Ele consegue abrir ou fechar uma pasta inteira de abas com um clique (▶ e ■), em vez de um link por vez.</li>
+      <li>Ele lista as abas abertas que você ainda não salvou em lugar nenhum (<strong>Abas soltas</strong>), para você organizá-las antes de fechar a janela.</li>
+      <li>Ele acrescenta o que os favoritos não têm, como notas em uma aba salva e uma busca que tolera erros de digitação.</li>
+    </ul>
+    <p>Como o LB TAB Layers guarda seus grupos como pastas de favoritos, os dois não competem: um grupo que você cria no painel também aparece no painel de favoritos e no gerenciador de favoritos do Chrome, dentro da pasta “LB TAB Layers”.</p>
+
+    <h2>Painel lateral ou sobreposição?</h2>
+    <p>O LB TAB Layers tem dois modos de exibição, definidos nas configurações:</p>
+    <ul>
+      <li><strong>Fixo (painel lateral padrão)</strong> — o painel lateral do Chrome. A página fica mais estreita para abrir espaço. É o modo padrão e é gratuito.</li>
+      <li><strong>Sobreposição</strong> — o painel desliza por cima da página e se esconde de novo com um botão, então a página mantém a largura total. Sobreposição é uma função PRO (incluída no teste gratuito).</li>
+    </ul>
+    <p>Em um monitor largo, o painel lateral padrão costuma ser a opção mais indicada: dá para deixá-lo aberto o dia todo. Na tela pequena de um notebook, a sobreposição economiza largura.</p>
+
+    <h2>Como começar</h2>
+    <ol>
+      <li><strong>Instale o LB TAB Layers</strong> pela Chrome Web Store.</li>
+      <li><strong>Pressione Alt+T</strong> (Option+T no Mac) para abri-lo no painel lateral. Para mudar a tecla, acesse <code>chrome://extensions/shortcuts</code> — veja os <a href="../../en/blog/extension-shortcut-keys.html">atalhos de teclado de extensões</a>.</li>
+      <li><strong>Crie um grupo</strong> com o botão Novo grupo e arraste algumas abas para dentro dele. Uma pasta de favoritos do Chrome com o mesmo nome aparece ao mesmo tempo.</li>
+      <li><strong>Deixe o painel aberto</strong> enquanto trabalha, e feche as abas com ■ em vez do × da barra de abas.</li>
+    </ol>
+
+
+    <h2>Perguntas frequentes</h2>
+
+    <h3>As extensões podem usar o painel lateral do Chrome?</h3>
+    <p>Sim. Desde o Chrome 114, as extensões podem mostrar o próprio painel no painel lateral. Você escolhe o painel no menu no topo ou clicando no ícone da extensão.</p>
+
+    <h3>Como abro o LB TAB Layers no painel lateral?</h3>
+    <p>Pressione Alt+T (Option+T no Mac) ou clique no ícone da extensão na barra de ferramentas. Você pode mudar o atalho em chrome://extensions/shortcuts.</p>
+
+    <h3>Posso mover o painel lateral para a esquerda?</h3>
+    <p>Sim. Nas configurações de Aparência do Chrome, você escolhe se o painel lateral aparece à esquerda ou à direita.</p>
+
+    <h3>Um gerenciador de abas no painel lateral deixa o Chrome mais lento?</h3>
+    <p>O painel em si é uma única página, bem mais leve do que algumas abas a mais. Um gerenciador de abas costuma reduzir o uso de memória no geral, porque permite fechar abas sem medo.</p>
+
+    <div class="blog-cta-box"><h3>Suas abas, bem ao lado do seu trabalho.</h3><p>Abra o LB TAB Layers no painel lateral com Alt+T. Experimente todos os recursos grátis por 30 dias.</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?hl=pt-BR&amp;utm_source=blog&amp;utm_campaign=pt_chrome-side-panel-tab-manager" class="btn">Adicionar ao Chrome grátis →</a></div>
+
+    <p><a href="../../en/blog/chrome-side-panel-tab-manager.html" lang="en" hreflang="en">English version →</a></p>
+  </article>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="../../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>Produção de vídeo e motion graphics<br>Kobe, Japão</p></div>
+        <div class="footer-links"><h3 class="footer-h">LB TAB Layers</h3><a href="../quick-start.html">Início rápido</a><a href="../../en/blog/operation-guide.html">Guide (English)</a><a href="../../en/">English</a><a href="../../">日本語</a></div>
+        <div class="footer-links"><h3 class="footer-h">Liquid Block</h3><a href="https://www.liquid-block.com">liquid-block.com</a><a href="../../en/privacy-policy.html">Política de privacidade</a><a href="mailto:info@liquid-block.com">Contato</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X (@LBTabLayers)</a></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="../../script.js"></script>
+</body>
+</html>

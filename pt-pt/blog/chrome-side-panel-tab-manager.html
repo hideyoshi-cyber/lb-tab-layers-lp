@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>Gestor de separadores no painel lateral do Chrome, ao lado da página | LB TAB Layers Blog</title>
+  <meta name="description" content="O painel lateral do Chrome pode alojar extensões. Como funciona, como abri-lo e movê-lo, e o que faz ali um gestor de separadores como o LB TAB Layers.">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/pt-pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="en" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ja" href="https://tablayers.liquid-block.com/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="ko" href="https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tablayers.liquid-block.com/zh/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tablayers.liquid-block.com/zh-tw/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="de" href="https://tablayers.liquid-block.com/de/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="fr" href="https://tablayers.liquid-block.com/fr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es" href="https://tablayers.liquid-block.com/es/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es-419" href="https://tablayers.liquid-block.com/es-419/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://tablayers.liquid-block.com/pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-PT" href="https://tablayers.liquid-block.com/pt-pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="it" href="https://tablayers.liquid-block.com/it/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="nl" href="https://tablayers.liquid-block.com/nl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pl" href="https://tablayers.liquid-block.com/pl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="tr" href="https://tablayers.liquid-block.com/tr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ru" href="https://tablayers.liquid-block.com/ru/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="x-default" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <meta property="og:title" content="Um gestor de separadores no painel lateral do Chrome"><meta property="og:description" content="Como funciona o painel lateral do Chrome, como abri-lo e movê-lo, e porque é que um gestor de separadores se enquadra melhor ali do que num pop-up ou num separador à parte."><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/pt-pt/blog/chrome-side-panel-tab-manager.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="pt_PT">
+  <meta property="article:published_time" content="2026-12-31T00:00:00+09:00">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="Um gestor de separadores no painel lateral do Chrome"><meta name="twitter:description" content="Como funciona o painel lateral do Chrome, como abri-lo e movê-lo, e porque é que um gestor de separadores se enquadra melhor ali do que num pop-up ou num separador à parte."><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/pt-pt/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tablayers.liquid-block.com/pt-pt/blog/"},{"@type":"ListItem","position":3,"name":"Gestor de separadores no painel lateral","item":"https://tablayers.liquid-block.com/pt-pt/blog/chrome-side-panel-tab-manager.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"Usar um gestor de separadores no painel lateral do Chrome: o que é o painel lateral, como abri-lo e porque é que os separadores ficam bem ali","inLanguage":"pt-PT","author":{"@type":"Organization","name":"Liquid Block Inc.","url":"https://www.liquid-block.com"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-31","image":"https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp","mainEntityOfPage":"https://tablayers.liquid-block.com/pt-pt/blog/chrome-side-panel-tab-manager.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../../favicon.png"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../blog/blog.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"As extensões podem usar o painel lateral do Chrome?","acceptedAnswer":{"@type":"Answer","text":"Sim. Desde o Chrome 114, as extensões podem mostrar o seu próprio painel no painel lateral. Escolhe-o no menu no topo do painel ou clicando no ícone da extensão."}},{"@type":"Question","name":"Como abro o LB TAB Layers no painel lateral?","acceptedAnswer":{"@type":"Answer","text":"Prima Alt+T (Option+T no Mac) ou clique no ícone da extensão na barra de ferramentas. Pode mudar o atalho em chrome://extensions/shortcuts."}},{"@type":"Question","name":"Posso mover o painel lateral para a esquerda?","acceptedAnswer":{"@type":"Answer","text":"Sim. Nas definições de Aspeto do Chrome, pode escolher se o painel lateral aparece à esquerda ou à direita."}},{"@type":"Question","name":"Um gestor de separadores no painel lateral torna o Chrome mais lento?","acceptedAnswer":{"@type":"Answer","text":"O painel em si é uma única página, muito mais leve do que alguns separadores a mais. Um gestor de separadores costuma reduzir a utilização de memória no geral, porque permite fechar separadores sem receio."}}]}
+  </script>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+</head>
+<body>
+  <header id="site-header">
+    <nav class="nav-container">
+      <a href="https://tablayers.liquid-block.com/pt-pt/" class="logo" aria-label="LB TAB Layers"><img src="../../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a>
+      <div class="nav-links"><a href="../blog/" data-intl-blog>Blog</a>
+        <a href="../../pt/quick-start.html">Como funciona</a>
+        <a href="../#privacy">Privacidade</a>
+        <a href="../#faq">FAQ</a>
+        <a href="../../pt/quick-start.html">Início rápido</a>
+        <a href="../../en/" title="English">🌐 EN</a>
+      </div>
+      <a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=lp&amp;utm_campaign=ptpt_nav" class="nav-cta">Adicionar ao Chrome</a>
+    </nav>
+  </header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">Guia</span><h1>Gestor de separadores no painel lateral do Chrome: os seus separadores ao lado da página</h1><p class="blog-meta"><time datetime="2026-12-31">31/12/2026</time> · Liquid Block Inc. · 6 min de leitura</p></div></section>
+
+  <article class="blog-content">
+    <img src="../../blog/hero-bookmarks-panel.webp" alt="Um gestor de separadores aberto no painel lateral do Chrome" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+
+    <p class="ai-answer">O <strong>painel lateral</strong> do Chrome é uma coluna ao lado da página que pode mostrar as ferramentas do próprio Chrome — como os marcadores e a lista de leitura — ou o painel de uma extensão. Um gestor de separadores no painel lateral fica aberto <strong>enquanto navega</strong>, pelo que pode guardar, encontrar, abrir e fechar separadores sem sair da página. O LB TAB Layers abre-se no painel lateral com <strong>Alt+T</strong> (Option+T no Mac) e mantém os seus separadores em grupos guardados como marcadores do Chrome.</p>
+
+    <h2>O que é o painel lateral do Chrome</h2>
+    <p>O painel lateral é uma coluna de largura ajustável num dos lados da janela do navegador. Partilha o ecrã com a página em vez de a tapar. O Chrome usa-o para as suas próprias ferramentas — marcadores, lista de leitura, modo de leitura e outras, consoante a sua versão — e, desde o Chrome 114, as extensões podem colocar ali o seu próprio painel.</p>
+    <p>Este último ponto é importante para a gestão de separadores. Antes do painel lateral, um gestor de separadores tinha dois sítios onde ficar: um pequeno <strong>pop-up</strong> que se fecha assim que clica na página, ou um <strong>separador à parte</strong> para o qual vai e do qual volta. Nenhum dos dois permite ver os separadores e o trabalho ao mesmo tempo.</p>
+
+    <h2>Como abrir, mover e redimensionar o painel lateral</h2>
+    <ul>
+      <li><strong>Abra-o</strong> com o botão do painel lateral na barra de ferramentas, ou clicando no ícone de uma extensão, se essa extensão usar o painel lateral. Muitas extensões oferecem também um atalho de teclado.</li>
+      <li><strong>Mude de painel</strong> com o menu no topo do painel, que lista as ferramentas do Chrome e as extensões que disponibilizam um painel.</li>
+      <li><strong>Redimensione-o</strong> arrastando o limite interior.</li>
+      <li><strong>Mova-o para a esquerda ou para a direita</strong> nas definições do Chrome, em Aspeto (posição do painel lateral). À esquerda serve quem lê a partir da margem esquerda; à direita estorva menos.</li>
+    </ul>
+
+    <h2>Porque é que um gestor de separadores fica bem no painel lateral</h2>
+    <table>
+      <thead><tr><th>Onde fica o gestor de separadores</th><th>Vê-o enquanto trabalha?</th><th>Problema típico</th></tr></thead>
+      <tbody>
+        <tr><td>Pop-up da barra de ferramentas</td><td>Não — fecha-se quando clica na página</td><td>Serve para uma ação, cansa para organizar</td></tr>
+        <tr><td>Um separador próprio</td><td>Não — anda de um lado para o outro</td><td>Acrescenta mais um separador</td></tr>
+        <tr><td>A própria barra de separadores</td><td>Sim, mas apertado</td><td>Os títulos dos separadores encolhem até ficarem só ícones</td></tr>
+        <tr><td>Painel lateral</td><td>Sim</td><td>Ocupa alguma largura do ecrã</td></tr>
+      </tbody>
+    </table>
+    <p>Uma lista vertical também se lê melhor do que uma barra de separadores horizontal. Os títulos têm espaço para serem legíveis, e os grupos podem ser aninhados e recolhidos como pastas.</p>
+
+    <h2>O que o LB TAB Layers mostra no painel lateral</h2>
+    <table>
+      <thead><tr><th>Área</th><th>O que faz</th></tr></thead>
+      <tbody>
+        <tr><td>Barra de modos (topo)</td><td>Alterna entre <strong>Separadores</strong>, <strong>Limpar</strong>, <strong>Capturas</strong>, <strong>IA</strong> e <strong>PN</strong></td></tr>
+        <tr><td>Pesquisa e barra de fixados</td><td>Pesquisa tolerante a gralhas nos separadores guardados; até 10 sites preferidos fixados como ícones</td></tr>
+        <tr><td>Lista de grupos (meio)</td><td>Os seus grupos e subgrupos. ▶ abre os separadores de um grupo, ■ fecha-os, + guarda o separador atual</td></tr>
+        <tr><td>Separadores soltos / Histórico (7 dias) (em baixo)</td><td>Separadores abertos que ainda não estão guardados em lado nenhum, ou páginas que visitou nos últimos 7 dias (Histórico é PRO)</td></tr>
+      </tbody>
+    </table>
+    <p>Os separadores guardados têm um aspeto diferente consoante estejam abertos ou fechados, pelo que vê num relance o que está no ecrã. Pode arrastar o divisor entre a lista de grupos e a área de baixo — veja o <a href="../../en/blog/feature-panel-layout.html">esquema do painel</a>.</p>
+
+    <h2>O que pode fazer sem sair da página</h2>
+    <ul>
+      <li><strong>Guardar a página que está a ler</strong> com o + de um grupo, ou arrastando um separador de Separadores soltos para um grupo.</li>
+      <li><strong>Abrir algo em segundo plano.</strong> Clique com o botão do meio num separador guardado que esteja fechado e ele abre-se ao lado do separador atual, sem mudar para ele — como clicar com o botão do meio num link. Clicar com o botão do meio num separador aberto fecha-o.</li>
+      <li><strong>Mudar de projeto.</strong> ■ num grupo, ▶ noutro. O painel fica onde está enquanto os separadores mudam.</li>
+      <li><strong>Fazer perguntas sobre a página.</strong> O modo IA pode anexar a página que está a ver e resumi-la ou responder a perguntas. Com a IA integrada do Chrome, onde o seu Chrome a suportar, não é necessária uma chave de API.</li>
+      <li><strong>Ver as horas num relance.</strong> A área da barra de fixados inclui um relógio e um temporizador de trabalho.</li>
+    </ul>
+
+    <h2>Em que é que isto difere do painel de marcadores do próprio Chrome?</h2>
+    <p>O Chrome já consegue mostrar os seus marcadores no painel lateral, por isso é legítimo perguntar o que acrescenta um gestor de separadores. O painel de marcadores é uma lista de links guardados. Um gestor de separadores também conhece os seus separadores <strong>abertos</strong>:</p>
+    <ul>
+      <li>Mostra que páginas guardadas estão abertas neste momento e quais estão fechadas.</li>
+      <li>Consegue abrir ou fechar uma pasta inteira de separadores com um clique (▶ e ■), em vez de um link de cada vez.</li>
+      <li>Lista os separadores abertos que ainda não guardou em lado nenhum (<strong>Separadores soltos</strong>), para que os possa organizar antes de fechar a janela.</li>
+      <li>Acrescenta o que os marcadores não têm, como notas num separador guardado e uma pesquisa que tolera gralhas.</li>
+    </ul>
+    <p>Como o LB TAB Layers guarda os seus grupos como pastas de marcadores, os dois não competem: um grupo que cria no painel aparece também no painel de marcadores e no gestor de marcadores do Chrome, dentro da pasta «LB TAB Layers».</p>
+
+    <h2>Painel lateral ou sobreposição?</h2>
+    <p>O LB TAB Layers tem dois modos de apresentação, definidos nas definições:</p>
+    <ul>
+      <li><strong>Fixo (painel lateral predefinido)</strong> — o painel lateral do Chrome. A página fica mais estreita para lhe dar espaço. É o modo predefinido e é gratuito.</li>
+      <li><strong>Sobreposição</strong> — o painel desliza por cima da página e volta a esconder-se com um botão, pelo que a página mantém a largura total. Sobreposição é uma função PRO (incluída no período de teste gratuito).</li>
+    </ul>
+    <p>Num monitor largo, o painel lateral predefinido é normalmente a opção mais indicada: pode deixá-lo aberto o dia todo. No ecrã pequeno de um portátil, a sobreposição poupa largura.</p>
+
+    <h2>Como começar</h2>
+    <ol>
+      <li><strong>Instale o LB TAB Layers</strong> a partir da Chrome Web Store.</li>
+      <li><strong>Prima Alt+T</strong> (Option+T no Mac) para o abrir no painel lateral. Para mudar a tecla, vá a <code>chrome://extensions/shortcuts</code> — veja os <a href="../../en/blog/extension-shortcut-keys.html">atalhos de teclado de extensões</a>.</li>
+      <li><strong>Crie um grupo</strong> com o botão Novo grupo e arraste alguns separadores para dentro dele. Uma pasta de marcadores do Chrome com o mesmo nome aparece ao mesmo tempo.</li>
+      <li><strong>Deixe o painel aberto</strong> enquanto trabalha, e feche os separadores com ■ em vez do × da barra de separadores.</li>
+    </ol>
+
+
+    <h2>Perguntas frequentes</h2>
+
+    <h3>As extensões podem usar o painel lateral do Chrome?</h3>
+    <p>Sim. Desde o Chrome 114, as extensões podem mostrar o seu próprio painel no painel lateral. Escolhe-o no menu no topo do painel ou clicando no ícone da extensão.</p>
+
+    <h3>Como abro o LB TAB Layers no painel lateral?</h3>
+    <p>Prima Alt+T (Option+T no Mac) ou clique no ícone da extensão na barra de ferramentas. Pode mudar o atalho em chrome://extensions/shortcuts.</p>
+
+    <h3>Posso mover o painel lateral para a esquerda?</h3>
+    <p>Sim. Nas definições de Aspeto do Chrome, pode escolher se o painel lateral aparece à esquerda ou à direita.</p>
+
+    <h3>Um gestor de separadores no painel lateral torna o Chrome mais lento?</h3>
+    <p>O painel em si é uma única página, muito mais leve do que alguns separadores a mais. Um gestor de separadores costuma reduzir a utilização de memória no geral, porque permite fechar separadores sem receio.</p>
+
+    <div class="blog-cta-box"><h3>Os seus separadores, mesmo ao lado do seu trabalho.</h3><p>Abra o LB TAB Layers no painel lateral com Alt+T. Experimente todas as funcionalidades gratuitamente durante 3 meses.</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?hl=pt-PT&amp;utm_source=blog&amp;utm_campaign=pt-pt_chrome-side-panel-tab-manager" class="btn">Adicionar ao Chrome gratuitamente →</a></div>
+
+    <p><a href="../../en/blog/chrome-side-panel-tab-manager.html" lang="en" hreflang="en">English version →</a></p>
+  </article>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="../../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>Produção de vídeo e motion graphics<br>Kobe, Japão</p></div>
+        <div class="footer-links"><h3 class="footer-h">LB TAB Layers</h3><a href="../../pt/quick-start.html">Início rápido</a><a href="../../en/blog/operation-guide.html">Guide (English)</a><a href="../../en/">English</a><a href="../../">日本語</a></div>
+        <div class="footer-links"><h3 class="footer-h">Liquid Block</h3><a href="https://www.liquid-block.com">liquid-block.com</a><a href="../../en/privacy-policy.html">Política de privacidade</a><a href="mailto:info@liquid-block.com">Contacto</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X (@LBTabLayers)</a></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="../../script.js"></script>
+</body>
+</html>

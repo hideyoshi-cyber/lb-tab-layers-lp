@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><meta name="robots" content="max-image-preview:large">
+  <title>Gestionnaire d’onglets du panneau latéral Chrome : vos onglets près de la page | LB TAB Layers Blog</title>
+  <meta name="description" content="Le panneau latéral de Chrome peut accueillir des extensions. Son fonctionnement, comment l’ouvrir et le déplacer, et ce qu’y fait un gestionnaire d’onglets comme LB TAB Layers.">
+  <link rel="canonical" href="https://tablayers.liquid-block.com/fr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="en" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ja" href="https://tablayers.liquid-block.com/blog/chrome-side-panel-guide.html">
+  <link rel="alternate" hreflang="ko" href="https://tablayers.liquid-block.com/ko/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hans" href="https://tablayers.liquid-block.com/zh/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="zh-Hant" href="https://tablayers.liquid-block.com/zh-tw/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="de" href="https://tablayers.liquid-block.com/de/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="fr" href="https://tablayers.liquid-block.com/fr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es" href="https://tablayers.liquid-block.com/es/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="es-419" href="https://tablayers.liquid-block.com/es-419/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-BR" href="https://tablayers.liquid-block.com/pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pt-PT" href="https://tablayers.liquid-block.com/pt-pt/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="it" href="https://tablayers.liquid-block.com/it/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="nl" href="https://tablayers.liquid-block.com/nl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="pl" href="https://tablayers.liquid-block.com/pl/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="tr" href="https://tablayers.liquid-block.com/tr/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="ru" href="https://tablayers.liquid-block.com/ru/blog/chrome-side-panel-tab-manager.html">
+  <link rel="alternate" hreflang="x-default" href="https://tablayers.liquid-block.com/en/blog/chrome-side-panel-tab-manager.html">
+  <meta property="og:title" content="Un gestionnaire d’onglets dans le panneau latéral de Chrome"><meta property="og:description" content="Comment fonctionne le panneau latéral de Chrome, comment l’ouvrir et le déplacer, et pourquoi un gestionnaire d’onglets y est mieux placé que dans un pop-up ou un onglet séparé."><meta property="og:type" content="article"><meta property="og:url" content="https://tablayers.liquid-block.com/fr/blog/chrome-side-panel-tab-manager.html"><meta property="og:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp"><meta property="og:site_name" content="LB TAB Layers"><meta property="og:locale" content="fr_FR">
+  <meta property="article:published_time" content="2026-12-31T00:00:00+09:00">
+  <meta name="twitter:card" content="summary_large_image"><meta name="twitter:site" content="@LBTabLayers"><meta name="twitter:title" content="Un gestionnaire d’onglets dans le panneau latéral de Chrome"><meta name="twitter:description" content="Comment fonctionne le panneau latéral de Chrome, comment l’ouvrir et le déplacer, et pourquoi un gestionnaire d’onglets y est mieux placé que dans un pop-up ou un onglet séparé."><meta name="twitter:image" content="https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp">
+  <script type="application/ld+json">
+  [{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LB TAB Layers","item":"https://tablayers.liquid-block.com/fr/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://tablayers.liquid-block.com/fr/blog/"},{"@type":"ListItem","position":3,"name":"Gestionnaire d’onglets dans le panneau latéral","item":"https://tablayers.liquid-block.com/fr/blog/chrome-side-panel-tab-manager.html"}]},{"@context":"https://schema.org","@type":"Article","headline":"Utiliser un gestionnaire d’onglets dans le panneau latéral de Chrome — ce qu’est le panneau latéral, comment l’ouvrir et pourquoi les onglets y ont leur place","inLanguage":"fr","author":{"@type":"Organization","name":"Liquid Block Inc.","url":"https://www.liquid-block.com"},"publisher":{"@type":"Organization","name":"Liquid Block Inc.","logo":{"@type":"ImageObject","url":"https://tablayers.liquid-block.com/icon128.png"}},"datePublished":"2026-12-31","image":"https://tablayers.liquid-block.com/blog/hero-bookmarks-panel.webp","mainEntityOfPage":"https://tablayers.liquid-block.com/fr/blog/chrome-side-panel-tab-manager.html"}]
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/png" href="../../favicon.png"><link rel="stylesheet" href="../../style.css"><link rel="stylesheet" href="../../blog/blog.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Les extensions peuvent-elles utiliser le panneau latéral de Chrome ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Depuis Chrome 114, les extensions peuvent afficher leur propre panneau dans le panneau latéral. Vous le choisissez dans le menu en haut du panneau ou en cliquant sur l’icône de l’extension."}},{"@type":"Question","name":"Comment ouvrir LB TAB Layers dans le panneau latéral ?","acceptedAnswer":{"@type":"Answer","text":"Appuyez sur Alt+T (Option+T sur Mac), ou cliquez sur l’icône de l’extension dans la barre d’outils. Vous pouvez changer le raccourci sur chrome://extensions/shortcuts."}},{"@type":"Question","name":"Puis-je déplacer le panneau latéral à gauche ?","acceptedAnswer":{"@type":"Answer","text":"Oui. Dans les paramètres Apparence de Chrome, vous pouvez choisir si le panneau latéral s’affiche à gauche ou à droite."}},{"@type":"Question","name":"Un gestionnaire d’onglets dans le panneau latéral ralentit-il Chrome ?","acceptedAnswer":{"@type":"Answer","text":"Le panneau lui-même est une seule page, bien plus légère que quelques onglets en plus. Un gestionnaire d’onglets réduit en général l’utilisation de la mémoire dans l’ensemble, car il permet de fermer des onglets sans crainte."}}]}
+  </script>
+<!-- ga4 --><script async src="https://www.googletagmanager.com/gtag/js?id=G-RX0QPBT7ZW"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag("js",new Date());gtag("config","G-RX0QPBT7ZW",{allow_google_signals:false,allow_ad_personalization_signals:false});</script>
+</head>
+<body>
+  <header id="site-header">
+    <nav class="nav-container">
+      <a href="https://tablayers.liquid-block.com/fr/" class="logo" aria-label="LB TAB Layers"><img src="../../liquidLogo.svg" alt="Liquid Block" class="logo-icon" width="45" height="45"><span class="logo-text">TAB Layers</span></a>
+      <div class="nav-links"><a href="../blog/" data-intl-blog>Blog</a>
+        <a href="../quick-start.html">Comment ça marche</a>
+        <a href="../#privacy">Confidentialité</a>
+        <a href="../#faq">FAQ</a>
+        <a href="../quick-start.html">Démarrage rapide</a>
+        <a href="../../en/" title="English">🌐 EN</a>
+      </div>
+      <a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=lp&amp;utm_campaign=fr_nav" class="nav-cta">Ajouter à Chrome</a>
+    </nav>
+  </header>
+
+  <section class="blog-hero"><div class="container"><span class="blog-tag">Guide</span><h1>Gestionnaire d’onglets dans le panneau latéral de Chrome : vos onglets à côté de la page</h1><p class="blog-meta"><time datetime="2026-12-31">31 déc. 2026</time> · Liquid Block Inc. · 6 min de lecture</p></div></section>
+
+  <article class="blog-content">
+    <img src="../../blog/hero-bookmarks-panel.webp" alt="Un gestionnaire d’onglets ouvert dans le panneau latéral de Chrome" style="width:100%; border-radius:var(--radius-lg); margin-bottom:2rem;">
+
+    <p class="ai-answer">Le <strong>panneau latéral</strong> de Chrome est une colonne à côté de la page. Il peut afficher les outils de Chrome — comme les favoris et la liste de lecture — ou le panneau d’une extension. Un gestionnaire d’onglets dans le panneau latéral reste ouvert <strong>pendant que vous naviguez</strong> : vous pouvez enregistrer, retrouver, ouvrir et fermer des onglets sans quitter la page. LB TAB Layers s’ouvre dans le panneau latéral avec <strong>Alt+T</strong> (Option+T sur Mac) et range vos onglets dans des groupes enregistrés comme favoris Chrome.</p>
+
+    <h2>Ce qu’est le panneau latéral de Chrome</h2>
+    <p>Le panneau latéral est une colonne de largeur réglable, sur un côté de la fenêtre du navigateur. Il partage l’écran avec la page au lieu de la recouvrir. Chrome s’en sert pour ses propres outils — favoris, liste de lecture, mode Lecture et d’autres, selon votre version — et depuis Chrome 114, les extensions peuvent y placer leur propre panneau.</p>
+    <p>Ce dernier point compte pour la gestion des onglets. Avant le panneau latéral, un gestionnaire d’onglets n’avait que deux endroits possibles : un petit <strong>pop-up</strong> qui se ferme dès que vous cliquez sur la page, ou un <strong>onglet séparé</strong> vers lequel vous faites des allers-retours. Aucun des deux ne permet de voir en même temps vos onglets et votre travail.</p>
+
+    <h2>Ouvrir, déplacer et redimensionner le panneau latéral</h2>
+    <ul>
+      <li><strong>Ouvrez-le</strong> avec le bouton du panneau latéral dans la barre d’outils, ou en cliquant sur l’icône d’une extension si celle-ci utilise le panneau latéral. Beaucoup d’extensions proposent aussi un raccourci clavier.</li>
+      <li><strong>Changez de panneau</strong> avec le menu en haut du panneau, qui liste les outils de Chrome et les extensions qui proposent un panneau.</li>
+      <li><strong>Redimensionnez-le</strong> en faisant glisser son bord intérieur.</li>
+      <li><strong>Placez-le à gauche ou à droite</strong> dans les paramètres de Chrome, sous Apparence (position du panneau latéral). À gauche, il convient à ceux qui lisent depuis le bord gauche ; à droite, il gêne moins.</li>
+    </ul>
+
+    <h2>Pourquoi un gestionnaire d’onglets a sa place dans le panneau latéral</h2>
+    <table>
+      <thead><tr><th>Où se trouve le gestionnaire d’onglets</th><th>Visible pendant le travail ?</th><th>Problème courant</th></tr></thead>
+      <tbody>
+        <tr><td>Pop-up de la barre d’outils</td><td>Non — il se ferme quand vous cliquez sur la page</td><td>Bien pour une action, fatigant pour trier</td></tr>
+        <tr><td>Son propre onglet</td><td>Non — vous faites des allers-retours</td><td>Ajoute encore un onglet</td></tr>
+        <tr><td>La barre d’onglets elle-même</td><td>Oui, mais à l’étroit</td><td>Les titres des onglets se réduisent à des icônes</td></tr>
+        <tr><td>Panneau latéral</td><td>Oui</td><td>Prend un peu de largeur d’écran</td></tr>
+      </tbody>
+    </table>
+    <p>Une liste verticale se lit aussi mieux qu’une barre d’onglets horizontale. Les titres ont la place d’être lisibles, et les groupes peuvent être imbriqués et repliés comme des dossiers.</p>
+
+    <h2>Ce que LB TAB Layers affiche dans le panneau latéral</h2>
+    <table>
+      <thead><tr><th>Zone</th><th>À quoi elle sert</th></tr></thead>
+      <tbody>
+        <tr><td>Barre des modes (en haut)</td><td>Passer de <strong>Onglets</strong> à <strong>Nettoyer</strong>, <strong>Captures</strong>, <strong>IA</strong> et <strong>TB</strong></td></tr>
+        <tr><td>Recherche et barre d’épingles</td><td>Recherche tolérante aux fautes de frappe dans les onglets enregistrés ; jusqu’à 10 sites favoris épinglés sous forme d’icônes</td></tr>
+        <tr><td>Liste des groupes (au milieu)</td><td>Vos groupes et sous-groupes. ▶ ouvre les onglets d’un groupe, ■ les ferme, + enregistre l’onglet actuel</td></tr>
+        <tr><td>Onglets seuls / Historique (7 jours) (en bas)</td><td>Les onglets ouverts qui ne sont encore enregistrés nulle part, ou les pages visitées ces 7 derniers jours (Historique est une fonction PRO)</td></tr>
+      </tbody>
+    </table>
+    <p>Les onglets enregistrés n’ont pas le même aspect selon qu’ils sont ouverts ou fermés : vous voyez d’un coup d’œil ce qui est à l’écran. Vous pouvez faire glisser le séparateur entre la liste des groupes et la zone du bas — voir la <a href="../../en/blog/feature-panel-layout.html">disposition du panneau</a>.</p>
+
+    <h2>Ce que vous pouvez faire sans quitter la page</h2>
+    <ul>
+      <li><strong>Enregistrer la page que vous lisez</strong> avec le + d’un groupe, ou en faisant glisser un onglet depuis Onglets seuls vers un groupe.</li>
+      <li><strong>Ouvrir quelque chose en arrière-plan.</strong> Faites un clic du milieu sur un onglet enregistré fermé : il s’ouvre à côté de votre onglet actuel sans que vous y basculiez — comme un clic du milieu sur un lien. Un clic du milieu sur un onglet ouvert le ferme.</li>
+      <li><strong>Changer de projet.</strong> ■ sur un groupe, ▶ sur un autre. Le panneau reste en place pendant que les onglets changent.</li>
+      <li><strong>Poser une question sur la page.</strong> Le mode IA peut joindre la page que vous consultez, puis la résumer ou répondre à vos questions. Avec l’IA intégrée à Chrome, là où votre Chrome la prend en charge, aucune clé API n’est nécessaire.</li>
+      <li><strong>Jeter un œil à l’heure.</strong> La zone de la barre d’épingles comprend une horloge et un minuteur de travail.</li>
+    </ul>
+
+    <h2>Quelle différence avec le panneau des favoris de Chrome ?</h2>
+    <p>Chrome sait déjà afficher vos favoris dans le panneau latéral ; il est donc normal de se demander ce qu’apporte un gestionnaire d’onglets. Le panneau des favoris est une liste de liens enregistrés. Un gestionnaire d’onglets connaît aussi vos onglets <strong>ouverts</strong> :</p>
+    <ul>
+      <li>Il montre quelles pages enregistrées sont ouvertes en ce moment et lesquelles sont fermées.</li>
+      <li>Il peut ouvrir ou fermer tout un dossier d’onglets en un clic (▶ et ■), au lieu d’un lien à la fois.</li>
+      <li>Il liste les onglets ouverts que vous n’avez encore enregistrés nulle part (<strong>Onglets seuls</strong>), pour que vous puissiez les trier avant de fermer la fenêtre.</li>
+      <li>Il ajoute ce que les favoris n’ont pas, comme des notes sur un onglet enregistré et une recherche qui tolère les fautes de frappe.</li>
+    </ul>
+    <p>Comme LB TAB Layers enregistre ses groupes sous forme de dossiers de favoris, les deux ne se font pas concurrence : un groupe créé dans le panneau apparaît aussi dans le panneau des favoris et le gestionnaire de favoris de Chrome, dans le dossier « LB TAB Layers ».</p>
+
+    <h2>Panneau latéral ou Overlay ?</h2>
+    <p>LB TAB Layers a deux modes d’affichage, à choisir dans les paramètres :</p>
+    <ul>
+      <li><strong>Fixe (panneau latéral standard)</strong> — le panneau latéral de Chrome. La page se rétrécit pour lui faire de la place. C’est le mode par défaut, et il est gratuit.</li>
+      <li><strong>Overlay</strong> — le panneau glisse par-dessus la page et se masque à nouveau avec un bouton : la page garde toute sa largeur. Overlay est une fonction PRO (incluse dans l’essai gratuit).</li>
+    </ul>
+    <p>Sur un écran large, le panneau latéral standard est en général le choix le plus adapté : vous pouvez le laisser ouvert toute la journée. Sur un petit écran d’ordinateur portable, Overlay économise de la largeur.</p>
+
+    <h2>Pour commencer</h2>
+    <ol>
+      <li><strong>Installez LB TAB Layers</strong> depuis le Chrome Web Store.</li>
+      <li><strong>Appuyez sur Alt+T</strong> (Option+T sur Mac) pour l’ouvrir dans le panneau latéral. Pour changer la touche, allez sur <code>chrome://extensions/shortcuts</code> — voir les <a href="../../en/blog/extension-shortcut-keys.html">raccourcis clavier des extensions</a>.</li>
+      <li><strong>Créez un groupe</strong> avec le bouton Nouveau groupe et faites-y glisser quelques onglets. Un dossier de favoris Chrome du même nom apparaît en même temps.</li>
+      <li><strong>Laissez le panneau ouvert</strong> pendant que vous travaillez, et fermez les onglets avec ■ plutôt qu’avec le × de la barre d’onglets.</li>
+    </ol>
+
+
+    <h2>Questions fréquentes</h2>
+
+    <h3>Les extensions peuvent-elles utiliser le panneau latéral de Chrome ?</h3>
+    <p>Oui. Depuis Chrome 114, les extensions peuvent afficher leur propre panneau dans le panneau latéral. Vous le choisissez dans le menu en haut du panneau ou en cliquant sur l’icône de l’extension.</p>
+
+    <h3>Comment ouvrir LB TAB Layers dans le panneau latéral ?</h3>
+    <p>Appuyez sur Alt+T (Option+T sur Mac), ou cliquez sur l’icône de l’extension dans la barre d’outils. Vous pouvez changer le raccourci sur chrome://extensions/shortcuts.</p>
+
+    <h3>Puis-je déplacer le panneau latéral à gauche ?</h3>
+    <p>Oui. Dans les paramètres Apparence de Chrome, vous pouvez choisir si le panneau latéral s’affiche à gauche ou à droite.</p>
+
+    <h3>Un gestionnaire d’onglets dans le panneau latéral ralentit-il Chrome ?</h3>
+    <p>Le panneau lui-même est une seule page, bien plus légère que quelques onglets en plus. Un gestionnaire d’onglets réduit en général l’utilisation de la mémoire dans l’ensemble, car il permet de fermer des onglets sans crainte.</p>
+
+    <div class="blog-cta-box"><h3>Vos onglets, juste à côté de votre travail.</h3><p>Ouvrez LB TAB Layers dans le panneau latéral avec Alt+T. Essayez toutes les fonctions gratuitement pendant 30 jours.</p><a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?hl=fr&amp;utm_source=blog&amp;utm_campaign=fr_chrome-side-panel-tab-manager" class="btn">Ajouter à Chrome gratuitement →</a></div>
+
+    <p><a href="../../en/blog/chrome-side-panel-tab-manager.html" lang="en" hreflang="en">English version →</a></p>
+  </article>
+
+  <footer id="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><img src="../../liquidLogo.svg" alt="Liquid Block" class="footer-logo" width="64" height="64"><p>Liquid Block Inc.<br>Production vidéo et motion design<br>Kobe, Japon</p></div>
+        <div class="footer-links"><h3 class="footer-h">LB TAB Layers</h3><a href="../quick-start.html">Démarrage rapide</a><a href="../../en/blog/operation-guide.html">Guide (English)</a><a href="../../en/">English</a><a href="../../">日本語</a></div>
+        <div class="footer-links"><h3 class="footer-h">Liquid Block</h3><a href="https://www.liquid-block.com">liquid-block.com</a><a href="../../en/privacy-policy.html">Politique de confidentialité</a><a href="mailto:info@liquid-block.com">Contact</a><a href="https://x.com/LBTabLayers" target="_blank" rel="noopener">X (@LBTabLayers)</a></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Liquid Block Inc. All rights reserved.</p></div>
+    </div>
+  </footer>
+  <script src="../../script.js"></script>
+</body>
+</html>
