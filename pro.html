@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="robots" content="noindex, nofollow">
-<title>PRO のプラン（準備中） | LB TAB Layers</title>
+<title>PRO のプランを選ぶ | LB TAB Layers</title>
 <link rel="icon" href="favicon.png">
 <style>
   /* 拡張機能の「PRO にする」から開くページ。検索には出さない */
@@ -45,34 +45,181 @@
 <body>
 <div class="wrap">
   <a class="brand" href="./"><img src="lb-logo.svg" alt="">LB TAB Layers</a>
-  <h1>新しいプランの受付を準備しています</h1>
-  <p class="lead">2027 年からの PRO のプランは、まもなくこのページから申し込めるようになります。少しだけお待ちください。</p>
+  <h1>PRO のプランを選ぶ</h1>
+  <p class="lead">まずは 30 日間、すべての機能を無料で使ってみてから決めてください。</p>
 
-  <div class="card">
-    <h2>2027 年からのプラン</h2>
-    <ul style="margin-top:10px">
-      <li>月ごと：$3.33</li>
-      <li>1 年：$19.99</li>
-      <li>3 年：$39.99</li>
+  <!-- 下見（リハーサル）：?preview=合い言葉 で開いたときだけ出る。運営の人が、年内に 2027 年の道を確かめるためのもの -->
+  <section class="msg" id="pv" hidden lang="ja">
+    <p><b>下見（リハーサル）中です。</b>2027 年 1 月 1 日からの画面を出しています。<b>ここからの支払いは本物です</b>（確かめたら、Stripe で返金と解約をしてください）。</p>
+    <p>いまの時期：<b id="pv-phase"></b>　<a id="pv-sub" href="#">サブスクリプションの時期</a>・<a id="pv-grace" href="#">年が明けた直後</a></p>
+    <p>確かめに使う番号：<code id="pv-ext"></code>　<a id="pv-new" href="#">番号を新しくする</a></p>
+    <p><button class="go sub" type="button" id="pv-check" style="padding:6px 16px;min-height:0">この番号の状態を確かめる</button></p>
+    <div id="pv-out" style="font-size:14px"></div>
+  </section>
+  <p class="msg" id="noext" hidden><b>このページは、LB TAB Layers の「PRO にする」ボタンから開いてください。</b>まだ入れていない方は、<a href="https://chromewebstore.google.com/detail/lb-tab-layers/gcniamnnhmkppdlfejcmncjbabaamjej?utm_source=site&amp;utm_medium=pro">Chrome に追加（無料）</a>から。入れてから 30 日間は、すべての機能を無料で試せます。</p>
+  <p class="msg" id="err" role="alert" hidden></p>
+  <div class="plans" id="plans" aria-live="polite"><p class="card" id="loading">プランを読み込んでいます…</p></div>
+
+  <section class="card">
+    <ul>
+      <li><b>カードは、解約するまで自動で更新されます。</b>いつでも解約でき、支払い済みの期間の終わりまで使えます。解約は、LB TAB Layers の上の「PRO」の印 →「お支払いと解約の手続き」からできます。</li>
+      <li><b>PayPay でのお支払いは、自動更新になりません。</b>期間が終わると PRO は終わります。続けて使う場合は、もう一度お支払いください。</li>
+      <li>表示は税別です。消費税などは、支払いの画面でご住所に合わせて計算して表示します。</li>
+      <li>2026 年までに PRO を買った方は、永続ライセンスです。お手続きは要りません。</li>
     </ul>
-    <p style="margin-top:10px;color:var(--sub);font-size:14px">いずれも税別です。</p>
-  </div>
+    <p id="edu" hidden style="margin-top:12px">学生のコードをお持ちの方は <button class="link" type="button" data-plan="edu">こちらから（3 年間無料・自動更新なし）</button></p>
+  </section>
 
-  <div class="card">
-    <h2>いまお使いの方へ</h2>
-    <ul style="margin-top:10px">
-      <li>無料の 30 日間は、これまでどおりすべての機能を使えます。</li>
-      <li>2026 年中に PRO を購入した方は、そのまま使い続けられます。手続きは要りません。</li>
-      <li>無料の期間が終わったあとも、保存したグループとブックマークは消えません。</li>
+  <!-- 解約のしかた（拡張機能の「お支払いと解約の手続き」は、サーバーが手続きのページを返さないとき、ここ #manage を開く） -->
+  <section class="card" id="manage" aria-labelledby="h-manage" hidden>
+    <h2 id="h-manage" style="margin-bottom:10px">解約・お支払い方法の変更</h2>
+    <ul>
+      <li>サブスクリプションは、いつでも解約できます。解約しても、お支払い済みの期間の終わりまでは PRO のままお使いいただけます。</li>
+      <li>手続きは、LB TAB Layers の上の「PRO」の印を押して出る「お支払いと解約の手続き」からどうぞ。あなた専用の手続きのページ（Stripe）が開きます。</li>
+      <li>見つからないときは、お支払いに使ったメールアドレスから <span class="mail">info@liquid-block.com</span> へ「解約」とお送りください。こちらで手続きします。</li>
+      <li>PayPay でのお支払いは自動更新にならないため、解約の手続きは要りません。</li>
     </ul>
-  </div>
-
-  <div class="card">
-    <h2>お急ぎの方・お困りの方</h2>
-    <p style="margin-top:10px">メールでご連絡ください：<span class="mail">info@liquid-block.com</span></p>
-  </div>
+    <p id="portal" hidden style="margin-top:14px"><button class="go" id="portal-open" type="button">手続きのページを開く</button><br><small style="color:var(--sub)">解約・カードの変更・領収書の確認ができます（Stripe のページが開きます）。</small></p>
+    <p id="portal-msg" hidden style="margin-top:10px;color:var(--sub)"></p>
+  </section>
 
   <p class="foot"><a href="tokushoho.html">特定商取引法に基づく表記</a><a href="terms.html">利用規約</a><a href="privacy-policy.html">プライバシーポリシー</a><a href="en/pro.html">English</a></p>
 </div>
+<script>
+(function () {
+  var API = 'https://www.liquid-block.com/_functions';
+  var S = {"lang":"ja","portalNone":"この拡張機能には、カードのサブスクリプションの記録が見つかりませんでした。PayPay・学生のコード・永続ライセンスの方は、解約の手続きは要りません。","portalFail":"手続きのページを開けませんでした。少し待って、もう一度お試しください。","already":"この拡張機能は、もうサブスクリプションをお使いです。変更や解約は、下の「手続きのページを開く」からどうぞ。","fail":"いまプランを読み込めません。少し待ってから開き直してください。続くときは <span class=\"mail\">info@liquid-block.com</span> へご連絡ください。","payfail":"支払いの画面を開けませんでした。少し待ってからもう一度お試しください。","lifeName":"PRO（永続ライセンス）","lifeNote":"1回払い・税別。2026年12月31日（日本時間）までのご購入は、LB TAB Layers の提供が続くあいだ、追加のお支払いなしで使えます。自動更新はありません。","lifeBtn":"購入に進む","lifeAfter":"2027年1月1日（日本時間）からは、自動更新のサブスクリプション（3年・年・月）に変わります。","graceNote":"お住まいの地域は、まだ 2026 年 12 月 31 日です。今日のうちは、永続ライセンス（1回払い）もお選びいただけます。","graceLifeNote":"1回払い・税別。LB TAB Layers の提供が続くあいだ、追加のお支払いなしで使えます。自動更新はありません。","plan":{"y3":"3年プラン","y":"年プラン","m":"月プラン"},"per":{"y3":"3年ごと","y":"1年ごと","m":"1か月ごと"},"best":"月プランの 1 年分とほぼ同じ料金で、3 年使えます","tax":"税別","card":"カードで申し込む","cardSub":"自動更新","paypay":"PayPay で支払う","paypaySub":"自動更新なし"};
+  var ja = S.lang === 'ja';
+  // 拡張機能が付けてくる番号（# の後ろ。サーバーの記録には残らない）
+  var ext = (location.hash.match(/[#&]ext=([^&]+)/) || [])[1];
+  ext = ext ? decodeURIComponent(ext) : '';
+  var $ = function (id) { return document.getElementById(id); };
+  var plans = $('plans'), err = $('err');
+  // 下見（リハーサル）：?preview=合い言葉 で開くと、年内でも 2027 年の売り方を通して確かめられる（合い言葉は、サーバーが確かめる）。
+  // &phase=grace で「年が明けた直後（まだ 12 月 31 日の地域）」。番号が無ければ、確かめ用の番号を作って、このブラウザに覚えておく
+  var pvKey = (location.search.match(/[?&]preview=([A-Za-z0-9_-]+)/) || [])[1] || '';
+  var pvPhase = /[?&]phase=grace(&|$)/.test(location.search) ? 'grace' : '';
+  var pvQuery = pvKey ? '?preview=' + pvKey + (pvPhase ? '&phase=grace' : '') : '';
+  if (pvKey && !ext) {
+    try { ext = localStorage.getItem('lbt_rehearsal_ext') || ''; } catch (e) { /* 覚えられなくても進める */ }
+    if (!ext) ext = 'rehearsal_' + Date.now().toString(36) + Math.random().toString(36).slice(2, 6);
+    try { localStorage.setItem('lbt_rehearsal_ext', ext); } catch (e) { /* noop */ }
+  }
+  // 解約のしかたを見に来た人（#manage）：その案内を出し、「ボタンから開いてください」は出さない
+  var forManage = /(^|&)manage($|&)/.test(location.hash.slice(1));
+  if (forManage) $('manage').hidden = false;
+  // 手続きのページ（Stripe）：番号が分かっているときだけ、その人専用のページを開くボタンを出す（解約のしかたを見に来た人・もう申し込んでいる人）
+  function showPortal() { if (ext) { $('manage').hidden = false; $('portal').hidden = false; } }
+  function openPortal() {
+    var b = $('portal-open'), msg = $('portal-msg');
+    b.disabled = true; msg.hidden = true;
+    fetch(API + '/tblPortal', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ extensionId: ext, lang: S.lang }) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d && d.url && /^https:\/\/billing\.stripe\.com\//.test(d.url)) { location.href = d.url; return; }
+        b.disabled = false; msg.textContent = (d && d.error === 'no_subscription') ? S.portalNone : S.portalFail; msg.hidden = false;
+      })
+      .catch(function () { b.disabled = false; msg.textContent = S.portalFail; msg.hidden = false; });
+  }
+  $('portal-open').addEventListener('click', openPortal);
+  if (forManage) showPortal();
+  if (!ext && !forManage) $('noext').hidden = false;
+  function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
+  function money(o) { return ja ? '¥' + Number(o.jpy).toLocaleString('ja-JP') : '$' + Number(o.usd).toFixed(2); }
+  function btn(label, sub, plan, pay, cls) {
+    return '<button class="go ' + (cls || '') + '" type="button" data-plan="' + esc(plan) + '"' + (pay ? ' data-pay="' + esc(pay) + '"' : '') + (ext ? '' : ' disabled') + '>' + esc(label) + (sub ? '<small>' + esc(sub) + '</small>' : '') + '</button>';
+  }
+  function showError(html) { err.innerHTML = html; err.hidden = false; }
+  function line(parent, text) { var p = document.createElement('p'); p.textContent = text; parent.appendChild(p); }
+  function showPreview(o) {
+    if (!pvKey) return;
+    if (!o || !o.preview) { showError('下見の合い言葉が合っていないか、下見の入口が閉じています（2027 年 1 月 1 日からは使えません）。'); return; }
+    $('pv').hidden = false;
+    showPortal();   // 下見では、手続きのページ（解約・カードの変更）もここから開いて確かめる
+    $('pv-ext').textContent = ext;
+    $('pv-phase').textContent = pvPhase ? '年が明けた直後（まだ 12 月 31 日の地域の人に、永続も出る時間）' : 'サブスクリプションの時期';
+    $('pv-sub').href = '?preview=' + pvKey + '#ext=' + encodeURIComponent(ext);
+    $('pv-grace').href = '?preview=' + pvKey + '&phase=grace#ext=' + encodeURIComponent(ext);
+  }
+  function checkStatus() {
+    var out = $('pv-out'); out.textContent = ''; line(out, '確かめています…');
+    fetch(API + '/tblPreviewStatus?preview=' + pvKey + '&ext=' + encodeURIComponent(ext))
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        out.textContent = '';
+        if (!d || !d.verify) { line(out, '確かめられませんでした：' + ((d && d.error) || '')); return; }
+        var v = d.verify, day = function (s) { return s ? new Date(s).toLocaleString('ja-JP') : '—'; };
+        line(out, 'PRO：' + (v.paid ? 'はい' : 'いいえ') + (v.paid ? '　／　種類：' + ({ sub: 'サブスクリプション', term: '期間ぶんの支払い（PayPay）', edu: '学生', paid: '1 回払い' }[v.kind] || v.kind) : ''));
+        if (v.paid) line(out, '永続：' + (v.lifetime ? 'はい' : 'いいえ') + '　／　自動更新：' + (v.renews ? 'あり' : 'なし') + '　／　期限：' + (v.lifetime ? 'なし' : day(v.expiresAt)));
+        (d.records || []).forEach(function (r, i) {
+          line(out, '記録 ' + (i + 1) + '：' + (r.paid ? '支払い済み' : '支払い前') + '・' + (r.kind || '—') + (r.plan ? '・' + r.plan : '') + (r.subStatus ? '・' + r.subStatus : '') +
+            (r.cancelAtPeriodEnd ? '・期間の終わりで解約' : '') + (r.lifetime ? '・永続の印' : '') + (r.preview ? '・下見' : '') + (r.periodEnd ? '・期間の終わり ' + day(r.periodEnd) : ''));
+        });
+        if (!(d.records || []).length) line(out, 'この番号の記録は、まだありません。');
+      })
+      .catch(function () { out.textContent = ''; line(out, '確かめられませんでした。少し待って、もう一度押してください。'); });
+  }
+  function render(o) {
+    var h = '';
+    showPreview(o);
+    if (o.mode === 'subscription') {
+      $('manage').hidden = false;   // サブスクリプションを売っている時期は、解約のしかたをいつも出す
+      // 海外でまだ 12 月 31 日の人：永続（1 回払い）も選べる。サーバーが受け付けている間（o.life）で、見ている人の時計がまだ 2026 年のときだけ出す
+      var grace = !!(o.life && new Date().getFullYear() === 2026);
+      if (grace) {
+        h += '<section class="card plan best" id="grace"><h2>' + esc(S.lifeName) + '</h2><p class="price">' + money(o.life) + '</p>' +
+          '<p style="color:var(--accent);font-weight:700;margin-top:6px">' + esc(S.graceNote) + '</p><p>' + esc(S.graceLifeNote) + '</p>' +
+          '<div class="btns">' + btn(S.lifeBtn, '', 'life') + '</div></section>';
+      }
+      (o.plans || []).forEach(function (p) {
+        h += '<section class="card plan' + (p.id === 'y3' && !grace ? ' best' : '') + '"><h2>' + esc(S.plan[p.id] || p.id) + '</h2>' +
+          '<p class="price">' + money(p) + '<small>' + esc(S.per[p.id] || '') + '・' + esc(S.tax) + '</small></p>' +
+          (p.id === 'y3' ? '<span class="tag">' + esc(S.best) + '</span>' : '') +
+          '<div class="btns">' + btn(S.card, S.cardSub, p.id, 'card') + (ja && o.paypay ? btn(S.paypay, S.paypaySub, p.id, 'paypay', 'sub') : '') + '</div></section>';
+      });
+      $('edu').hidden = !ext;
+    } else {
+      h = '<section class="card plan best"><h2>' + esc(S.lifeName) + '</h2>' +
+        '<p class="price">' + money(o) + '</p><p>' + esc(S.lifeNote) + '</p>' +
+        '<div class="btns">' + btn(S.lifeBtn, '', 'life') + '</div><p style="margin-top:12px;color:var(--sub);font-size:14px">' + esc(S.lifeAfter) + '</p></section>';
+    }
+    plans.innerHTML = h;
+  }
+  function go(plan, pay) {
+    if (!ext) return;
+    err.hidden = true;
+    var all = document.querySelectorAll('button[data-plan]');
+    all.forEach(function (b) { b.disabled = true; });
+    // 'life'＝2026 年までの 1 回払い（今までと同じ送り方）。それ以外はプランと払い方を送る
+    //   （plan:'life' も付ける：年が明けたあとの「まだ 12 月 31 日の人」の永続は、これでサーバーが 1 回払いと見分ける。2026 年のうちは、サーバーは plan を見ない）
+    var body = plan === 'life' ? { extensionId: ext, price: 12.99, currency: ja ? 'JPY' : 'USD', plan: 'life', lang: S.lang } : { extensionId: ext, plan: plan, pay: pay || 'card', lang: S.lang };
+    if (pvKey) { body.preview = pvKey; if (pvPhase) body.phase = pvPhase; }   // 下見（リハーサル）
+    fetch(API + '/tblCheckout', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+      .then(function (r) { return r.json(); })
+      .then(function (d) {
+        if (d && d.checkoutUrl && /^https:\/\/checkout\.stripe\.com\//.test(d.checkoutUrl)) { location.href = d.checkoutUrl; return; }
+        // もう申し込んでいる番号：2 つめは作らず、手続きのページへ案内する
+        if (d && d.alreadySubscribed) { all.forEach(function (b) { b.disabled = false; }); showError(esc(S.already)); showPortal(); $('manage').scrollIntoView({ behavior: 'smooth' }); return; }
+        throw new Error('no url');
+      })
+      .catch(function () { all.forEach(function (b) { b.disabled = false; }); showError(S.payfail); });
+  }
+  document.addEventListener('click', function (e) {
+    var b = e.target.closest && e.target.closest('button[data-plan]');
+    if (b && !b.disabled) go(b.getAttribute('data-plan'), b.getAttribute('data-pay'));
+  });
+  if ($('pv-check')) $('pv-check').addEventListener('click', checkStatus);
+  // 確かめを 1 つずつ分けたいとき：番号を作り直して開き直す
+  if ($('pv-new')) $('pv-new').addEventListener('click', function (e) {
+    e.preventDefault();
+    try { localStorage.removeItem('lbt_rehearsal_ext'); } catch (x) { /* noop */ }
+    location.href = location.pathname + location.search;
+  });
+  fetch(API + '/tblOffers' + pvQuery)
+    .then(function (r) { return r.json(); })
+    .then(render)
+    .catch(function () { plans.innerHTML = ''; showError(S.fail); });
+})();
+</script>
 </body>
 </html>
